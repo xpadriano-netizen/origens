@@ -310,7 +310,335 @@ window.PESSOAS = [
     ["Qual é o MDC de 48 e 18 pelo algoritmo de Euclides?", ["3", "6", "9", "12"], 1, "48 = 2 × 18 + 12; 18 = 1 × 12 + 6; 12 = 2 × 6. O MDC é 6."],
     ["O que aconteceu quando trocaram o quinto postulado?", ["A geometria deixou de existir", "Surgiram as geometrias não euclidianas", "Provaram que ele era falso", "Nada mudou"], 1, "Lobachevsky e Bolyai, no século XIX."]],
   fontes: [MT("Euclid"), { t: "Clark University: os Elementos de Euclides, por David Joyce", u: "https://mathcs.clarku.edu/~djoyce/java/elements/elements.html" }]
+},
+{
+  id: "arquimedes", nome: "Arquimedes de Siracusa", chamada: "O gênio que mediu o curvo", quem: "Matemático, físico e inventor", povo: "Sicília grega",
+  nasc: "287 a.C.", morte: "212 a.C.", local: "Siracusa, na Sicília", hoje: "Siracusa, Itália", mapa: [37.0755, 15.2866],
+  capa: "arquimedes1", retrato: "Pintura de Domenico Fetti (1620), hoje em Dresden. É um retrato imaginado, feito mais de 1.800 anos depois.",
+  resumo: "Calculou a área do círculo, o volume da esfera e o peso das coisas na água. Defendeu sua cidade com máquinas que assustaram Roma. Mas o que mais o orgulhava era um teorema, e pediu que o desenhassem em seu túmulo.",
+  frase: ["Certas coisas ficaram claras para mim primeiro por um método mecânico, embora depois precisassem ser demonstradas pela geometria.", "Arquimedes, O Método"],
+  historia: [
+    ["O filho do astrônomo", "Seu pai, Fídias, era astrônomo; sabemos disso porque o próprio Arquimedes o cita. Provavelmente estudou em Alexandria com os sucessores de Euclides. De volta a Siracusa, mandava seus resultados aos amigos de lá, sem as provas. Como alguns diziam já conhecê-los, certa vez incluiu dois teoremas falsos, para desmascarar quem “descobria” o impossível."],
+    ["As máquinas contra Roma", "Quando os romanos cercaram Siracusa, suas catapultas e guindastes afundaram navios e espalharam o medo. Plutarco conta que ele via essas máquinas como simples diversões da geometria. A cidade caiu em 212 a.C., e um soldado o matou."],
+    ["O livro que voltou", "No século XIII, um monge raspou um manuscrito com obras de Arquimedes para escrever orações por cima. Em 1906, o dinamarquês Heiberg percebeu o texto apagado. Ali estava O Método, em que Arquimedes explica como descobria seus teoremas."]
+  ],
+  conceitos: [
+    ["Prender o π entre dois números", "Ele cercou o círculo com um polígono por dentro e outro por fora. Com 96 lados, mostrou que π fica entre 3 + {10/71} e 3 + {1/7}. Aumente os lados e veja o cerco se fechar.", "cerco"],
+    ["A esfera e o cilindro", "A esfera ocupa {2/3} do cilindro que a envolve. Com um cone de mesma base e altura, os volumes ficam na proporção 1, 2 e 3. É daí que vem V = {4/3}πr³.", "esferacil"],
+    ["O empuxo", "Um corpo mergulhado num líquido recebe para cima uma força igual ao peso do líquido que ele desloca. É por isso que um navio de aço flutua."],
+    ["Contar os grãos de areia", "Em O Contador de Areia, criou um sistema para escrever números até 8 × 10⁶³ e mostrou que bastaria para contar os grãos que encheriam o universo. Muito grande não é o mesmo que infinito."]
+  ],
+  fatos: [
+    ["fato", "Foi morto na tomada de Siracusa pelos romanos, em 212 a.C."],
+    ["fato", "Em 75 a.C., Cícero procurou o túmulo e o achou coberto de mato, com a esfera e o cilindro."],
+    ["tradicao", "Ter movido sozinho um navio carregado, usando polias. Quem conta é Plutarco."],
+    ["tradicao", "A cena da banheira e do “Eureca!”. O relato é de Vitrúvio, cerca de dois séculos depois, e não aparece nas obras dele."],
+    ["lenda", "Ter queimado navios romanos com espelhos. Os relatos mais antigos do cerco não falam disso."]
+  ],
+  filosofia: ["Descobrir é o mesmo que provar?", "Arquimedes pesava figuras em balanças imaginárias para adivinhar um resultado. Depois o demonstrava com rigor. A intuição abre o caminho, a prova garante a chegada. Qual das duas ensinamos mais na escola?"],
+  galeria: ["arquimedes2", "arquimedes3"],
+  videos: [["0v86Yk14rf8", "A verdadeira história do “Eureca!” de Arquimedes (inglês, com legendas)", "TED-Ed", "5 min"], ["NRjafzwzwlg", "Arquimedes", "Ilustrando História", "3 min"]],
+  cartoes: [["Que fração do cilindro a esfera inscrita ocupa?", "Dois terços, em volume e também em área."], ["Entre que valores Arquimedes prendeu o π?", "Entre 3 + {10/71} e 3 + {1/7}, com polígonos de 96 lados."], ["O que diz o princípio de Arquimedes?", "O corpo mergulhado recebe para cima uma força igual ao peso do líquido deslocado."]],
+  quiz: [["O que Arquimedes quis em seu túmulo?", ["Uma catapulta", "Uma esfera e um cilindro", "Uma coroa", "O número π"], 1, "Era o resultado de que mais se orgulhava."],
+    ["Um cilindro tem volume 30. Qual é o volume da maior esfera que se encaixa exatamente nele, com mesma altura e diâmetro?", ["10", "15", "20", "25"], 2, "A esfera ocupa {2/3} do cilindro: {2/3} de 30 é 20."],
+    ["Como O Método chegou até nós?", ["Numa inscrição em pedra", "Num manuscrito raspado e reaproveitado", "Pela tradição oral", "Numa carta a Roma"], 1, "O texto estava apagado sob um livro de orações."]],
+  fontes: [MT("Archimedes"), { t: "MacTutor: uma história do π", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Pi_through_the_ages/" }]
+},
+{
+  id: "eratostenes", nome: "Eratóstenes de Cirene", chamada: "Mediu a Terra com uma sombra", quem: "Matemático, geógrafo e bibliotecário", povo: "África grega",
+  nasc: "276 a.C.", morte: "194 a.C.", local: "Cirene, no norte da África", hoje: "Shahhat, Líbia", mapa: [32.8253, 21.8581],
+  capa: "eratostenes1", retrato: "Eratóstenes ensinando em Alexandria, pintura de Bernardo Strozzi (século XVII). É um retrato imaginado.",
+  resumo: "Comandou a Biblioteca de Alexandria e escreveu sobre quase tudo: matemática, geografia, poesia, teatro, calendário. Com uma sombra ao meio-dia e uma regra de três, calculou o tamanho do planeta.",
+  historia: [
+    ["O bibliotecário", "Nasceu em Cirene, estudou em Atenas e foi chamado a Alexandria para educar o filho do rei. Por volta de 240 a.C., tornou-se o terceiro diretor da Biblioteca, que guardava, dizem, centenas de milhares de rolos."],
+    ["O apelido injusto", "Chamavam-no de Beta, a segunda letra: bom em tudo, primeiro em nada. Outro apelido era Pentatlos, o atleta de muitas provas. Mais de dois mil anos depois, ainda usamos o que ele fez."],
+    ["Um homem de muitos saberes", "Desenhou o curso do Nilo e explicou suas cheias pelas chuvas perto da nascente. Propôs um calendário com ano bissexto e tentou datar os acontecimentos desde a Guerra de Troia."]
+  ],
+  conceitos: [
+    ["A medida da Terra", "Ao meio-dia do solstício de verão, o Sol ficava a pino em Siene, sem sombra. Em Alexandria, ao norte, os raios faziam um ângulo de 7,2°, que é {1/50} da volta completa. Logo, a Terra mede 50 vezes a distância entre as cidades: 50 × 5.000 = 250.000 estádios.", "terra"],
+    ["O quanto ele acertou?", "Depende do valor do estádio, que ainda se discute. Com 157 metros, dá cerca de 39 mil km; com 167 metros, quase 42 mil. O valor atual, passando pelos polos, é de cerca de 40 mil km."],
+    ["O crivo dos primos", "Escreva os números a partir do 2. Guarde o 2 e risque seus múltiplos. Passe ao próximo que sobrou e repita. O que atravessa a peneira é primo.", "crivo"]
+  ],
+  fatos: [
+    ["fato", "Foi o terceiro diretor da Biblioteca de Alexandria."],
+    ["fato", "Seu livro sobre a medida da Terra se perdeu. Conhecemos o cálculo por autores posteriores, como Cleomedes."],
+    ["tradicao", "Ter ficado cego na velhice e deixado de comer até morrer."],
+    ["lenda", "Que os gregos cultos achassem a Terra plana. Aristóteles já defendia que ela é redonda, um século antes."]
+  ],
+  filosofia: ["Dá para conhecer o que não se pode ver?", "Ninguém tinha dado a volta ao mundo. Mesmo assim, uma vareta, uma sombra e um raciocínio bastaram para medi-lo. Quanto do que sabemos vem dos olhos, e quanto vem de pensar bem sobre o pouco que os olhos mostram?"],
+  galeria: ["eratostenes2"],
+  videos: [["kdUJsobGB8k", "Eratóstenes e a circunferência da Terra", "Polimatizando", "8 min"]],
+  cartoes: [["Que ângulo Eratóstenes usou, e que fração da volta ele é?", "7,2°, que é {1/50} de 360°."], ["Para que serve o crivo de Eratóstenes?", "Para achar os números primos, riscando os múltiplos."], ["Que cargo ele ocupou em Alexandria?", "Diretor da Biblioteca."]],
+  quiz: [["Se o ângulo fosse 9° e a distância 1.000 km, quanto mediria a volta da Terra?", ["9.000 km", "36.000 km", "40.000 km", "90.000 km"], 2, "360 ÷ 9 = 40, e 40 × 1.000 = 40.000 km."],
+    ["No crivo até 30, qual é o último primo cujos múltiplos é preciso riscar?", ["3", "5", "7", "29"], 1, "O próximo seria 7, mas 7 × 7 = 49 já passa de 30."],
+    ["Que suposição ele fez sobre os raios do Sol?", ["Que são curvos", "Que chegam paralelos", "Que saem da Terra", "Que mudam de cor"], 1, "Por isso o ângulo da sombra é igual ao ângulo no centro da Terra."]],
+  fontes: [MT("Eratosthenes"), { t: "MacTutor: os números primos na história", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Prime_numbers/" }]
+},
+{
+  id: "apolonio", nome: "Apolônio de Perga", chamada: "O geômetra das curvas do cone", quem: "Geômetra", povo: "Ásia Menor grega",
+  nasc: "c. 262 a.C.", morte: "c. 190 a.C.", local: "Perga, na Panfília", hoje: "perto de Antália, Turquia", mapa: [36.9614, 30.8539],
+  capa: "apolonio1", retrato: "Não conhecemos retrato confiável de Apolônio. A foto mostra a obra dele, As Cônicas, numa cópia em árabe.",
+  resumo: "Era chamado de O Grande Geômetra. Cortou um cone de todos os modos e estudou as curvas que apareciam. Foi com sua obra que os nomes elipse, parábola e hipérbole se firmaram.",
+  frase: ["A maior parte desses teoremas, e os mais belos, são novos.", "Apolônio, prefácio das Cônicas, sobre o Livro III"],
+  historia: [
+    ["De Perga a Alexandria", "Ainda jovem foi para Alexandria, onde estudou com os seguidores de Euclides e depois ensinou. Quase tudo o que sabemos de sua vida está nos prefácios que escreveu: tinha um filho com seu nome, que levava os livros aos amigos."],
+    ["O livro escrito às pressas", "Um geômetra chamado Naucrates pediu a obra. Como ele ia embarcar, Apolônio entregou os oito livros sem revisar. Mais tarde fez uma nova edição, corrigida, e se queixou de que o rascunho já circulava."],
+    ["Salvo pelos árabes", "Dos oito livros das Cônicas, só quatro sobreviveram em grego. Três outros chegaram até nós em tradução árabe. O oitavo se perdeu."]
+  ],
+  conceitos: [
+    ["Um cone, quatro curvas", "Corte reto: círculo. Incline um pouco: elipse. Incline até ficar paralelo à lateral do cone: parábola. Passe disso: hipérbole. Mova o corte.", "conicas"],
+    ["Por que esses nomes?", "Vêm de palavras gregas sobre comparar áreas: elipse é “falta”, parábola é “aplicação exata” e hipérbole é “excesso”. São os mesmos nomes das figuras de linguagem: a elipse omite, a hipérbole exagera."],
+    ["Do cone ao céu", "Cerca de 1.800 anos depois, Kepler descobriu que os planetas percorrem elipses. As antenas e os faróis usam o foco da parábola. A geometria pura ficou à espera de um uso."],
+    ["O problema dos três círculos", "Dados três círculos, construir outro que toque os três. Apolônio resolveu isso, e também os casos com pontos e retas no lugar dos círculos."]
+  ],
+  fatos: [
+    ["fato", "Quatro livros das Cônicas sobreviveram em grego e outros três só em árabe."],
+    ["fato", "Boa parte do que está nos quatro primeiros livros já era conhecida, como ele mesmo reconhece."],
+    ["tradicao", "O título de O Grande Geômetra, dado pelos antigos."],
+    ["tradicao", "Ter criado os nomes parábola e hipérbole. É o que se costuma dizer, mas um texto árabe achado nos anos 1970 sugere que são mais antigos."],
+    ["lenda", "Que tenha descoberto as cônicas. Menecmo já as estudava mais de cem anos antes."]
+  ],
+  filosofia: ["Para que serve o que não serve para nada?", "Durante séculos, as cônicas foram só beleza. Depois descreveram planetas, projéteis e antenas. O conhecimento precisa provar sua utilidade antes de nascer?"],
+  galeria: ["apolonio2", "apolonio3"],
+  videos: [["4nDNd_Jd_qk", "Introdução às seções cônicas", "gusalberto8", "8 min"], ["BYN3knGEXQY", "As definições de Apolônio em animação (inglês)", "The Second Number-Class", "10 min"]],
+  cartoes: [["Quais curvas surgem ao cortar um cone?", "Círculo, elipse, parábola e hipérbole."], ["Quando o corte é uma parábola?", "Quando o plano fica paralelo à lateral (geratriz) do cone."], ["Que obra tornou Apolônio famoso?", "As Cônicas, em oito livros."]],
+  quiz: [["O que significa “elipse” em grego?", ["Excesso", "Falta", "Círculo", "Igualdade"], 1, "Na gramática também: a elipse é a omissão de um termo."],
+    ["Um plano corta as duas metades de um cone duplo sem passar pelo vértice. Que curva aparece?", ["Círculo", "Elipse", "Parábola", "Hipérbole"], 3, "Por isso a hipérbole tem dois ramos."],
+    ["Graças a que língua temos os livros V a VII das Cônicas?", ["Latim", "Árabe", "Sânscrito", "Hebraico"], 1, "O original grego desses livros se perdeu."]],
+  fontes: [MT("Apollonius"), { t: "MacTutor: a elipse", u: "https://mathshistory.st-andrews.ac.uk/Curves/Ellipse/" }]
+},
+{
+  id: "hiparco", nome: "Hiparco de Niceia", chamada: "O começo da trigonometria", quem: "Astrônomo e matemático", povo: "Ásia Menor grega",
+  nasc: "c. 190 a.C.", morte: "c. 120 a.C.", local: "Niceia, na Bitínia", hoje: "Iznik, Turquia", mapa: [40.4292, 29.7208],
+  capa: "hiparco1", retrato: "Gravura do século XIX. É um retrato imaginado.",
+  resumo: "Queria prever o céu, e para isso precisava transformar ângulos em comprimentos. Montou uma tabela de cordas, a avó da tabela de senos. Também percebeu que o eixo da Terra muda de direção, bem devagar.",
+  historia: [
+    ["O observador de Rodes", "Nasceu em Niceia e trabalhou sobretudo na ilha de Rodes, onde observou o céu até por volta de 126 a.C. Sua cidade teve tanto orgulho dele que o pôs em moedas, séculos depois."],
+    ["Quase tudo se perdeu", "Só um livro seu sobreviveu, e é um comentário a um poema sobre as constelações. O resto conhecemos por Ptolomeu, que o admirava e usou seus dados quase três séculos depois."],
+    ["Herdeiro da Babilônia", "Hiparco usou registros babilônicos de eclipses e trouxe para a Grécia a divisão do círculo em 360 graus. Com dados de séculos, calculou a duração do ano com erro de uns seis minutos."]
+  ],
+  conceitos: [
+    ["A corda de um ângulo", "Num círculo, cada ângulo central abre uma corda. Hiparco fez uma tabela: para tal ângulo, tal comprimento. O seno de hoje é a metade da corda do ângulo dobrado.", "corda"],
+    ["A precessão", "Comparando estrelas com registros antigos, notou que elas pareciam ter se deslocado todas juntas. É o eixo da Terra, que gira como um pião. A volta completa leva cerca de 26 mil anos."],
+    ["A distância da Lua", "Usando um eclipse visto de lugares diferentes, calculou que a Lua está entre 59 e 67 raios da Terra. O valor real é cerca de 60."]
+  ],
+  fatos: [
+    ["fato", "É a primeira pessoa de quem temos notícia documentada do uso sistemático da trigonometria."],
+    ["fato", "Fez um catálogo com cerca de 850 estrelas, hoje perdido."],
+    ["tradicao", "Ter escrito doze livros sobre cordas. O historiador Neugebauer acha o número absurdo."],
+    ["lenda", "Que Ptolomeu tenha apenas copiado o catálogo dele. Estudos mostram uma história bem mais complicada."]
+  ],
+  filosofia: ["O que devemos a quem veio antes?", "Hiparco só percebeu a precessão porque alguém, muito antes, teve a paciência de anotar o céu. Há verdades que não cabem numa vida e só aparecem quando gerações somam o que viram. O que estamos anotando para os que virão?"],
+  galeria: ["hiparco2"],
+  videos: [["OseUWVUH6aA", "Qual é a distância entre a Terra e a Lua? (com a história de Hiparco)", "Universo da Física", "6 min"], ["dFkGCxUQ6_M", "Quem foi Hiparco?", "Mochileiro Galáctico", "3 min"]],
+  cartoes: [["O que era a tabela de cordas?", "Uma tabela que dava o comprimento da corda para cada ângulo central: a origem da trigonometria."], ["O que é a precessão?", "A mudança lenta da direção do eixo da Terra, que gira como um pião."], ["De onde veio a ideia de dividir o círculo em 360 graus?", "Da Babilônia. Hiparco a levou à Grécia."]],
+  quiz: [["Num círculo de raio 1, qual é a corda de 60°?", ["0,5", "1", "1,41", "2"], 1, "O triângulo formado com os dois raios é equilátero."],
+    ["Como o seno se liga à corda, com raio 1?", ["É a corda dobrada", "É metade da corda do ângulo dobrado", "É a corda ao quadrado", "Não há ligação"], 1, "sen a = metade da corda de 2a."],
+    ["Por meio de quem conhecemos quase toda a obra de Hiparco?", ["Euclides", "Ptolomeu", "Platão", "Arquimedes"], 1, "Ptolomeu usou e citou seus resultados no Almagesto."]],
+  fontes: [MT("Hipparchus"), { t: "MacTutor: as funções trigonométricas", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Trigonometric_functions/" }]
+},
+{
+  id: "ptolomeu", nome: "Cláudio Ptolomeu", chamada: "O céu em círculos sobre círculos", quem: "Astrônomo, matemático e geógrafo", povo: "Egito romano",
+  nasc: "c. 85 d.C.", morte: "c. 165 d.C.", local: "Egito", hoje: "viveu em Alexandria, Egito", mapa: [31.2001, 29.9187],
+  datas: "Datas aproximadas. É certo que observou o céu em Alexandria entre 127 e 141.",
+  capa: "ptolomeu1", retrato: "Pintura do século XV, de Justus van Gent. É um retrato imaginado; a coroa vem de uma confusão com os reis Ptolomeus.",
+  resumo: "Pôs a Terra no centro e errou. Ainda assim, seu modelo previa a posição dos planetas tão bem que foi usado por cerca de 1.400 anos. O Almagesto divide com os Elementos a glória de livro científico de vida mais longa.",
+  frase: ["Sei que sou mortal, criatura de um só dia. Mas, quando minha mente segue os caminhos sinuosos das estrelas, meus pés já não tocam a terra.", "Epigrama que muitos estudiosos atribuem a Ptolomeu, no Almagesto"],
+  historia: [
+    ["Um nome de dois mundos", "Cláudio é nome romano, Ptolomeu é grego do Egito. O nome sugere que vinha de família grega e tinha cidadania romana. Da vida dele, sabemos pouco mais que isso."],
+    ["O Maior", "Seu grande livro se chamava Composição Matemática. Os leitores passaram a chamá-lo de O Maior. Os árabes traduziram como al-majisti, e assim nasceu o nome Almagesto. São treze livros, como os Elementos."],
+    ["O mapa do mundo", "Na Geografia, indicou lugares por latitude e longitude. Havia muitos erros, mas a ideia de localizar qualquer ponto com dois números é a mesma do GPS."]
+  ],
+  conceitos: [
+    ["Epiciclos", "Vistos daqui, os planetas às vezes param e andam para trás. Ptolomeu explicou isso com um círculo pequeno que gira sobre um círculo grande. Avance o tempo e veja o laço surgir.", "epiciclo"],
+    ["O teorema de Ptolomeu", "Num quadrilátero inscrito num círculo, o produto das diagonais é igual à soma dos produtos dos lados opostos. Com ele, Ptolomeu montou sua tabela de cordas de meio em meio grau.", "ptolomeu"],
+    ["Um bom valor para π", "Usando um polígono de 360 lados, chegou a 3 + {17/120}, isto é, 3,1417."]
+  ],
+  fatos: [
+    ["fato", "Seu catálogo tem mais de mil estrelas."],
+    ["fato", "Seu modelo só foi superado depois de Copérnico, cujo livro é de 1543."],
+    ["tradicao", "Ter nascido em Hermiou, no Alto Egito. A notícia só aparece mais de mil anos depois."],
+    ["lenda", "Que fosse parente dos reis Ptolomeus do Egito. É só coincidência de nome."]
+  ],
+  filosofia: ["Um modelo errado pode ser bom?", "O modelo de Ptolomeu acertava as previsões e errava a explicação. Funcionar é o mesmo que ser verdade? E quantas das nossas certezas de hoje serão os epiciclos de amanhã?"],
+  galeria: ["ptolomeu3", "ptolomeu2"],
+  videos: [["eyoV09FnroA", "Os epiciclos e deferentes de Ptolomeu", "Sou Mais Enem", "2 min"]],
+  cartoes: [["O que é um epiciclo?", "Um círculo pequeno cujo centro anda sobre um círculo maior."], ["O que diz o teorema de Ptolomeu?", "No quadrilátero inscrito, o produto das diagonais é a soma dos produtos dos lados opostos."], ["De onde vem o nome Almagesto?", "Da versão árabe de O Maior: al-majisti."]],
+  quiz: [["Num retângulo de lados 3 e 4, o que o teorema de Ptolomeu mostra?", ["Que d² = 3² + 4²", "Que d = 3 + 4", "Que d = 3 × 4", "Nada"], 0, "As diagonais são iguais: d × d = 3 × 3 + 4 × 4. É o teorema de Pitágoras!"],
+    ["O que os epiciclos explicavam?", ["As fases da Lua", "O movimento dos planetas para trás", "As marés", "Os terremotos"], 1, "É o chamado movimento retrógrado."],
+    ["Que ideia da Geografia usamos até hoje?", ["A Terra no centro", "Latitude e longitude", "O mapa sem oceanos", "O norte embaixo"], 1, "Dois números localizam qualquer lugar."]],
+  fontes: [MT("Ptolemy"), { t: "MacTutor: a astronomia grega", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Greek_astronomy/" }]
+},
+{
+  id: "diofanto", nome: "Diofanto de Alexandria", chamada: "Uma letra para o desconhecido", quem: "Matemático", povo: "Egito romano",
+  nasc: "c. 200 d.C.", morte: "c. 284 d.C.", local: "provavelmente Alexandria", hoje: "Alexandria, Egito", mapa: [31.2001, 29.9187],
+  datas: "Datas muito incertas. Com segurança, só se sabe que viveu entre 150 a.C. e 350 d.C.",
+  capa: "diofanto1", retrato: "Não existe retrato de Diofanto. A foto mostra a edição da Aritmética publicada por Bachet em 1621.",
+  resumo: "Reuniu problemas sobre números e, para resolvê-los, criou abreviações para a incógnita e suas potências. Foi um passo das palavras para os símbolos. Mais de mil anos depois, a margem de um livro seu guardaria o enigma mais famoso da matemática.",
+  historia: [
+    ["Um homem quase sem data", "Não sabemos quando viveu com certeza de séculos. O mais pessoal que restou é uma charada em forma de epitáfio, publicada por volta do ano 500, e ela pode ser pura invenção."],
+    ["A Aritmética", "A obra tinha treze livros. Seis sobreviveram em grego. Em 1968, foi encontrado no Irã um manuscrito árabe que parece trazer outros quatro, embora haja quem duvide."],
+    ["A margem de Fermat", "No século XVII, Fermat lia a Aritmética e anotava nas margens. Ao lado do problema de dividir um quadrado em dois quadrados, escreveu que isso era impossível para cubos e potências maiores, e que a prova não cabia ali. Só em 1995 Andrew Wiles publicou uma demonstração."]
+  ],
+  conceitos: [
+    ["O epitáfio", "Um sexto da vida foi infância. Mais um sétimo, e casou-se. Mais um doze avos, e veio a barba. Cinco anos depois nasceu o filho, que viveu metade do que viveu o pai. Diofanto morreu quatro anos depois dele. Com que idade?", "epitafio"],
+    ["Um truque elegante", "Ache dois números de soma 20 e produto 96. Em vez de duas incógnitas, use uma: chame-os de 10 + x e 10 − x. O produto é 100 − x² = 96, logo x = 2. Os números são 12 e 8."],
+    ["Equações diofantinas", "Hoje, o nome indica equações em que só interessam soluções inteiras. Diofanto aceitava também frações positivas. Exemplo: de quantos modos se pagam 13 reais só com notas de 2 e de 5?"],
+    ["O “absurdo” dos negativos", "Diante de 4 = 4x + 20, ele chamou a equação de absurda, pois daria −4. Os negativos ainda teriam de esperar por outra terra: a Índia."]
+  ],
+  fatos: [
+    ["fato", "Foi pioneiro em usar abreviações para a incógnita e suas potências."],
+    ["fato", "Sua Aritmética inspirou Fermat e a teoria dos números."],
+    ["tradicao", "Ter vivido 84 anos. A idade vem só da charada."],
+    ["lenda", "Que seja o único “pai da álgebra”. Os babilônios já resolviam equações muito antes, e o título também é dado a Al-Khwarizmi."]
+  ],
+  filosofia: ["Dar nome ao que não se conhece", "Chamar o desconhecido de x e trabalhar com ele como se já o tivéssemos é uma das ideias mais ousadas da humanidade. Talvez todo aprendizado comece assim: dando um nome à própria ignorância."],
+  galeria: ["diofanto2"],
+  videos: [["RopVz64M-sM", "O Último Teorema de Fermat", "Principia Matemática", "14 min"]],
+  cartoes: [["Que passo Diofanto deu rumo à álgebra de hoje?", "Usou abreviações para a incógnita e suas potências."], ["O que é uma equação diofantina?", "Uma equação em que se procuram soluções inteiras."], ["O que Fermat anotou na margem da Aritmética?", "Que não se pode dividir um cubo em dois cubos, nem potências maiores: o Último Teorema."]],
+  quiz: [["Segundo a charada, quantos anos Diofanto viveu?", ["60", "72", "84", "96"], 2, "É a solução da equação do epitáfio, e 84 é divisível por 6, 7 e 12."],
+    ["Dois números têm soma 10 e produto 21. Pelo truque de Diofanto, quanto vale x em 5 + x e 5 − x?", ["1", "2", "3", "4"], 1, "25 − x² = 21, então x = 2. Os números são 7 e 3."],
+    ["Quem publicou a demonstração do Último Teorema de Fermat, em 1995?", ["Gauss", "Euler", "Andrew Wiles", "Hilbert"], 2, "Mais de 350 anos depois da anotação."]],
+  fontes: [MT("Diophantus"), { t: "MacTutor: o Último Teorema de Fermat", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Fermat's_last_theorem/" }]
+},
+{
+  id: "hipatia", nome: "Hipátia de Alexandria", chamada: "A mestra que Alexandria perdeu", quem: "Filósofa, matemática e astrônoma", povo: "Egito romano",
+  nasc: "c. 370 d.C.", morte: "415 d.C.", local: "Alexandria", hoje: "Alexandria, Egito", mapa: [31.2001, 29.9187],
+  datas: "O MacTutor propõe 370. Outros historiadores preferem uma data próxima de 350.",
+  capa: "hipatia1", retrato: "Fotografia de Julia Margaret Cameron, do século XIX, com uma modelo no papel de Hipátia. Não existe retrato dela feito em vida.",
+  resumo: "É a primeira mulher de quem sabemos, com segurança, que teve papel importante na matemática. Ensinou filosofia, geometria e astronomia numa cidade em conflito. Foi assassinada por uma multidão, e virou símbolo.",
+  historia: [
+    ["A filha de Téon", "Aprendeu com o pai, o matemático Téon de Alexandria, e trabalhou com ele em edições e comentários dos grandes livros. Por volta do ano 400, liderava a escola platônica da cidade."],
+    ["A professora", "Vinha gente de longe para ouvi-la, pagãos e cristãos. Um de seus alunos, Sinésio, tornou-se bispo. As cartas dele sobreviveram e a tratam com enorme admiração. Numa delas, pede conselho para construir instrumentos."],
+    ["A morte", "Alexandria vivia uma disputa de poder entre o bispo Cirilo e o governador Orestes, amigo de Hipátia. Em março de 415, uma multidão de cristãos a atacou e a matou. A política pesou tanto quanto a religião."]
+  ],
+  conceitos: [
+    ["Comentar é preservar", "Segundo fontes antigas, comentou a Aritmética de Diofanto e as Cônicas de Apolônio, e ajudou o pai com o Almagesto. Comentar era explicar, corrigir e tornar o texto ensinável. Muitos clássicos só chegaram a nós por esse trabalho."],
+    ["O astrolábio", "Sinésio lhe pediu ajuda com um astrolábio, instrumento que põe o céu num disco. O segredo é projetar a esfera num plano a partir do polo sul. Mova a estrela e veja onde ela cai.", "projecao"],
+    ["O neoplatonismo", "Ela ensinava a filosofia de Plotino: a realidade última está além das palavras, e a razão é o caminho para se aproximar dela. A matemática era um treino para a alma, como já dizia Platão."]
+  ],
+  fatos: [
+    ["fato", "Foi assassinada em Alexandria, em março de 415."],
+    ["fato", "Nenhuma obra dela sobreviveu com seu nome, e não há prova de descobertas originais."],
+    ["tradicao", "Sua beleza, eloquência e modéstia. Os relatos antigos e os romances a transformaram em personagem."],
+    ["lenda", "As frases inspiradoras que circulam com seu nome. Nenhum texto dela chegou até nós."],
+    ["lenda", "Que tenha morrido com a destruição da grande Biblioteca. Os relatos antigos de sua morte não dizem isso."]
+  ],
+  filosofia: ["Quem guarda também cria?", "Lembramos de quem descobre e esquecemos quem ensina, copia, explica e conserva. Sem essas pessoas, Euclides e Apolônio talvez fossem só nomes. O que seria da matemática sem seus professores?"],
+  galeria: ["hipatia2"],
+  videos: [["Xkz7v2UcfvM", "Biografia: Hipátia de Alexandria", "O Mundo Da Ciência", "8 min"], ["neHunrw-p1o", "O assassinato de Hipátia de Alexandria", "Clepsidra: História e Teoria", "15 min"]],
+  cartoes: [["Quem era o pai de Hipátia?", "Téon de Alexandria, matemático."], ["O que Hipátia ensinava?", "Filosofia neoplatônica, matemática e astronomia."], ["Quem foi Sinésio?", "Aluno dela, depois bispo. Suas cartas são uma das principais fontes sobre Hipátia."]],
+  quiz: [["Que trabalho Hipátia fez com os clássicos?", ["Queimou-os", "Comentou-os e ajudou a preservá-los", "Traduziu-os para o latim", "Proibiu sua leitura"], 1, "Entre eles, obras de Diofanto e Apolônio."],
+    ["Entre quem era a disputa de poder em Alexandria?", ["Cirilo e Orestes", "César e Pompeu", "Platão e Aristóteles", "Téon e Sinésio"], 0, "O bispo e o governador romano."],
+    ["O que o astrolábio faz com o céu?", ["Aumenta as estrelas", "Projeta a esfera num disco", "Mede o vento", "Mostra o fundo do mar"], 1, "É uma projeção da esfera num plano."]],
+  fontes: [MT("Hypatia"), { t: "Smithsonian Magazine: Hypatia (em inglês)", u: "https://www.smithsonianmag.com/history/hypatia-ancient-alexandrias-great-female-scholar-10942888/" }]
+},
+{
+  id: "aryabhata", nome: "Aryabhata", chamada: "Uma obra-prima aos 23 anos", quem: "Matemático e astrônomo", povo: "Índia",
+  nasc: "476 d.C.", morte: "550 d.C.", local: "talvez Kusumapura", hoje: "perto de Patna, Índia", mapa: [25.6093, 85.1376],
+  datas: "O ano de nascimento é seguro, porque ele mesmo informa a idade. O lugar é discutido.",
+  capa: "aryabhata1", retrato: "Estátua moderna no IUCAA, centro de astronomia de Pune, na Índia. É um retrato imaginado.",
+  resumo: "Aos 23 anos, resumiu em 118 versos a matemática e a astronomia de seu tempo. Deu um valor excelente para π, fez uma tabela de senos e disse que é a Terra que gira, não o céu.",
+  historia: [
+    ["Matemática em versos", "O Aryabhatiya, de 499, foi feito para ser decorado. Só 33 versos tratam de matemática, e neles cabem 66 regras, sem demonstração. O professor explicava o resto em voz alta."],
+    ["Uma capital do saber", "Escreveu em Kusumapura, que se acredita ser perto da atual Patna, na época do Império Gupta. Dali, as ideias viajaram pela Índia e chegaram ao mundo islâmico."],
+    ["A Terra que gira", "Para ele, o céu parece girar porque a Terra gira. A ideia era tão estranha que comentadores posteriores mudaram o texto, para “salvar” o mestre do que julgavam ser um erro."]
+  ],
+  conceitos: [
+    ["O valor de π", "“Some 4 a 100, multiplique por 8 e some 62.000.” Dá 62.832, a circunferência aproximada de um círculo de diâmetro 20.000. Dividindo: 3,1416. Repare no cuidado: ele escreveu “aproximadamente”."],
+    ["Somar sem somar", "O Aryabhatiya traz regras para somar 1 + 2 + 3 + … + n, e também quadrados e cubos. Para a primeira, junte duas escadas iguais e forme um retângulo.", "escada"],
+    ["De onde vem a palavra seno", "Os indianos usavam meia corda, chamada jya. Os árabes escreveram jiba, que foi lido como jaib, “dobra” ou “seio”. Em latim virou sinus. Nosso “seno” nasceu de um engano de leitura."],
+    ["O pulverizador", "O método kuttaka, “pulverizar”, resolve equações como 7x + 3 = 5y em números inteiros, trocando o problema por outros cada vez menores. É parente do algoritmo de Euclides."]
+  ],
+  fatos: [
+    ["fato", "Terminou o Aryabhatiya em 499, aos 23 anos."],
+    ["fato", "Explicou os eclipses pelas sombras da Terra e da Lua, e não por um demônio que engolia os astros."],
+    ["fato", "O primeiro satélite da Índia, lançado em 1975, tem o nome dele."],
+    ["tradicao", "Ter nascido no sul, em Asmaka. Vários historiadores acham que é confusão com outro autor."],
+    ["lenda", "Que tenha inventado o zero sozinho. Ele escrevia números com letras; o zero nasceu aos poucos, por muitas mãos."]
+  ],
+  filosofia: ["Como pensar contra o que se vê?", "Todos viam o céu girar. Aryabhata imaginou-se num barco: quem desce o rio vê as margens andarem para trás. Quantas coisas que parecem se mover, na verdade, somos nós?"],
+  galeria: ["aryabhata3", "aryabhata2"],
+  videos: [["95lBgXFEetA", "Aryabhata, grande matemático indiano (inglês)", "discovermaths", "6 min"]],
+  cartoes: [["Que valor Aryabhata deu para π?", "3,1416, dito como aproximado."], ["Como somar de 1 até n?", "n vezes (n + 1), dividido por 2."], ["Como Aryabhata explicava o giro do céu?", "É a Terra que gira em torno de si mesma."]],
+  quiz: [["Quanto é 1 + 2 + 3 + … + 20?", ["190", "200", "210", "420"], 2, "20 × 21 ÷ 2 = 210."],
+    ["Por que o Aryabhatiya é em versos?", ["Era um poema de amor", "Para ser decorado com facilidade", "Por ordem do rei", "Por falta de números"], 1, "Era o costume dos textos científicos da Índia."],
+    ["A palavra “seno” vem de…", ["um rio da França", "uma leitura trocada de um termo indiano", "um rei persa", "um tipo de ângulo"], 1, "jya, jiba, jaib, sinus."]],
+  fontes: [MT("Aryabhata_I"), { t: "MacTutor: uma visão da matemática indiana", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_mathematics/" }]
+},
+{
+  id: "brahmagupta", nome: "Brahmagupta", chamada: "Fez do nada um número", quem: "Matemático e astrônomo", povo: "Índia",
+  nasc: "598 d.C.", morte: "670 d.C.", local: "talvez Ujjain", hoje: "Ujjain, Índia", mapa: [23.1765, 75.7885],
+  capa: "brahmagupta1", retrato: "Não existe retrato de Brahmagupta feito em vida. A foto mostra um comentário à sua grande obra, escrito no século X.",
+  resumo: "Tratou o zero como um número, com regras para somar, subtrair e multiplicar. Fez o mesmo com os negativos, que chamou de dívidas. É a regra de sinais que ensinamos no 7º ano, escrita em 628.",
+  frase: ["Uma dívida subtraída de zero é uma fortuna.", "Brahmagupta, Brahmasphutasiddhanta (628)"],
+  historia: [
+    ["O livro dos 30 anos", "Aos 30 anos escreveu o Brahmasphutasiddhanta, em 25 capítulos, na cidade que hoje é Bhinmal. Mais tarde dirigiu o observatório de Ujjain, o maior centro matemático da Índia na época."],
+    ["Um segundo livro", "Aos 67 anos publicou outro tratado, o Khandakhadyaka, cujo nome significa algo como “bocado de comida”. Nele há um método engenhoso para calcular senos entre os valores da tabela."],
+    ["O caminho até nós", "A astronomia indiana chegou à corte de Bagdá por volta de 770. Lá, Al-Khwarizmi trabalhou com ela, e os algarismos da Índia seguiram para o mundo."]
+  ],
+  conceitos: [
+    ["Fortunas e dívidas", "Positivo é fortuna, negativo é dívida. O produto de duas dívidas é uma fortuna; o de uma dívida por uma fortuna é uma dívida. Experimente.", "dividas"],
+    ["O zero", "Ele o definiu como o resultado de subtrair um número dele mesmo. Somar zero não muda nada, e multiplicar por zero dá zero."],
+    ["Onde ele tropeçou", "Disse que zero dividido por zero é zero. Hoje sabemos que essa divisão não tem sentido. Mas foi a primeira tentativa que conhecemos de enfrentar a pergunta, e ela confunde gente até hoje."],
+    ["A área do quadrilátero", "Para um quadrilátero inscrito num círculo, de lados a, b, c, d e metade do perímetro s, a área é a raiz quadrada de (s − a)(s − b)(s − c)(s − d). Teste no retângulo 3 por 4: s = 7, e a raiz de 4 × 3 × 4 × 3 é 12."]
+  ],
+  fatos: [
+    ["fato", "O Brahmasphutasiddhanta, de 628, traz regras para o zero e para os negativos."],
+    ["fato", "Achou soluções inteiras de equações como 8x² + 1 = y². Uma delas é x = 6 e y = 17."],
+    ["fato", "Ao contrário de Aryabhata, acreditava que a Terra fica parada."],
+    ["lenda", "Que o zero tenha um único inventor. Os babilônios já usavam um sinal para o lugar vazio; Brahmagupta deu regras a ele como número."]
+  ],
+  filosofia: ["O nada existe?", "Para contar ovelhas, ninguém precisa do zero. Dar um sinal ao vazio e fazer contas com ele exigiu outra maneira de pensar. Curiosamente, a tradição indiana já meditava sobre o vazio, shunya, a mesma palavra que nomeou o zero."],
+  galeria: ["brahmagupta2"],
+  videos: [["cZH0YnFpjwU", "Uma breve história dos sistemas numéricos (inglês, com legendas)", "TED-Ed", "5 min"]],
+  cartoes: [["Como Brahmagupta chamava positivos e negativos?", "Fortunas e dívidas."], ["Como ele definiu o zero?", "O resultado de subtrair um número dele mesmo."], ["Dívida vezes dívida dá…", "Fortuna: negativo vezes negativo é positivo."]],
+  quiz: [["Em linguagem de hoje, “dívida subtraída de zero é fortuna” quer dizer…", ["0 − (−5) = 5", "0 + (−5) = −5", "0 × (−5) = 0", "−5 − 0 = −5"], 0, "Tirar uma dívida é ficar mais rico."],
+    ["Em que ponto Brahmagupta errou?", ["0 + 0 = 0", "0 × 5 = 0", "0 ÷ 0 = 0", "5 − 5 = 0"], 2, "A divisão por zero não é definida."],
+    ["Qual par é solução de 8x² + 1 = y²?", ["x = 1 e y = 3", "x = 2 e y = 5", "x = 3 e y = 8", "x = 4 e y = 11"], 0, "8 × 1 + 1 = 9, que é 3²."]],
+  fontes: [MT("Brahmagupta"), { t: "MacTutor: uma história do zero", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/" }]
+},
+{
+  id: "alkhwarizmi", nome: "Al-Khwarizmi", chamada: "O nome por trás de álgebra e algoritmo", quem: "Matemático, astrônomo e geógrafo", povo: "Mundo islâmico",
+  nasc: "c. 780 d.C.", morte: "c. 850 d.C.", local: "talvez Bagdá", hoje: "viveu em Bagdá, Iraque", mapa: [33.3152, 44.3661],
+  datas: "O nome sugere que ele, ou sua família, vinha de Khwarizm, ao sul do Mar de Aral, no atual Uzbequistão.",
+  capa: "alkhwarizmi1", retrato: "Monumento na Cidade Universitária de Madri. É um retrato imaginado.",
+  resumo: "Na Casa da Sabedoria, em Bagdá, escreveu um livro para ajudar as pessoas em heranças, comércio e medição de terras. Do título desse livro veio a palavra álgebra. Do nome do autor vieram algoritmo e algarismo.",
+  frase: ["O que é mais fácil e mais útil na aritmética.", "Al-Khwarizmi, sobre o que queria ensinar em sua Álgebra"],
+  historia: [
+    ["A Casa da Sabedoria", "O califa al-Mamun reuniu em Bagdá sábios, tradutores e uma grande biblioteca. Ali se encontraram a geometria grega e os números da Índia. Al-Khwarizmi trabalhou nesse encontro e dedicou ao califa sua Álgebra."],
+    ["Um livro para a vida", "A Álgebra foi escrita para resolver problemas de herança, partilhas, processos, comércio e canais. Tudo em palavras, sem um único símbolo: a incógnita era “a raiz” ou “a coisa”."],
+    ["Os números que usamos", "Outro livro seu explicava os algarismos indianos. O original árabe se perdeu, mas a versão latina ajudou a levar à Europa o sistema de dez sinais. Os que calculavam assim foram chamados de algoristas."]
+  ],
+  conceitos: [
+    ["Al-jabr e al-muqabala", "Al-jabr é “completar”: passar o que está subtraindo para o outro lado, somando. Al-muqabala é “equilibrar”: cancelar o que há de igual nos dois lados. Assim, x² = 40x − 4x² vira 5x² = 40x. É o que fazemos até hoje."],
+    ["Completar o quadrado", "Um quadrado e dez raízes valem 39: x² + 10x = 39. Ele resolve com um desenho. Siga os passos.", "completar"],
+    ["Seis tipos de equação", "Como não usava negativos, separou as equações em seis casos, como “quadrados iguais a raízes” ou “quadrados e raízes iguais a números”. Hoje, uma só fórmula resolve todos."],
+    ["Algoritmo", "Uma receita de passos claros que sempre leva à resposta. A palavra vem de Algoritmi, seu nome em latim. Hoje ela move os computadores e os celulares, inclusive este aplicativo."]
+  ],
+  fatos: [
+    ["fato", "As palavras álgebra, algoritmo e algarismo vêm de seu livro e de seu nome."],
+    ["fato", "Escreveu uma geografia com as coordenadas de mais de 2.400 lugares."],
+    ["tradicao", "Ter nascido em Khwarizm. Os historiadores discutem se foi ele ou seus antepassados."],
+    ["lenda", "Que tenha inventado os algarismos. Eles vieram da Índia, e ele mesmo os apresentava como indianos."]
+  ],
+  filosofia: ["Pensar ou seguir a receita?", "Um algoritmo dispensa o gênio: qualquer pessoa que siga os passos chega ao fim. Isso democratiza o saber. Mas, se a máquina segue a receita por nós, o que continua sendo tarefa nossa?"],
+  galeria: ["alkhwarizmi3", "alkhwarizmi2"],
+  videos: [["oRkNaF0QvnI", "Por que os algoritmos se chamam algoritmos (inglês)", "BBC Ideas", "3 min"]],
+  cartoes: [["De onde vem a palavra álgebra?", "De al-jabr, “completar”, no título do livro de Al-Khwarizmi."], ["De onde vem a palavra algoritmo?", "Do nome dele em latim, Algoritmi."], ["Como resolver x² + 10x = 39 com um desenho?", "Completando o quadrado: (x + 5)² = 39 + 25 = 64, então x = 3."]],
+  quiz: [["Pelo método dele, qual é a solução positiva de x² + 6x = 16?", ["1", "2", "4", "8"], 1, "(x + 3)² = 16 + 9 = 25, então x + 3 = 5 e x = 2."],
+    ["Como Al-Khwarizmi escrevia as equações?", ["Com x e y", "Só com palavras", "Com desenhos de animais", "Em notação moderna"], 1, "Os símbolos da álgebra vieram séculos depois."],
+    ["Para que ele escreveu a Álgebra?", ["Para prever o futuro", "Para problemas práticos, como heranças e comércio", "Para construir navios", "Para ensinar grego"], 1, "Ele queria ensinar o mais fácil e mais útil."]],
+  fontes: [MT("Al-Khwarizmi"), { t: "MacTutor: a matemática árabe, um brilho esquecido?", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Arabic_mathematics/" }]
 }
+];
+window.EPOCAS = [
+  { nome: "Os primeiros", texto: "Escribas e sacerdotes: medir, repartir, construir.", ids: ["ahmes", "baudhayana"] },
+  { nome: "Grécia antiga", texto: "Nasce a pergunta “por quê?”, e com ela a demonstração.", ids: ["tales", "pitagoras", "zenao", "hipocrates", "platao", "eudoxo", "aristoteles"] },
+  { nome: "O tempo de Alexandria", texto: "A geometria vira ciência organizada e mede a Terra e o céu.", ids: ["euclides", "arquimedes", "eratostenes", "apolonio", "hiparco"] },
+  { nome: "Alexandria romana", texto: "O céu em círculos, os primeiros símbolos, a última mestra.", ids: ["ptolomeu", "diofanto", "hipatia"] },
+  { nome: "Índia", texto: "O zero, os negativos e o seno.", ids: ["aryabhata", "brahmagupta"] },
+  { nome: "Bagdá", texto: "O encontro da Grécia com a Índia: nasce a álgebra.", ids: ["alkhwarizmi"] }
 ];
 // Legendas das imagens (a licença e o autor vêm do creditos.json)
 window.LEGENDAS = {
@@ -323,5 +651,30 @@ window.LEGENDAS = {
   platao1: "Platão, cópia romana do retrato de Silânion, Museus Capitolinos.", platao2: "A Academia de Platão, mosaico de Pompeia, hoje em Nápoles.",
   eudoxo1: "Modelo com anéis no lugar de duas das esferas de Eudoxo.", eudoxo2: "Ruínas de Cnido, na Turquia.",
   aristoteles1: "Aristóteles, cópia romana, Palácio Altemps, em Roma.", aristoteles2: "Platão e Aristóteles no centro da Escola de Atenas, de Rafael.",
-  euclides1: "Papiro de Oxirrinco 29, um dos mais antigos fragmentos dos Elementos (Livro II, proposição 5).", euclides2: "O mestre com o compasso, na Escola de Atenas, de Rafael.", euclides3: "Os Elementos na primeira edição impressa, Veneza, 1482."
+  euclides1: "Papiro de Oxirrinco 29, um dos mais antigos fragmentos dos Elementos (Livro II, proposição 5).", euclides2: "O mestre com o compasso, na Escola de Atenas, de Rafael.", euclides3: "Os Elementos na primeira edição impressa, Veneza, 1482.",
+  arquimedes1: "Arquimedes pensativo, de Domenico Fetti (1620).",
+  arquimedes2: "Página do Palimpsesto de Arquimedes: o texto dele aparece por baixo do livro de orações.",
+  arquimedes3: "A morte de Arquimedes, segundo Édouard Vimont (1846 a 1930).",
+  eratostenes1: "Eratóstenes ensinando em Alexandria, de Bernardo Strozzi.",
+  eratostenes2: "Eratóstenes em gravura antiga.",
+  apolonio1: "Páginas das Cônicas de Apolônio, em manuscrito árabe.",
+  apolonio2: "Ruínas de Perga, na Turquia.",
+  apolonio3: "O teatro de Perga.",
+  hiparco1: "Hiparco observando o céu, gravura do século XIX.",
+  hiparco2: "O mecanismo de Anticítera, calculadora astronômica grega de engrenagens, de data próxima à de Hiparco. Museu Arqueológico Nacional de Atenas.",
+  ptolomeu1: "Ptolomeu com uma esfera armilar, pintura de cerca de 1476.",
+  ptolomeu2: "Mapa-múndi feito a partir da Geografia de Ptolomeu, edição do século XV.",
+  ptolomeu3: "O universo com a Terra no centro, do cartógrafo português Bartolomeu Velho (1568).",
+  diofanto1: "Folha de rosto da Aritmética de Diofanto, edição de 1621.",
+  diofanto2: "A edição de 1670, que imprimiu a anotação de Fermat junto do problema 8 do Livro II.",
+  hipatia1: "Hipátia, fotografia encenada de Julia Margaret Cameron.",
+  hipatia2: "A morte de Hipátia, em gravura do século XIX. É uma cena imaginada.",
+  aryabhata1: "Estátua de Aryabhata em Pune, na Índia.",
+  aryabhata2: "O satélite Aryabhata, o primeiro da Índia (1975).",
+  aryabhata3: "Versos do Aryabhatiya sobre o kuttaka, o “pulverizador”.",
+  brahmagupta1: "Comentário de Prithudaka, do século X, à obra de Brahmagupta.",
+  brahmagupta2: "Manuscrito Bakhshali, da Índia, em casca de bétula. Nele, um ponto marca o lugar vazio, como o nosso zero. Sua idade é discutida.",
+  alkhwarizmi1: "Monumento a Al-Khwarizmi em Madri.",
+  alkhwarizmi2: "Selo soviético de 1983, pelos 1.200 anos de Al-Khwarizmi.",
+  alkhwarizmi3: "Página do livro de álgebra de Al-Khwarizmi."
 };

@@ -11,10 +11,14 @@ if(process.argv.includes("--icones")){
 const ic=(n,p)=>({src:`icones/icone-${n}.png`,sizes:`${n}x${n}`,type:"image/png",purpose:p});
 fs.writeFileSync("manifest.webmanifest",JSON.stringify({name:"Origens: História e Filosofia da Matemática",short_name:"Origens",id:"./",start_url:"./",scope:"./",display:"standalone",lang:"pt-BR",background_color:"#1b1210",theme_color:"#1b1210",icons:[ic(192,"any"),ic(512,"any"),ic(192,"maskable"),ic(512,"maskable")]},null,2));
 const arq=["index.html","dados.js","creditos.js","manifest.webmanifest","icones/icone-32.png","icones/icone-192.png","icones/icone-512.png",...fs.readdirSync("fontes").map(f=>"fontes/"+f),...fs.readdirSync("img").map(f=>"img/"+f)];
-const h=crypto.createHash("sha256");arq.forEach(f=>h.update(fs.readFileSync(f)));const v="origens-"+h.digest("hex").slice(0,10);
-fs.writeFileSync("sw.js",`// Gerado pelo montar.js. Só apaga os caches deste app (os outros apps moram no mesmo endereço).
-const PREFIXO="origens-",CACHE="${v}",ARQUIVOS=${JSON.stringify(["./",...arq])};
-self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ARQUIVOS))));
-self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith(PREFIXO)&&k!==CACHE).map(k=>caches.delete(k))))));
-self.addEventListener("fetch",e=>{if(e.request.method!=="GET"||new URL(e.request.url).origin!==location.origin)return;e.respondWith(caches.open(CACHE).then(c=>c.match(e.request)).then(r=>r||fetch(e.request)))});
+const cod=f=>crypto.createHash("sha256").update(fs.readFileSync(f)).digest("hex").slice(0,10),mapa=Object.fromEntries(arq.map(f=>[f,cod(f)]));mapa[""]=mapa["index.html"];
+const v=crypto.createHash("sha256").update(JSON.stringify(mapa)).digest("hex").slice(0,10);
+fs.writeFileSync("sw.js",`// Gerado pelo montar.js, versão ${v}. Só baixa de novo o que mudou. Só apaga os caches deste app (os outros apps moram no mesmo endereço).
+const PREFIXO="origens-",CACHE="origens-arquivos",MAPA=${JSON.stringify(mapa)};
+const base=new URL("./",self.location).href,chave=f=>base+f+"?v="+MAPA[f];
+async function guarda(){const c=await caches.open(CACHE),fila=Object.keys(MAPA);const um=async()=>{for(let f;(f=fila.shift())!==undefined;){if(await c.match(chave(f)))continue;const r=await fetch(base+f,{cache:"no-cache"});if(!r.ok)throw Error(f);await c.put(chave(f),r)}};await Promise.all([um(),um(),um(),um()])}
+async function limpa(){const c=await caches.open(CACHE),ok=new Set(Object.keys(MAPA).map(chave));for(const q of await c.keys())if(!ok.has(q.url))await c.delete(q);for(const k of await caches.keys())if(k.startsWith(PREFIXO)&&k!==CACHE)await caches.delete(k)}
+self.addEventListener("install",e=>e.waitUntil(guarda()));
+self.addEventListener("activate",e=>e.waitUntil(limpa()));
+self.addEventListener("fetch",e=>{const u=e.request.url.split(/[?#]/)[0];if(e.request.method!=="GET"||!u.startsWith(base))return;const f=decodeURIComponent(u.slice(base.length));if(!(f in MAPA))return;e.respondWith(caches.open(CACHE).then(c=>c.match(chave(f))).then(r=>r||fetch(e.request)))});
 `);fs.writeFileSync(".nojekyll","");console.log(v,arq.length,"arquivos,",Math.round(arq.reduce((s,f)=>s+fs.statSync(f).size,0)/1024),"KB");

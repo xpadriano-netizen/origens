@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Origens: História e Filosofia da Matemática</title>
-<meta name="description" content="Os primeiros matemáticos e filósofos, do Egito a Alexandria: vida, ideias, imagens, vídeos e exercícios de memória.">
+<meta name="description" content="Os primeiros matemáticos e filósofos, do Egito a Bagdá: vida, ideias, imagens, vídeos e exercícios de memória.">
 <meta name="theme-color" content="#1b1210">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="icones/icone-32.png">
@@ -65,6 +65,7 @@ h1,h2,h3{font-family:var(--tit);font-weight:400;line-height:1.15;text-wrap:balan
 .nota{font-size:.9rem;line-height:1.5;color:var(--suave);margin:10px 0 0}
 .lead{font-size:1.22rem;line-height:1.55;margin:24px 0}
 .atalhos{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px 0}
+.atalhos[hidden]{display:none}
 .atalhos button{flex:none;border:1px solid var(--linha);background:var(--sup);border-radius:6px;padding:6px 12px;min-height:42px;font-size:.95rem}
 section{margin:42px 0}
 section>h2{font-size:1.75rem;margin-bottom:14px;color:var(--barro)}
@@ -100,6 +101,10 @@ figure{margin:0 0 20px}figure img{border-radius:8px;width:100%;height:auto;backg
 .perg{margin:0 0 26px}.perg>p{font-weight:700;margin:0 0 6px}.ex{margin:8px 0 0!important;font-size:1rem}
 .viz{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:30px 0}
 .viz a{border:1px solid var(--linha);border-radius:8px;background:var(--sup);padding:12px 14px;text-decoration:none;color:inherit;line-height:1.3}.viz a:last-child{text-align:right;grid-column:2}.viz small{display:block;color:var(--suave)}
+.crivo{display:grid;grid-template-columns:repeat(10,1fr);gap:3px}.crivo i{font-style:normal;text-align:center;font-size:.88rem;line-height:2;border-radius:4px;background:var(--bg)}.crivo .x{opacity:.32;text-decoration:line-through}.crivo .o{background:var(--barro);color:var(--sup)}
+.epoca{margin:34px 0 0}.epoca h2{font-size:1.5rem;color:var(--barro)}.epoca p{margin:2px 0 0;font-size:.95rem;color:var(--suave)}.epoca .tempo{margin:14px 0 0}
+.busca{display:block;width:100%;min-height:48px;margin:18px 0 10px;padding:8px 14px;font:inherit;color:inherit;background:var(--sup);border:1px solid var(--linha);border-radius:8px}
+.esc{font:inherit;color:inherit;background:var(--sup);border:1px solid var(--linha);border-radius:6px;min-height:46px;padding:6px 10px;max-width:100%}
 ul.fontes{padding-left:1.1em;margin:0}
 footer{padding:26px 0 calc(40px + env(safe-area-inset-bottom));font-size:.92rem;color:var(--suave)}
 @media (min-width:760px){.rosto{height:460px}.rosto>img,.rosto .des{position:absolute;top:0;right:max(18px,calc(50% - 332px));width:380px;height:460px;padding:0;opacity:1}.rosto .t{inset:0;padding:0;display:flex;align-items:flex-end;background:none}.rosto .t .c{width:100%;padding-bottom:36px}.rosto .t h1,.rosto .t p{max-width:270px}.rosto h1{font-size:2.7rem}}
@@ -198,7 +203,73 @@ const FIG = {
     const s = d.querySelector("svg"), b = d.querySelector("button"), p = d.querySelector("p"); let n = 0; const y = 115, h = 75*Math.sqrt(3), A = 132.5, B = 207.5, H = y-75*Math.sqrt(3)/2;
     const tx = ["Comece com o segmento AB.","Com centro em A, trace um círculo que passe por B.","Com centro em B, trace um círculo que passe por A.","Ligue o ponto C, onde os círculos se cortam, a A e a B.","AC = AB (raios do primeiro círculo) e BC = AB (raios do segundo). Coisas iguais a uma terceira são iguais entre si: <b>os três lados são iguais</b>."];
     const f = () => { s.innerHTML = (n>3 ? `<path d="M${A} ${y}L${B} ${y}L170 ${H}Z" class="g" opacity=".6"/>` : "") + (n>0 ? `<circle cx="${A}" cy="${y}" r="75" class="f"/>` : "") + (n>1 ? `<circle cx="${B}" cy="${y}" r="75" class="f"/>` : "") + (n>2 ? `<path d="M${A} ${y}L170 ${H}L${B} ${y}" class="lb"/><text x="165" y="${H-9}">C</text>` : "") + `<path d="M${A} ${y}H${B}" class="l" stroke-width="3"/><text x="${A-16}" y="${y+18}">A</text><text x="${B+7}" y="${y+18}">B</text>`; p.innerHTML = tx[n]; b.textContent = n===4 ? "Ver de novo" : "Próximo passo"; };
-    b.onclick = () => { n = (n+1)%5; f(); }; f(); }
+    b.onclick = () => { n = (n+1)%5; f(); }; f(); },
+  cerco(d){ d.innerHTML = '<svg viewBox="-125 -118 250 236"></svg><label>Lados <input type="range" min="0" max="4" value="0" aria-label="lados dos polígonos"></label><p></p>';
+    const s = d.querySelector("svg"), r = d.querySelector("input"), p = d.querySelector("p"), k = v => v.toFixed(5).replace(".",",");
+    const f = () => { const n = 6*2**r.value, g = R => Array.from({length:n},(_,i) => { const a = 2*Math.PI*(i+.5)/n; return (R*Math.cos(a)).toFixed(2)+" "+(R*Math.sin(a)).toFixed(2); }).join("L");
+      s.innerHTML = `<path d="M${g(95/Math.cos(Math.PI/n))}Z" class="lb"/><circle r="95" class="g" opacity=".6"/><path d="M${g(95)}Z" class="a" opacity=".55"/><circle r="95" class="l"/>`; p.innerHTML = `${n} lados: ${k(n*Math.sin(Math.PI/n))} &lt; π &lt; ${k(n*Math.tan(Math.PI/n))}${n===96?". <b>Foi até aqui que Arquimedes chegou, sem calculadora.</b>":""}`; };
+    r.oninput = f; f(); },
+  esferacil(d){ d.innerHTML = '<svg viewBox="0 0 340 150" role="img" aria-label="Cone, esfera e cilindro de mesma altura"><g class="l"><path d="M15 115L60 25L105 115A45 12 0 0 1 15 115Z" fill="var(--ouro)" fill-opacity=".45"/><path d="M15 115A45 12 0 0 1 105 115" stroke-dasharray="4 4"/><circle cx="170" cy="70" r="45" fill="var(--barro)" fill-opacity=".6"/><path d="M125 70A45 12 0 0 0 215 70"/><path d="M235 25V115A45 12 0 0 0 325 115V25" fill="var(--ouro)" fill-opacity=".75"/><ellipse cx="280" cy="25" rx="45" ry="12" fill="var(--ouro)"/></g><g text-anchor="middle"><text x="60" y="146">cone: 1</text><text x="170" y="146">esfera: 2</text><text x="280" y="146">cilindro: 3</text></g></svg><label>Raio <input type="range" min="1" max="10" value="3" aria-label="raio"></label><p></p>';
+    const r = d.querySelector("input"), p = d.querySelector("p"), k = v => v.toLocaleString("pt-BR",{maximumFractionDigits:1}); const f = () => { const c = 2*r.value**3; p.innerHTML = `Raio ${r.value} e altura ${2*r.value}: cone ${k(c/3)}π, esfera ${k(2*c/3)}π, cilindro ${k(c)}π. Cone + esfera = cilindro.`; }; r.oninput = f; f(); },
+  terra(d){ d.innerHTML = '<svg viewBox="0 0 340 250"></svg><label>Ângulo da sombra <input type="range" min="4" max="30" step="0.1" value="7.2" aria-label="ângulo em graus"></label><p></p>';
+    const s = d.querySelector("svg"), r = d.querySelector("input"), p = d.querySelector("p");
+    const f = () => { const g = +r.value, a = g*Math.PI/180, X = 110, Y = 130, R = 95, q = [X+R*Math.cos(a),Y-R*Math.sin(a)], t = [X+(R+32)*Math.cos(a),Y-(R+32)*Math.sin(a)], h = R+32;
+      s.innerHTML = `<circle cx="${X}" cy="${Y}" r="${R}" class="g" opacity=".45"/><circle cx="${X}" cy="${Y}" r="${R}" class="l"/><path d="M330 ${Y}H${X}" class="f" stroke-dasharray="5 4"/><path d="M330 ${t[1]}H${t[0]-20}" class="f" stroke-dasharray="5 4"/><path d="M${X} ${Y}L${q[0]} ${q[1]}" class="f"/><path d="M${X+R} ${Y}H${X+h}M${q[0]} ${q[1]}L${t[0]} ${t[1]}" class="l" stroke-width="4"/><path d="M${X+R} ${Y}A${R} ${R} 0 0 0 ${q[0]} ${q[1]}" stroke="var(--barro)" stroke-width="6" fill="none"/><path d="M${X+50} ${Y}A50 50 0 0 0 ${X+50*Math.cos(a)} ${Y-50*Math.sin(a)}" class="lb"/><text x="235" y="${Y+20}">Siene</text><text x="${Math.min(t[0]+6,236)}" y="${t[1]-8}">Alexandria</text><text x="246" y="242">raios do Sol</text>`;
+      const v = 360/g; p.innerHTML = `${g.toLocaleString("pt-BR")}° cabem ${v.toLocaleString("pt-BR",{maximumFractionDigits:1})} vezes na volta. ${g===7.2?"<b>50 × 5.000 = 250.000 estádios.</b>":`Com 5.000 estádios entre as cidades, a Terra teria ${Math.round(v*5000).toLocaleString("pt-BR")} estádios.`}`; };
+    r.oninput = f; f(); },
+  crivo(d){ d.innerHTML = '<div class="crivo"></div><div class="linha"><button class="bot p" type="button">Próximo passo</button></div><p></p>';
+    const c = d.querySelector(".crivo"), b = d.querySelector("button"), p = d.querySelector("p"), Q = [2,3,5,7]; let n = 0;
+    const f = () => { let h = ""; for(let i=1;i<=100;i++){ const m = Q.slice(0,Math.min(n,4)).some(q => i>q && i%q===0) || i===1, pr = Q.slice(0,Math.min(n,4)).includes(i) || (n>4 && !m); h += `<i class="${m?"x":pr?"o":""}">${i}</i>`; } c.innerHTML = h;
+      p.innerHTML = n===0 ? "Os números de 1 a 100. O 1 não é primo." : n<5 ? `O ${Q[n-1]} é primo: guardamos e riscamos seus outros múltiplos.` : "O próximo seria 11, mas 11 × 11 já passa de 100. <b>Os 25 que sobraram são todos primos.</b>"; b.textContent = n===5 ? "Recomeçar" : "Próximo passo"; };
+    b.onclick = () => { n = (n+1)%6; f(); }; f(); },
+  conicas(d){ d.innerHTML = '<svg viewBox="0 -22 320 344"></svg><label>Inclinação do corte <input type="range" min="0" max="30" value="0" aria-label="inclinação do corte"></label><p></p>';
+    const s = d.querySelector("svg"), r = d.querySelector("input"), p = d.querySelector("p"), H = 130, X = (x,y) => 160+x, Z = (y,z) => 150-z+y*.28;
+    const f = () => { const m = r.value>20 ? 1+(r.value-20)/10 : r.value/20, z0 = m>1 ? 50*(m-1) : 60*(1-m*.35); const ram = [[],[]]; let u = null, seg = [];
+      const N = 720; for(let i=0;i<=N;i++){ const t = 2*Math.PI*i/N, q = 1-m*Math.cos(t), R = Math.abs(q)<1e-6 ? 1e9 : z0/q; if(Math.abs(R)<=H){ seg.push([X(R*Math.cos(t)),Z(R*Math.sin(t),R),R>0]); } else if(seg.length){ ram[0].push(seg); seg = []; } } if(seg.length) ram[0].push(seg);
+      const ls = ram[0].map(g => `<path d="M${g.map(a => a[0].toFixed(1)+" "+a[1].toFixed(1)).join("L")}" fill="var(--barro)" fill-opacity=".25" stroke="var(--barro)" stroke-width="4" stroke-linejoin="round"/>`).join("");
+      s.innerHTML = `<path d="M30 ${Z(0,H)}L290 ${Z(0,-H)}M290 ${Z(0,H)}L30 ${Z(0,-H)}" class="l"/><path d="M30 ${Z(0,H)}L160 150L290 ${Z(0,H)}ZM30 ${Z(0,-H)}L160 150L290 ${Z(0,-H)}Z" class="g" opacity=".35"/><ellipse cx="160" cy="${Z(0,H)}" rx="130" ry="36" class="l" fill="var(--ouro)" style="fill-opacity:.2"/><ellipse cx="160" cy="${Z(0,-H)}" rx="130" ry="36" class="l"/>${ls}`;
+      const [n,t] = m===0 ? ["Círculo","o corte é paralelo à base."] : m<1 ? ["Elipse","o corte é menos inclinado que a lateral e atravessa o cone. A figura mostra só a parte que cabe aqui."] : m===1 ? ["Parábola","o corte é paralelo à lateral do cone. A curva nunca se fecha."] : ["Hipérbole","o corte é mais inclinado que a lateral e atinge as duas metades: dois ramos."]; p.innerHTML = `<b>${n}</b>: ${t}`; };
+    r.oninput = f; f(); },
+  corda(d){ d.innerHTML = '<svg viewBox="-120 -115 240 230"></svg><label>Ângulo central <input type="range" min="10" max="180" step="5" value="60" aria-label="ângulo central"></label><p></p>';
+    const s = d.querySelector("svg"), r = d.querySelector("input"), p = d.querySelector("p"), k = v => v.toFixed(4).replace(".",",");
+    const f = () => { const a = r.value*Math.PI/360, x = 100*Math.cos(a), y = 100*Math.sin(a); s.innerHTML = `<circle r="100" class="l"/><path d="M0 0L${x} ${-y}M0 0L${x} ${y}" class="l"/><path d="M0 0H${x}" class="f" stroke-dasharray="5 4"/><path d="M${x} ${-y}V${y}" class="lb" stroke-width="5"/><path d="M${x} ${-y}V0" stroke="var(--ouro)" stroke-width="5"/><circle r="4" class="a"/>`;
+      p.innerHTML = `Com raio 1, a corda de ${r.value}° mede <b>${k(2*Math.sin(a))}</b>. A metade dela, em dourado, é o seno de ${(r.value/2).toLocaleString("pt-BR")}°: ${k(Math.sin(a))}.`; };
+    r.oninput = f; f(); },
+  epiciclo(d){ d.innerHTML = '<svg viewBox="-130 -130 260 260"></svg><label>Tempo <input type="range" min="0" max="720" value="150" aria-label="tempo"></label><p>A Terra está parada no centro. O planeta gira no círculo pequeno, e o círculo pequeno gira no grande. Nos laços, ele parece andar para trás.</p>';
+    const s = d.querySelector("svg"), r = d.querySelector("input"), P = t => { const a = t/720*2*Math.PI, b = 8*a; return [80*Math.cos(a)+34*Math.cos(b),-80*Math.sin(a)-34*Math.sin(b),80*Math.cos(a),-80*Math.sin(a)]; };
+    const f = () => { const T = +r.value, [x,y,u,v] = P(T); let h = ""; for(let t=0;t<=T;t+=2){ const q = P(t); h += (t?"L":"M")+q[0].toFixed(1)+" "+q[1].toFixed(1); }
+      s.innerHTML = `<circle r="80" class="f" stroke-dasharray="4 4"/><circle cx="${u}" cy="${v}" r="34" class="f"/><path d="${h}" class="lb"/><path d="M0 0L${u} ${v}L${x} ${y}" class="f"/><circle r="9" style="fill:var(--ok)"/><circle cx="${x}" cy="${y}" r="7" class="g"/><text x="12" y="20">Terra</text>`; };
+    r.oninput = f; f(); },
+  ptolomeu(d){ d.innerHTML = '<svg viewBox="-125 -120 250 240"></svg><label>Mova o ponto D <input type="range" min="200" max="330" value="250" aria-label="posição do ponto D"></label><p></p>';
+    const s = d.querySelector("svg"), r = d.querySelector("input"), p = d.querySelector("p"), k = v => v.toFixed(2).replace(".",",");
+    const f = () => { const V = [170,95,10,-(360-r.value)].map(g => [100*Math.cos(g*Math.PI/180),-100*Math.sin(g*Math.PI/180)]), D = (i,j) => Math.hypot(V[i][0]-V[j][0],V[i][1]-V[j][1])/20, L = (i,j,c) => `<path d="M${V[i]}L${V[j]}" ${c}/>`;
+      s.innerHTML = `<circle r="100" class="f"/>`+L(0,1,'class="lb"')+L(2,3,'class="lb"')+L(1,2,'stroke="var(--ouro)" stroke-width="3.5"')+L(3,0,'stroke="var(--ouro)" stroke-width="3.5"')+L(0,2,'class="l"')+L(1,3,'class="l"')+V.map((q,i) => `<text x="${q[0]*1.13-5}" y="${q[1]*1.13+5}">${"ABCD"[i]}</text>`).join("");
+      p.innerHTML = `Diagonais: ${k(D(0,2))} × ${k(D(1,3))} = <b>${k(D(0,2)*D(1,3))}</b>. Lados opostos: ${k(D(0,1))} × ${k(D(2,3))} + ${k(D(1,2))} × ${k(D(3,0))} = <b>${k(D(0,1)*D(2,3)+D(1,2)*D(3,0))}</b>. (Os lados estão arredondados.)`; };
+    r.oninput = f; f(); },
+  epitafio(d){ d.innerHTML = '<svg viewBox="0 0 336 96"></svg><label>Tente uma idade <input type="range" min="42" max="126" step="6" value="60" aria-label="idade"></label><p></p>';
+    const s = d.querySelector("svg"), r = d.querySelector("input"), p = d.querySelector("p"), k = v => v.toLocaleString("pt-BR",{maximumFractionDigits:1});
+    const f = () => { const n = +r.value, v = [n/6,n/7,n/12,5,n/2,4], T = v.reduce((a,b)=>a+b), e = 326/130; let x = 5, h = ""; v.forEach((q,i) => { h += `<rect x="${x}" y="20" width="${q*e}" height="26" fill="var(${i%2?"--barro":"--ouro"})" opacity=".85"/>`; x += q*e; });
+      s.innerHTML = h+`<rect x="5" y="56" width="${n*e}" height="12" class="a" opacity=".45"/><text x="5" y="14">as partes somadas</text><text x="5" y="86">a idade tentada</text>`; p.innerHTML = `${v.map(k).join(" + ")} = ${k(T)}, e a idade é ${n}. ${Math.abs(T-n)<1e-9?"<b>Fechou: Diofanto viveu 84 anos.</b>":T>n?"Sobra tempo: tente uma idade maior.":"Falta tempo: tente uma idade menor."}`; };
+    r.oninput = f; f(); },
+  projecao(d){ d.innerHTML = '<svg viewBox="0 0 340 250"></svg><label>Mova a estrela <input type="range" min="-25" max="85" value="40" aria-label="altura da estrela em relação ao equador"></label><p></p>';
+    const s = d.querySelector("svg"), r = d.querySelector("input"), p = d.querySelector("p");
+    const f = () => { const a = r.value*Math.PI/180, X = 130, Y = 120, R = 85, x = X+R*Math.cos(a), y = Y-R*Math.sin(a), q = X+R*Math.cos(a)/(1+Math.sin(a));
+      s.innerHTML = `<circle cx="${X}" cy="${Y}" r="${R}" class="l"/><path d="M10 ${Y}H330" class="lb"/><path d="M${X} ${Y+R}L${Math.max(x,q)===q?q:x} ${Math.max(x,q)===q?Y:y}" class="f" stroke-dasharray="5 4"/><circle cx="${X}" cy="${Y+R}" r="5" class="a"/><circle cx="${x}" cy="${y}" r="7" class="g"/><circle cx="${q}" cy="${Y}" r="7" class="a"/><text x="${X-28}" y="${Y+R+24}">polo sul</text><text x="${X-32}" y="${Y-R-10}">polo norte</text><text x="236" y="${Y-10}">disco</text>`;
+      p.innerHTML = r.value>0 ? "A estrela dourada está ao norte do equador: sua imagem cai dentro do círculo do equador, no disco." : r.value<0 ? "Ao sul do equador, a imagem cai fora do círculo do equador." : "No equador, a estrela e sua imagem coincidem."; };
+    r.oninput = f; f(); },
+  escada(d){ d.innerHTML = '<svg></svg><label>n <input type="range" min="2" max="12" value="5" aria-label="valor de n"></label><p></p>';
+    const s = d.querySelector("svg"), r = d.querySelector("input"), p = d.querySelector("p");
+    const f = () => { const n = +r.value; s.setAttribute("viewBox",`0 0 ${(n+1)*20+4} ${n*20+4}`); let h = ""; for(let i=0;i<n;i++) for(let j=0;j<=n;j++) h += `<rect x="${j*20+3}" y="${i*20+3}" width="18" height="18" rx="2" class="${j<=i?"a":"g"}"/>`; s.innerHTML = h; p.innerHTML = `Duas escadas formam um retângulo de ${n} por ${n+1}. Uma só vale a metade: 1 + 2 + … + ${n} = ${n} × ${n+1} ÷ 2 = <b>${n*(n+1)/2}</b>.`; };
+    r.oninput = f; f(); },
+  dividas(d){ d.innerHTML = '<label>Primeiro número <input type="range" min="-9" max="9" value="-3" aria-label="primeiro número"></label><label>Segundo número <input type="range" min="-9" max="9" value="-4" aria-label="segundo número"></label><div class="linha"><button class="bot" type="button">+</button><button class="bot" type="button">−</button><button class="bot p" type="button">×</button></div><p></p>';
+    const [a,b] = d.querySelectorAll("input"), B = [...d.querySelectorAll("button")], p = d.querySelector("p"); let o = 2; const n = v => v<0 ? "dívida de "+-v : v>0 ? "fortuna de "+v : "zero", q = v => v<0 ? `(−${-v})` : v, z = v => String(v).replace("-","−");
+    const f = () => { const x = +a.value, y = +b.value, v = o===0 ? x+y : o===1 ? x-y : x*y; B.forEach((e,i) => e.classList.toggle("p",i===o)); p.innerHTML = `${q(x)} ${"+−×"[o]} ${q(y)} = <b>${z(v||0)}</b><br>${n(x)[0].toUpperCase()+n(x).slice(1)} ${["mais","menos","vezes"][o]} ${n(y)}: ${n(v)}.`; };
+    a.oninput = b.oninput = f; B.forEach((e,i) => e.onclick = () => { o = i; f(); }); f(); },
+  completar(d){ d.innerHTML = '<svg viewBox="0 0 260 230"></svg><div class="linha"><button class="bot p" type="button">Próximo passo</button></div><p></p>';
+    const s = d.querySelector("svg"), b = d.querySelector("button"), p = d.querySelector("p"); let n = 0;
+    const tx = ["Um quadrado de lado x. Sua área é x².","As dez raízes, 10x, viram dois retângulos de 5 por x, encostados no quadrado. Ao todo, a área é 39.","Falta um canto para fechar o quadrado grande. Ele mede 5 por 5: área 25.","O quadrado grande tem área 39 + 25 = 64. Logo, seu lado é 8. Como o lado é x + 5, <b>x = 3</b>."];
+    const f = () => { const u = 24, x = 3*u, c = 5*u, X = 34, Y = 24; s.innerHTML = `<rect x="${X}" y="${Y}" width="${x}" height="${x}" class="a" opacity=".8"/><text x="${X+x/2-7}" y="${Y+x/2+5}" style="fill:#fff">x²</text><text x="${X+x/2-4}" y="${Y-7}">x</text><text x="${X-15}" y="${Y+x/2+5}">x</text>` + (n>0 ? `<rect x="${X+x}" y="${Y}" width="${c}" height="${x}" class="g" opacity=".75"/><rect x="${X}" y="${Y+x}" width="${x}" height="${c}" class="g" opacity=".75"/><text x="${X+x+c/2-8}" y="${Y+x/2+5}">5x</text><text x="${X+x/2-8}" y="${Y+x+c/2+5}">5x</text><text x="${X+x+c/2-4}" y="${Y-7}">5</text><text x="${X-15}" y="${Y+x+c/2+5}">5</text>` : "") + (n>1 ? `<rect x="${X+x}" y="${Y+x}" width="${c}" height="${c}" class="l" stroke-dasharray="6 5"/><text x="${X+x+c/2-8}" y="${Y+x+c/2+5}">25</text>` : "") + (n>2 ? `<rect x="${X}" y="${Y}" width="${x+c}" height="${x+c}" class="lb" stroke-width="5"/>` : ""); p.innerHTML = tx[n]; b.textContent = n===3 ? "Ver de novo" : "Próximo passo"; };
+    b.onclick = () => { n = (n+1)%4; f(); }; f(); }
 };
 
 /* ---------- telas ---------- */
@@ -206,12 +277,22 @@ const nLidos = () => P.filter(p => est.lidos[p.id]).length;
 function inicio(){
   app.innerHTML = `<div class="capa">${img("capa").replace(' loading="lazy"','')}<div class="t"><div class="c"><h1>Origens</h1><p>História e filosofia da matemática: as pessoas, as perguntas e as ideias de onde viemos.</p></div></div></div><div class="meandro"></div>`;
   const c = el("div",{class:"c"}), n = nLidos(), pr = P.find(p => !est.lidos[p.id]);
-  c.innerHTML = `<p style="margin:22px 0 0">${n === P.length ? "Você já leu os dez. Que tal testar a memória?" : n ? `Você já leu ${n} de ${P.length}.` : "Dez vidas, do Egito dos escribas à Alexandria de Euclides. Leia sem pressa, uma por vez."}</p><div class="prog"><i style="width:${n/P.length*100}%"></i></div>`;
+  c.innerHTML = `<p style="margin:22px 0 0">${n === P.length ? "Você já leu todos. Que tal testar a memória?" : n ? `Você já leu ${n} de ${P.length}.` : "Vinte vidas, do Egito dos escribas à Bagdá de Al-Khwarizmi. Leia sem pressa, uma por vez."}</p><div class="prog"><i style="width:${n/P.length*100}%"></i></div>`;
   const l = el("div",{class:"linha"}); if(pr) l.appendChild(el("a",{class:"bot p",href:"#"+pr.id}, (n ? "Continuar: " : "Começar: ") + pr.nome.split(" de ")[0]));
   l.appendChild(el("a",{class:"bot",href:"#cartoes"},"Cartões de memória")); l.appendChild(el("a",{class:"bot",href:"#quiz"},"Teste")); c.appendChild(l);
-  c.appendChild(el("ol",{class:"tempo"}, P.map(p => `<li class="${est.lidos[p.id]?"lido":""}"><a href="#${p.id}">${p.capa ? img(p.capa,"") : `<div class="mini">${LUA()}</div>`}<div class="x"><time>${p.nasc}</time><b>${p.nome}</b><span>${p.chamada}${est.lidos[p.id]?" · lido":""}</span></div></a></li>`).join("")));
-  app.appendChild(c); app.appendChild(rodape());
+  const b = el("input",{class:"busca",type:"search",placeholder:"Buscar pessoa, lugar ou ideia","aria-label":"Buscar pessoa, lugar ou ideia",autocomplete:"off"}), at = el("nav",{class:"atalhos","aria-label":"Épocas"}), z = el("div"); c.append(b, at, z);
+  const lista = () => { const q = limpo(b.value).split(" ").filter(Boolean); z.textContent = ""; at.hidden = q.length > 0; let k = 0;
+    EP.forEach(e => { const ps = e.ids.map(x => P.find(p => p.id === x)).map(p => [p, q.length ? acha(p,q) : ""]).filter(x => x[1] !== null); if(!ps.length) return; k += ps.length;
+      z.appendChild(el("section",{class:"epoca",id:"ep-"+EP.indexOf(e)},`<h2>${e.nome}</h2>${q.length ? "" : `<p>${e.texto}</p>`}<ol class="tempo">${ps.map(([p,o]) => `<li class="${est.lidos[p.id]?"lido":""}"><a href="#${p.id}">${p.capa ? img(p.capa,"") : `<div class="mini">${LUA()}</div>`}<div class="x"><time>${p.nasc}</time><b>${p.nome}</b><span>${o || p.chamada}${est.lidos[p.id]?" · lido":""}</span></div></a></li>`).join("")}</ol>`)); });
+    if(!k) z.appendChild(el("p",{class:"nota",role:"status"},"Nada encontrado. Tente outra palavra, como “primos”, “Índia” ou “cone”.")); };
+  EP.forEach((e,i) => at.appendChild(el("button",{type:"button",onclick:()=>document.getElementById("ep-"+i).scrollIntoView({behavior:"smooth"})},e.nome)));
+  b.oninput = lista; lista(); app.appendChild(c); app.appendChild(rodape());
 }
+const EP = window.EPOCAS, limpo = s => s.replace(/<[^>]+>/g,"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
+// procura todas as palavras na página da pessoa; devolve a ideia em que apareceram, "" se foi no nome ou lugar, null se não achou
+function acha(p,q){ const tem = t => q.every(w => limpo(t).includes(w)); if(tem([p.nome,p.chamada,p.quem,p.povo,p.local,p.hoje].join(" "))) return ""; const c = p.conceitos.concat(p.historia).find(x => tem(x[0]+" "+x[1])); if(c) return "Em: "+c[0]; return tem([p.resumo,p.filosofia.join(" ")].concat(p.fatos.map(f => f[1])).join(" ")) ? "" : null; }
+const daEpoca = p => est.ep === "lidos" ? !!est.lidos[p.id] : !est.ep || EP[est.ep].ids.includes(p.id);
+function escolha(refaz){ if(est.ep === "lidos" && !nLidos()) est.ep = ""; const s = el("select",{class:"esc","aria-label":"De quais pessoas"},`<option value="">Todas as épocas</option>${nLidos() ? '<option value="lidos">Só quem eu já li</option>' : ""}${EP.map((e,i) => `<option value="${i}">${e.nome}</option>`).join("")}`); s.value = est.ep || ""; s.onchange = () => { est.ep = s.value; salvar(); refaz(); }; return s; }
 const rodape = () => el("footer",{class:"c"},'Textos escritos para este app a partir do MacTutor (Universidade de St Andrews), da Stanford Encyclopedia of Philosophy e das demais fontes citadas em cada página. <a href="#creditos">Créditos das imagens</a>. Prof. Adriano.');
 function pergunta([p,a,c,ex], ao){ const d = el("div",{class:"perg"},`<p>${fr(p)}</p>`), o = mistura(a.map((t,i)=>[t,i])); const bs = o.map(([t,i]) => { const b = el("button",{class:"op",type:"button"},fr(t)); b.onclick = () => { bs.forEach((x,k) => { x.disabled = true; if(o[k][1]===c) x.classList.add("c1"); }); if(i!==c) b.classList.add("c0"); d.appendChild(el("p",{class:"ex",role:"status"},`<b>${i===c?"Certo.":"Ainda não."}</b> ${fr(ex)}`)); if(ao) ao(i===c); }; d.appendChild(b); return b; }); return d; }
 function pessoa(p){
@@ -226,24 +307,24 @@ function pessoa(p){
   const R = {fato:"Fato",tradicao:"Tradição",lenda:"Lenda"}; sec("Fato ou lenda?", `<ul class="fatos">${p.fatos.map(([s,t]) => `<li><b class="s-${s}">${R[s]}</b><span>${t}</span></li>`).join("")}</ul>`);
   const pe = el("section",{class:"pensar"},`<h2>${p.filosofia[0]}</h2><p>${p.filosofia[1]}</p>`); c.appendChild(pe); at.appendChild(el("button",{type:"button",onclick:()=>pe.scrollIntoView({behavior:"smooth",block:"center"})},"Para pensar"));
   if(p.galeria.length) sec("Imagens", p.galeria.map(k => `<figure>${img(k)}<figcaption>${LEG[k]}${cred(k)}</figcaption></figure>`).join(""));
-  const vs = sec(p.videos.length>1 ? "Vídeos" : "Vídeo"); p.videos.forEach(([v,t,ca,du]) => { const f = el("figure"), b = el("button",{class:"vid",type:"button","aria-label":"Assistir: "+t},`<img src="https://i.ytimg.com/vi/${v}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">`);
-    b.onclick = () => { const w = el("div",{class:"vid on"},`<iframe src="https://www.youtube-nocookie.com/embed/${v}?autoplay=1&hl=pt-BR&cc_lang_pref=pt" title="${t}" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`); b.replaceWith(w); }; f.append(b, el("figcaption",{},`${t}<small>${ca} · ${du} · <a href="https://www.youtube.com/watch?v=${v}" target="_blank" rel="noopener">abrir no YouTube</a></small>`)); vs.appendChild(f); });
+  if(p.videos.length){ const vs = sec(p.videos.length>1 ? "Vídeos" : "Vídeo"); p.videos.forEach(([v,t,ca,du]) => { const f = el("figure"), b = el("button",{class:"vid",type:"button","aria-label":"Assistir: "+t},`<img src="https://i.ytimg.com/vi/${v}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">`);
+    b.onclick = () => { const w = el("div",{class:"vid on"},`<iframe src="https://www.youtube-nocookie.com/embed/${v}?autoplay=1&hl=pt-BR&cc_lang_pref=pt" title="${t}" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`); b.replaceWith(w); }; f.append(b, el("figcaption",{},`${t}<small>${ca} · ${du} · <a href="https://www.youtube.com/watch?v=${v}" target="_blank" rel="noopener">abrir no YouTube</a></small>`)); vs.appendChild(f); }); }
   const q = sec("Para guardar", "<p>Responda de memória antes de olhar.</p>"); p.quiz.forEach(x => q.appendChild(pergunta(x)));
   const m = el("button",{class:"bot p",type:"button"}); const pm = () => { m.textContent = est.lidos[p.id] ? "Lido ✓ (desmarcar)" : "Marcar como lido"; m.classList.toggle("p",!est.lidos[p.id]); }; m.onclick = () => { if(est.lidos[p.id]) delete est.lidos[p.id]; else est.lidos[p.id] = Date.now(); salvar(); pm(); }; pm(); q.appendChild(m);
   sec("Fontes", `<ul class="fontes">${p.fontes.map(f => `<li><a href="${f.u}" target="_blank" rel="noopener">${f.t}</a></li>`).join("")}</ul>`);
   c.appendChild(el("nav",{class:"viz","aria-label":"Outros personagens"}, (P[i-1] ? `<a href="#${P[i-1].id}"><small>Antes</small>${P[i-1].nome}</a>` : "") + (P[i+1] ? `<a href="#${P[i+1].id}"><small>Depois</small>${P[i+1].nome}</a>` : `<a href="#cartoes"><small>Depois</small>Cartões de memória</a>`)));
 }
 function cartoes(){
-  const T = P.flatMap(p => p.cartoes.map((c,i) => ({k:p.id+i,p,c}))), nv = k => est.cx[k] || 0; let fila = mistura(T).sort((a,b) => nv(a.k)-nv(b.k)).slice(0,10), n = 0;
-  const c = el("div",{class:"c"},'<section><h2>Cartões de memória</h2><p>Tente lembrar, vire o cartão e seja sincero. Os que você errar voltam mais vezes.</p><div id="z"></div></section>'); app.textContent = ""; app.appendChild(c); const z = c.querySelector("#z");
+  if(est.ep === "lidos" && !nLidos()) est.ep = ""; const T = P.filter(daEpoca).flatMap(p => p.cartoes.map((c,i) => ({k:p.id+i,p,c}))), nv = k => est.cx[k] || 0; let fila = mistura(T).sort((a,b) => nv(a.k)-nv(b.k)).slice(0,10), n = 0;
+  const c = el("div",{class:"c"},'<section><h2>Cartões de memória</h2><p>Tente lembrar, vire o cartão e seja sincero. Os que você errar voltam mais vezes.</p><div id="z"></div></section>'); app.textContent = ""; app.appendChild(c); const z = c.querySelector("#z"); z.before(escolha(cartoes));
   const f = () => { z.textContent = ""; if(!fila.length){ const s = T.filter(t => nv(t.k)>=2).length; z.innerHTML = `<p><b>Rodada completa.</b> ${s} de ${T.length} cartões estão bem guardados (acertados duas vezes ou mais seguidas).</p>`; const l = el("div",{class:"linha"}); l.append(el("button",{class:"bot p",type:"button",onclick:cartoes},"Outra rodada"), el("a",{class:"bot",href:"#"},"Início")); z.appendChild(l); return; }
     const t = fila[0], b = el("button",{class:"carta",type:"button"},`<small>${t.p.nome}</small><span>${fr(t.c[0])}</span><small>Toque para virar</small>`); z.append(el("p",{class:"nota"},`Faltam ${fila.length}`), b);
     b.onclick = () => { if(b.classList.contains("v")) return; b.classList.add("v"); b.innerHTML = `<small>${fr(t.c[0])}</small><span>${fr(t.c[1])}</span>`; const l = el("div",{class:"linha"}); const r = ok => { est.cx[t.k] = ok ? nv(t.k)+1 : 0; salvar(); fila.shift(); if(!ok) fila.push(t); f(); }; l.append(el("button",{class:"bot p",type:"button",onclick:()=>r(true)},"Eu sabia"), el("button",{class:"bot",type:"button",onclick:()=>r(false)},"Rever")); z.appendChild(l); }; };
   f();
 }
 function teste(){
-  const qs = mistura(P.flatMap(p => p.quiz.map(q => ({p,q})))).slice(0,10); let i = 0, ok = 0;
-  const c = el("div",{class:"c"},'<section><h2>Teste</h2><div id="z"></div></section>'); app.textContent = ""; app.appendChild(c); const z = c.querySelector("#z");
+  if(est.ep === "lidos" && !nLidos()) est.ep = ""; const qs = mistura(P.filter(daEpoca).flatMap(p => p.quiz.map(q => ({p,q})))).slice(0,10); let i = 0, ok = 0;
+  const c = el("div",{class:"c"},'<section><h2>Teste</h2><div id="z"></div></section>'); app.textContent = ""; app.appendChild(c); const z = c.querySelector("#z"); z.before(escolha(teste));
   const f = () => { z.textContent = ""; const l = el("div",{class:"linha"}); if(i>=qs.length){ est.melhor = Math.max(est.melhor||0,ok); salvar(); z.innerHTML = `<p class="lead">Você acertou ${ok} de ${qs.length}.</p><p>Seu melhor resultado: ${est.melhor}.</p>`; l.append(el("button",{class:"bot p",type:"button",onclick:teste},"Fazer outro"), el("a",{class:"bot",href:"#"},"Início")); z.appendChild(l); return; }
     z.appendChild(el("p",{class:"nota"},`Questão ${i+1} de ${qs.length} · ${qs[i].p.nome}`)); z.appendChild(pergunta(qs[i].q, certo => { if(certo) ok++; l.append(el("button",{class:"bot p",type:"button",onclick:()=>{ i++; f(); }}, i===qs.length-1 ? "Ver resultado" : "Próxima"), el("a",{class:"bot",href:"#"+qs[i].p.id},"Reler")); z.appendChild(l); })); };
   f();
