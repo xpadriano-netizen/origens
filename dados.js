@@ -2648,6 +2648,437 @@ window.PESSOAS = [
     ["De que língua ela traduziu Newton?", ["Do inglês", "Do grego", "Do latim", "Do italiano"], 2, "Os Princípios foram escritos em latim."],
     ["Quem dividiu com ela a casa de Cirey e os estudos?", ["Voltaire", "Descartes", "Rousseau", "Euler"], 0, "O filósofo Voltaire."]],
   fontes: [MT("Chatelet"), SEP("emilie-du-chatelet", "Émilie du Châtelet"), { t: "American Physical Society: Émilie du Châtelet (em inglês)", u: "https://aps.org/apsnews/2008/12/emilie-du-chatelet" }]
+},
+{
+  id: "laplace", nome: "Pierre-Simon Laplace", chamada: "O céu como um relógio, o acaso como conta", quem: "Matemático e astrônomo", povo: "França",
+  nasc: "1749", morte: "1827", local: "Beaumont-en-Auge, na Normandia", hoje: "França", mapa: [49.2764, 0.1083],
+  capa: "laplace1", retrato: "Retrato do começo do século XIX.",
+  frase: ["A teoria das probabilidades é, no fundo, só o bom senso reduzido a cálculo.", "Laplace, introdução à Teoria analítica das probabilidades"],
+  resumo: "Mostrou que o movimento dos planetas cabe em equações e deu à probabilidade a forma de uma teoria. Imaginou uma inteligência que, sabendo tudo de um instante, veria o passado e o futuro.",
+  historia: [
+    ["Da sidra a Paris", "O pai trabalhava no comércio de sidra e queria um filho padre. Ele estudava teologia quando dois professores de matemática perceberam seu talento. Aos 19 anos ele foi para Paris, e D'Alembert logo lhe arranjou um emprego de professor."],
+    ["O examinador de Napoleão", "Em 1785, como examinador da artilharia, aprovou um cadete de 16 anos chamado Napoleão Bonaparte. Anos depois, Napoleão fez dele ministro do Interior. Durou seis semanas."],
+    ["Mudou com os ventos", "Atravessou a Revolução, o Império e a volta dos reis, e mudou de lado a cada vez. Isso lhe garantiu cargos e lhe custou amigos."]
+  ],
+  conceitos: [
+    ["O demônio de Laplace", "Se você soubesse a posição e a velocidade de tudo, saberia o futuro? Mova o tempo. A segunda bola saiu quase igual à primeira, com um pequeno erro na direção. Veja o que acontece com o erro.", "demonio"],
+    ["A chance de um sucesso", "Quando todos os casos são igualmente possíveis, a probabilidade é o número de casos favoráveis dividido pelo total. Ao lançar um dado, sair um número maior que 4 tem chance {2/6}, ou {1/3}."],
+    ["A nuvem que virou planetas", "Em 1796, propôs que o Sol e os planetas nasceram de uma grande nuvem de gás quente que girava, esfriava e encolhia."]
+  ],
+  fatos: [
+    ["fato", "Em cinco volumes, a Mecânica celeste reuniu e ampliou o que se sabia sobre o movimento dos astros."],
+    ["fato", "Suspeitou que uma estrela muito grande poderia prender a própria luz. Hoje falamos em buracos negros."],
+    ["tradicao", "Napoleão teria perguntado por que Deus não aparecia no livro. Laplace teria respondido: “Não precisei dessa hipótese”. A cena é muito contada, mas não se sabe se foi assim."],
+    ["lenda", "Que a família era de camponeses pobres. O pai vivia bem, e a mãe vinha de gente com terras."]
+  ],
+  filosofia: ["O futuro já está escrito?", "Se tudo segue leis exatas, a nossa escolha é livre ou só parece livre? Laplace usava a probabilidade porque nós, ao contrário da inteligência que ele imaginou, não sabemos tudo."],
+  galeria: ["laplace2", "laplace4"],
+  videos: [["je3MelMOai4", "Pierre-Simon Laplace, o “Isaac Newton” francês", "Verve Científica", "4 min"]],
+  cartoes: [["O que é o demônio de Laplace?", "Uma inteligência imaginada que, sabendo tudo de um instante, calcularia o passado e o futuro."], ["Como Laplace calculava a probabilidade?", "Casos favoráveis divididos pelo total de casos igualmente possíveis."], ["O que diz a hipótese da nebulosa?", "Que o Sol e os planetas nasceram de uma nuvem de gás que girava."]],
+  quiz: [["Num dado comum, qual é a chance de sair um número maior que 4?", ["{1/6}", "{1/2}", "{1/3}", "{2/3}"], 2, "São 2 casos favoráveis (5 e 6) em 6 possíveis."],
+    ["Quem Laplace examinou em 1785?", ["Napoleão", "Fourier", "Gauss", "Voltaire"], 0, "Era um cadete de 16 anos."],
+    ["O demônio de Laplace precisaria conhecer…", ["só o futuro", "todas as posições e forças de um instante", "a sorte", "apenas a posição do Sol"], 1, "Com isso e as leis da natureza, calcularia todo o resto."]],
+  fontes: [MT("Laplace"), SEP("determinism-causal", "o determinismo")]
+},
+{
+  id: "hamilton", nome: "William Rowan Hamilton", chamada: "Gravou uma equação numa ponte", quem: "Matemático e astrônomo", povo: "Irlanda",
+  nasc: "1805", morte: "1865", local: "Dublin", hoje: "Irlanda", mapa: [53.3498, -6.2603],
+  capa: "hamilton1", retrato: "Retrato do século XIX.",
+  frase: ["Um circuito elétrico pareceu se fechar, e saltou uma faísca.", "Hamilton, sobre o dia da descoberta"],
+  resumo: "Procurou por anos um jeito de multiplicar pontos do espaço. A resposta veio num passeio e exigiu quebrar uma regra que parecia sagrada: a de que a ordem dos fatores não altera o produto.",
+  historia: [
+    ["O menino dos idiomas", "Criado por um tio professor, aos cinco anos já lia latim, grego e hebraico. Aos oito, perdeu um torneio de contas para um menino americano, e essa derrota parece ter despertado seu interesse pela matemática."],
+    ["“Papai, já sabe multiplicar?”", "Ele sabia somar pontos do espaço, mas não multiplicar. Toda manhã os filhos perguntavam se já tinha conseguido. Ele respondia que não: só somar e subtrair."],
+    ["16 de outubro de 1843", "Caminhava com a esposa, Helen, à beira do canal, quando entendeu: eram precisos quatro números, e não três. Pegou uma faca e riscou a fórmula na pedra da ponte Broom. O risco sumiu, mas há uma placa no lugar."]
+  ],
+  conceitos: [
+    ["A ordem importa", "Dois dados iguais recebem os mesmos dois giros, em ordem trocada. Avance e compare as faces no final.", "giros"],
+    ["Os quatérnios", "São números com quatro partes. A regra gravada na ponte é i² = j² = k² = ijk = −1. Dela sai que i · j = k, mas j · i = −k. Trocar a ordem troca o sinal."],
+    ["Para que servem hoje", "Eles descrevem giros no espaço sem travar. Por isso aparecem em jogos, animação, robôs e satélites."]
+  ],
+  fatos: [
+    ["fato", "Virou professor de astronomia da universidade aos 21 anos, antes mesmo de se formar."],
+    ["fato", "Escreveu poemas a vida toda e foi amigo do poeta Wordsworth, que lhe aconselhou, com jeito, a ficar na ciência."],
+    ["fato", "Achou um erro num livro de Laplace quando ainda era adolescente."],
+    ["tradicao", "Conta-se que ele dominava uma língua para cada ano de idade. Sabia muitas, mas o número exato varia conforme quem conta."]
+  ],
+  filosofia: ["Uma regra pode ser só um costume?", "Todos achavam que a · b = b · a valia para qualquer número. Hamilton descobriu números em que não vale. Que certezas suas são regra, e quais são hábito?"],
+  galeria: ["hamilton4", "hamilton5", "hamilton2"],
+  videos: [["ZczVQXZVE7c", "Os quatérnios, direto da ponte em Dublin", "Hamish Todd", "2 min"], ["mLyyEfgS24A", "Hamilton e os quatérnions", "Felipe Acker", "3 min"]],
+  cartoes: [["Que regra os quatérnios quebram?", "A comutativa: neles, a ordem dos fatores muda o produto."], ["Onde Hamilton gravou a fórmula?", "Na ponte Broom, em Dublin, em 1843."], ["Quantas partes tem um quatérnio?", "Quatro."]],
+  quiz: [["Nos quatérnios, se i · j = k, então j · i é…", ["k", "−k", "0", "1"], 1, "Trocar a ordem troca o sinal."],
+    ["Onde os quatérnios são usados hoje?", ["Em receitas", "Na contagem de votos", "Na gramática", "Em giros de jogos e satélites"], 3, "Eles descrevem rotações no espaço."],
+    ["Em que situação da vida a ordem também importa?", ["Calçar meia e sapato", "Somar 3 e 5", "Multiplicar 2 por 7", "Juntar duas moedas"], 0, "Sapato antes da meia não dá o mesmo resultado."]],
+  fontes: [MT("Hamilton")]
+},
+{
+  id: "weierstrass", nome: "Karl Weierstrass", chamada: "O professor de escola que arrumou o cálculo", quem: "Matemático e professor", povo: "Alemanha",
+  nasc: "1815", morte: "1897", local: "Ostenfelde", hoje: "Alemanha", mapa: [51.8736, 8.0406],
+  capa: "weierstrass1", retrato: "Retrato do século XIX.",
+  frase: ["Um matemático que não tenha também algo de poeta nunca será um matemático completo.", "Frase atribuída a Weierstrass"],
+  resumo: "Largou a faculdade e passou cerca de catorze anos ensinando em escolas do interior. Quase aos 40, publicou um artigo que surpreendeu a Europa. Seu rigor virou o padrão do cálculo.",
+  historia: [
+    ["A escolha errada", "O pai queria que estudasse finanças. Karl foi, mas passou quatro anos entre a esgrima e a cerveja, estudando matemática por conta própria. Saiu sem diploma e fez um curso para ser professor."],
+    ["Professor de tudo", "Nas escolas, ensinou matemática, física, botânica e até ginástica. Mais tarde contou que foram anos tristes, sem colegas para conversar e sem biblioteca. Mesmo assim, pesquisava nas horas livres."],
+    ["O mestre de Berlim", "Em 1854, um artigo seu lhe deu fama, um doutorado de honra e, depois, a universidade. Quando Sofia Kovalevskaya foi proibida de assistir às aulas por ser mulher, ele a ensinou em particular."]
+  ],
+  conceitos: [
+    ["A curva toda feita de bicos", "Aproxime uma curva comum e ela vira quase uma reta. Aproxime esta e aparecem novos bicos, sem fim. Ela não se interrompe em nenhum ponto e não tem tangente em lugar algum.", "bicos"],
+    ["O que é chegar perto", "“Tende a” era uma expressão vaga. Weierstrass trocou por um desafio: diga o tamanho do erro que você aceita, e eu digo quão perto é preciso chegar. Se houver resposta para todo erro, o limite existe."],
+    ["Desconfiar do desenho", "Quase todos pensavam que uma curva contínua teria tangente, salvo em alguns pontos. Em 1872, ele mostrou que o olho se engana. Por isso a matemática pede prova."]
+  ],
+  fatos: [
+    ["fato", "Entre seus alunos estão Cantor, Kovalevskaya e muitos outros nomes importantes."],
+    ["fato", "Publicava pouco, pois sempre queria refazer tudo desde a base. Muito do que criou se espalhou pelos cadernos dos alunos."],
+    ["fato", "Trocou mais de 160 cartas com Kovalevskaya. Depois que ela morreu, queimou as que tinha recebido."],
+    ["lenda", "Que quem não brilha cedo não brilha mais. Ele tinha quase 40 anos quando o mundo ouviu falar dele."]
+  ],
+  filosofia: ["Ver basta para saber?", "Uma curva impossível de desenhar mostrou que a intuição tem limite. Quando você confia no que vê, e quando pede uma prova?"],
+  galeria: ["weierstrass3"],
+  videos: [["_NZBM4Tp2lE", "A função que todos pensavam ser impossível", "Dr. Will Wood", "7 min"]],
+  cartoes: [["O que há de estranho na função de Weierstrass?", "É contínua, mas não tem tangente em nenhum ponto."], ["Quem ele ensinou em particular?", "Sofia Kovalevskaya, proibida de frequentar a universidade."], ["O que fazia antes da fama?", "Era professor de escola."]],
+  quiz: [["Ao aproximar a curva de Weierstrass, vemos…", ["uma reta", "novos bicos", "um círculo", "nada"], 1, "Os bicos aparecem em qualquer escala."],
+    ["Além de matemática, ele deu aula de…", ["ginástica", "culinária", "teatro", "pintura"], 0, "E também de física e botânica."],
+    ["Uma curva contínua é aquela que…", ["é sempre reta", "nunca sobe", "se fecha", "não tem interrupções"], 3, "Dá para percorrê-la sem dar saltos."]],
+  fontes: [MT("Weierstrass")]
+},
+{
+  id: "dedekind", nome: "Richard Dedekind", chamada: "Tapou os buracos da reta", quem: "Matemático", povo: "Alemanha",
+  nasc: "1831", morte: "1916", local: "Braunschweig", hoje: "Alemanha", mapa: [52.2689, 10.5268],
+  capa: "dedekind2", retrato: "Fotografia do começo do século XX.",
+  resumo: "Último aluno de Gauss, viveu quase toda a vida na cidade natal. Preparando uma aula, percebeu que ninguém sabia dizer direito o que é um número como √2. Resolveu com um corte.",
+  historia: [
+    ["Uma dúvida de professor", "Em 1858, em Zurique, ia ensinar cálculo pela primeira vez. Notou que a base da matéria se apoiava em desenhos. A ideia do corte veio em 24 de novembro, dia que ele anotou. Só publicou em 1872."],
+    ["Amigos e livros", "Aprendeu muito com Dirichlet, com quem conversava quase todo dia. Depois cuidou da edição das obras de Gauss, Dirichlet e Riemann, um trabalho paciente em favor dos outros."],
+    ["Aliado do infinito", "Em 1872, numas férias na Suíça, conheceu Cantor. Os dois trocaram ideias sobre o infinito quando quase ninguém queria ouvir falar disso."]
+  ],
+  conceitos: [
+    ["O corte", "As frações parecem encher a reta. Separe as que têm quadrado menor que 2 das que têm quadrado maior. Aumente o denominador: os dois lados se aproximam, mas nenhuma fração cai no meio. Esse corte é a √2.", "corte"],
+    ["O que é um conjunto infinito", "Dedekind virou o problema em definição: infinito é o conjunto que tem o mesmo tamanho de uma parte dele. Os números 1, 2, 3… e os pares 2, 4, 6… combinam um a um."],
+    ["Os ideais", "Em certos números, a fatoração em primos deixa de ser única. Ele criou os ideais, conjuntos que devolvem a ordem. Emmy Noether construiu sua álgebra sobre essa ideia."]
+  ],
+  fatos: [
+    ["fato", "Nunca se casou e viveu com uma irmã a maior parte da vida adulta."],
+    ["fato", "Foi um dos primeiros a dar aula sobre a teoria de Galois numa universidade."],
+    ["fato", "Seu livro de 1888 tem um título que é uma pergunta: O que são e para que servem os números?"],
+    ["lenda", "Que as frações preenchem a reta porque há sempre outra entre duas delas. Mesmo assim, faltam pontos: a √2 é um deles."]
+  ],
+  filosofia: ["Os números são descobertos ou criados?", "Dedekind dizia que os números são criações livres do espírito humano. Se é assim, por que não podemos fazer 2 + 2 dar 5?"],
+  galeria: ["dedekind1", "dedekind3", "dedekind4"],
+  videos: [["6PD0Pt-Svs8", "Corte de Dedekind: a construção dos números reais", "Matemática Universitária com Professor Renan Lima", "12 min"]],
+  cartoes: [["O que é um corte de Dedekind?", "Uma divisão das frações em dois grupos, um todo abaixo do outro. Cada corte marca um número real."], ["Como Dedekind define conjunto infinito?", "O que combina um a um com uma parte dele mesmo."], ["De quem ele foi o último aluno?", "De Gauss."]],
+  quiz: [["Que número fica no corte entre as frações de quadrado menor e maior que 2?", ["1,4", "2", "{3/2}", "√2"], 3, "Nenhuma fração tem quadrado igual a 2."],
+    ["O que levou Dedekind ao corte?", ["Uma aposta", "A preparação de uma aula", "Um eclipse", "Um jogo de cartas"], 1, "Ele ia ensinar cálculo pela primeira vez."],
+    ["Qual destes números é irracional?", ["0,25", "{7/3}", "√2", "−5"], 2, "Os outros podem ser escritos como fração."]],
+  fontes: [MT("Dedekind"), SEP("dedekind-foundations", "Dedekind e os fundamentos")]
+},
+{
+  id: "russell", nome: "Bertrand Russell", chamada: "Uma pergunta que abalou a lógica", quem: "Filósofo, lógico e matemático", povo: "Reino Unido",
+  nasc: "1872", morte: "1970", local: "Trelleck, no País de Gales", hoje: "Reino Unido", mapa: [51.7447, -2.7253],
+  capa: "russell1", retrato: "Fotografia de 1954.",
+  frase: ["A matemática possui não só a verdade, mas a suprema beleza.", "Russell, Misticismo e lógica"],
+  resumo: "Achou uma contradição no alicerce da matemática e passou dez anos tentando consertar. Ganhou o Nobel de Literatura e foi preso duas vezes por defender a paz.",
+  historia: [
+    ["Criado pela avó", "Neto de um primeiro-ministro, perdeu a mãe aos dois anos e o pai aos três. Foi educado em casa pela avó. Em Cambridge, estudou matemática e filosofia."],
+    ["A carta a Frege", "Em 1901, encontrou um paradoxo na ideia de conjunto. No ano seguinte, contou a Gottlob Frege, que estava com um livro sobre os fundamentos da aritmética no prelo. Frege reconheceu, com honestidade, que a base do seu trabalho tinha caído."],
+    ["Um pacifista teimoso", "Perdeu o emprego em Cambridge por se opor à Primeira Guerra e, em 1918, passou meses na prisão, onde escreveu um livro. Em 1961, com 89 anos, foi preso de novo, num protesto contra as bombas nucleares."]
+  ],
+  conceitos: [
+    ["O barbeiro da aldeia", "Numa aldeia, o barbeiro faz a barba de todos os homens que não se barbeiam, e só deles. Quem faz a barba do barbeiro? Escolha uma resposta.", "barbeiro"],
+    ["O paradoxo de verdade", "Pense no conjunto de todos os conjuntos que não contêm a si mesmos. Ele contém a si mesmo? Se sim, então não. Se não, então sim. Nem todo “conjunto de tudo que…” pode existir."],
+    ["Provar que 1 + 1 = 2", "Com Whitehead, tentou construir a matemática só com lógica, nos Principia Mathematica. A prova de que 1 + 1 = 2 aparece na página 83 do segundo volume."]
+  ],
+  fatos: [
+    ["fato", "Recebeu o Nobel de Literatura em 1950."],
+    ["fato", "Em 1955, lançou com Einstein um manifesto contra as armas nucleares."],
+    ["fato", "O paradoxo levou à criação de regras mais cuidadosas para os conjuntos, usadas até hoje."],
+    ["lenda", "Que a história do barbeiro foi inventada por ele. Alguém lhe sugeriu, e ele achava que não era a mesma coisa que o seu paradoxo."]
+  ],
+  filosofia: ["É bom duvidar da base?", "Russell procurava certeza e encontrou uma rachadura. Mostrar um erro no trabalho de alguém é um ataque ou um presente?"],
+  galeria: ["russell4", "russell2", "russell5"],
+  videos: [["fpXlGqhO2Fk", "O paradoxo que quebrou a matemática", "Ciência Todo Dia", "11 min"]],
+  cartoes: [["O que pergunta o paradoxo de Russell?", "Se o conjunto dos conjuntos que não contêm a si mesmos contém a si mesmo."], ["Que obra Russell escreveu com Whitehead?", "Principia Mathematica, uma tentativa de tirar a matemática da lógica."], ["Que prêmio Russell ganhou em 1950?", "O Nobel de Literatura."]],
+  quiz: [["Um barbeiro que barbeia só quem não se barbeia…", ["barbeia a si mesmo", "não pode existir", "não tem barba", "são dois homens"], 1, "Qualquer resposta leva a uma contradição."],
+    ["Para quem Russell escreveu contando o paradoxo?", ["Hilbert", "Cantor", "Frege", "Gödel"], 2, "A carta é de 1902."],
+    ["Por que Russell foi preso?", ["Por dívidas", "Por plágio", "Por espionagem", "Por protestar contra a guerra"], 3, "Em 1918 e em 1961."]],
+  fontes: [MT("Russell"), SEP("russell-paradox", "o paradoxo de Russell"), SEP("principia-mathematica", "Principia Mathematica")]
+},
+{
+  id: "neumann", nome: "John von Neumann", chamada: "Do jogo ao computador", quem: "Matemático", povo: "Hungria e Estados Unidos",
+  nasc: "1903", morte: "1957", local: "Budapeste", hoje: "Hungria", mapa: [47.4979, 19.0402],
+  capa: "neumann1", retrato: "Fotografia de Los Alamos, dos anos 1940.",
+  frase: ["Se as pessoas não acreditam que a matemática é simples, é só porque não percebem como a vida é complicada.", "Von Neumann"],
+  resumo: "Lia listas telefônicas e as repetia de memória. Criou a teoria dos jogos, deu base à física quântica e descreveu a organização que os computadores usam até hoje. Também trabalhou na bomba atômica.",
+  historia: [
+    ["O menino de Budapeste", "Aos seis anos, fazia piadas com o pai em grego antigo. As visitas escolhiam uma página da lista telefônica, ele lia algumas vezes e depois respondia de quem era cada número."],
+    ["Química para agradar o pai", "O pai temia que matemática não desse dinheiro. Ele então se formou em engenharia química em Zurique e, no mesmo ano de 1926, tornou-se doutor em matemática em Budapeste."],
+    ["O lado sombrio", "Nos Estados Unidos, trabalhou no projeto da bomba atômica e fez cálculos para a que caiu em Nagasaki. Depois, usou a mesma energia para criar computadores. Morreu de câncer aos 53 anos."]
+  ],
+  conceitos: [
+    ["Eu corto, você escolhe", "Você corta o bolo, e o outro pega o pedaço maior. Onde cortar? Procure o corte em que o seu pior resultado é o melhor possível. Essa é a ideia do minimax, de 1928.", "bolo"],
+    ["Programa também é dado", "No relatório de 1945, ele descreve uma máquina que guarda as contas e as instruções na mesma memória. Por isso o seu celular troca de tarefa sem trocar de peças."],
+    ["Dividir para ordenar", "Para pôr muitas fichas em ordem, divida em duas pilhas, ordene cada uma e depois junte, comparando as de cima. Ele criou esse método em 1945, e ainda é usado."]
+  ],
+  fatos: [
+    ["fato", "Foi um dos primeiros professores do Instituto de Estudos Avançados de Princeton, junto com Einstein."],
+    ["fato", "George Pólya dizia que Johnny foi o único aluno de quem teve medo: ele resolvia no fim da aula problemas que ninguém tinha resolvido."],
+    ["fato", "A ideia do computador com programa na memória nasceu em grupo. Eckert e Mauchly, que construíram as máquinas, também trabalharam nela."],
+    ["tradicao", "Contam que resolvia de cabeça, somando infinitas parcelas, um problema que tinha um atalho simples."]
+  ],
+  filosofia: ["Quem descobre responde pelo uso?", "A mesma mente ajudou a fazer a bomba e o computador. Um cientista deve pensar no que farão com a sua descoberta?"],
+  galeria: ["neumann6", "neumann2", "neumann4"],
+  videos: [["zin63cLEUM4", "John von Neumann", "Verve Científica", "4 min"]],
+  cartoes: [["O que é a estratégia minimax?", "Escolher a jogada em que o pior resultado possível é o menos ruim."], ["O que guarda a memória na arquitetura de Von Neumann?", "Os dados e também o programa."], ["Que teoria ele criou para estudar decisões?", "A teoria dos jogos."]],
+  quiz: [["Você corta o bolo, e o outro escolhe. O melhor é cortar…", ["um pedaço bem pequeno", "ao acaso", "bem no meio", "em três"], 2, "Assim você garante a metade."],
+    ["No computador que ele descreveu, o programa fica…", ["na memória, com os dados", "num livro", "na tela", "no teclado"], 0, "Por isso a mesma máquina faz tarefas diferentes."],
+    ["Em que ele se formou para agradar o pai?", ["Direito", "Medicina", "Música", "Engenharia química"], 3, "Em Zurique, em 1926."]],
+  fontes: [MT("Von_Neumann"), SEP("game-theory", "a teoria dos jogos")]
+},
+{
+  id: "kolmogorov", nome: "Andrei Kolmogorov", chamada: "Deu regras claras ao acaso", quem: "Matemático e educador", povo: "Rússia",
+  nasc: "1903", morte: "1987", local: "Tambov", hoje: "Rússia", mapa: [52.7212, 41.4523],
+  capa: "kolmogorov1", retrato: "Fotografia do século XX.",
+  frase: ["A teoria das probabilidades pode e deve ser desenvolvida a partir de axiomas, do mesmo modo que a geometria e a álgebra.", "Kolmogorov, 1933"],
+  resumo: "Em 1933, fez pela probabilidade o que Euclides fez pela geometria: escolheu poucas regras e tirou delas todo o resto. Depois dedicou anos a uma escola para jovens.",
+  historia: [
+    ["O menino que viu um padrão", "A mãe morreu no parto, e quem o criou foi a tia Vera. Aos seis anos notou sozinho que 1 = 1², 1 + 3 = 2², 1 + 3 + 5 = 3², e assim por diante."],
+    ["Trem, história e matemática", "Trabalhou como condutor de trem. Na universidade, escreveu um estudo sobre a Rússia antiga. O professor teria dito que, em história, uma prova só não basta: são precisas dez. Ele preferiu a ciência em que uma basta."],
+    ["A escola", "Nos anos 1960, ajudou a criar em Moscou um internato para estudantes talentosos. Dava aula, escrevia os livros e ainda levava a turma para caminhar, ouvir música e ler poesia."]
+  ],
+  conceitos: [
+    ["Probabilidade é como área", "O quadrado inteiro vale 1. Cada acontecimento é um pedaço dele. Aproxime os dois retângulos: ao somar, a parte comum seria contada duas vezes, e por isso é preciso tirar uma.", "uniao"],
+    ["As três regras", "Nenhuma probabilidade é negativa. A do que certamente acontece é 1. Se duas coisas não podem ocorrer juntas, a chance de uma ou outra é a soma. O resto sai daí."],
+    ["Quanto custa descrever?", "“01” repetido mil vezes cabe numa frase curta. Uma sequência sorteada não tem resumo. Para Kolmogorov, o tamanho da menor descrição mede a complexidade."]
+  ],
+  fatos: [
+    ["fato", "Estudou também a turbulência, o redemoinho da água e do ar, em dois artigos de 1941 que são citados até hoje."],
+    ["fato", "Aos 19 anos, criou um exemplo que surpreendeu os especialistas e fez seu nome correr o mundo."],
+    ["fato", "Estudou com números o ritmo dos versos do poeta Púchkin."],
+    ["lenda", "Que o acaso não tem regra. Um lance não se prevê, mas as chances obedecem a leis exatas."]
+  ],
+  filosofia: ["O que é, afinal, o acaso?", "Os axiomas dizem como calcular as chances, mas não dizem o que elas são. Uma moeda no ar é mesmo sorte, ou só falta informação?"],
+  galeria: ["kolmogorov5", "kolmogorov3", "kolmogorov4"],
+  videos: [["giflJczWOqs", "O matemático que transformou a probabilidade", "MigOroEdu", "14 min"]],
+  cartoes: [["Qual é a probabilidade do que certamente acontece?", "1, ou 100%."], ["Como se calcula a chance de A ou B?", "P(A) + P(B) − P(A e B)."], ["O que Kolmogorov fez em 1933?", "Construiu a probabilidade a partir de axiomas."]],
+  quiz: [["Numa turma, 50% gostam de futebol, 40% de vôlei e 20% dos dois. Quantos gostam de pelo menos um?", ["90%", "70%", "110%", "20%"], 1, "50 + 40 − 20 = 70."],
+    ["Qual destes números não pode ser uma probabilidade?", ["0", "0,5", "1", "1,2"], 3, "Nenhuma passa de 1."],
+    ["1 + 3 + 5 + 7 é igual a…", ["4²", "3²", "5²", "7²"], 0, "Dá 16. É o padrão que ele notou aos seis anos."]],
+  fontes: [MT("Kolmogorov"), SEP("probability-interpret", "o que é probabilidade")]
+},
+{
+  id: "erdos", nome: "Paul Erdős", chamada: "O viajante dos problemas", quem: "Matemático", povo: "Hungria",
+  nasc: "1913", morte: "1996", local: "Budapeste", hoje: "Hungria", mapa: [47.4979, 19.0402],
+  capa: "erdos1", retrato: "Fotografia de 1992, em Budapeste.",
+  frase: ["Aqui estou. Minha mente está aberta.", "Erdős, ao chegar à casa de um colega"],
+  resumo: "Sem casa fixa nem emprego fixo, viajava de um colega a outro para pensar junto. Escreveu cerca de 1.500 artigos com mais de 500 pessoas. Para ele, matemática era coisa de amigos.",
+  historia: [
+    ["Filho único por tristeza", "Os pais ensinavam matemática. Duas irmãs morreram de escarlatina poucos dias antes de ele nascer, e a mãe o manteve longe da escola por anos. O pai passou seis anos preso na Sibéria, onde aprendeu inglês sozinho."],
+    ["Obrigado a partir", "Judeu, precisou deixar a Hungria em 1934. Muitos parentes morreram na guerra. Nos anos 1950, os Estados Unidos lhe negaram a volta ao país por quase dez anos."],
+    ["Uma mala e muitos amigos", "Batia à porta de um colega, trabalhava com ele alguns dias e seguia viagem. Dava quase todo o dinheiro que ganhava a estudantes ou como prêmio por problemas que propunha."]
+  ],
+  conceitos: [
+    ["Amigos ou estranhos", "Numa festa com seis pessoas, há sempre três que se conhecem ou três que não se conhecem. Toque nas linhas para trocar a cor e tente evitar um triângulo de uma cor só. Com cinco, dá. Com seis, nunca.", "festa"],
+    ["Sempre há um primo no meio", "Entre um número e o seu dobro há sempre um primo: entre 10 e 20 estão 11, 13, 17 e 19. Já se sabia, mas aos 18 anos ele achou uma prova curta e bonita."],
+    ["O número de Erdős", "Quem escreveu com ele tem número 1. Quem escreveu com um desses tem número 2. É uma brincadeira que mostra como a matemática é uma rede de pessoas."]
+  ],
+  fatos: [
+    ["fato", "Chamava as crianças de “épsilons”, a letra grega que os matemáticos usam para coisas bem pequenas."],
+    ["fato", "Falava de um Livro em que Deus guardaria as provas mais belas. Dizia que você não precisa crer em Deus, mas deve crer no Livro."],
+    ["fato", "Alguns dos problemas com prêmio que deixou ainda estão abertos."],
+    ["lenda", "Que é dele a frase “um matemático é uma máquina de transformar café em teoremas”. Quem disse foi seu amigo Alfréd Rényi."]
+  ],
+  filosofia: ["Pensamos melhor juntos?", "Muita gente imagina o gênio sozinho no quarto. Erdős fez o contrário. Que ideia sua ficou melhor depois de uma conversa?"],
+  galeria: ["erdos2", "erdos3"],
+  videos: [["kLd-I9ygMrw", "Erdős, o gênio nômade", "Matemática Explorada", "12 min"]],
+  cartoes: [["O que garante uma festa com seis pessoas?", "Que há três que se conhecem ou três que não se conhecem."], ["O que é o número de Erdős?", "A distância até ele numa rede de pessoas que escreveram juntas."], ["O que existe sempre entre n e 2n?", "Um número primo, para n maior que 1."]],
+  quiz: [["Quantas pessoas bastam para garantir três conhecidos ou três desconhecidos?", ["4", "5", "6", "10"], 2, "Com cinco ainda dá para evitar."],
+    ["Qual é um primo entre 20 e 40?", ["21", "27", "39", "31"], 3, "21, 27 e 39 são divisíveis por 3."],
+    ["O que era “O Livro”, para Erdős?", ["O lugar das provas mais belas", "Seu diário", "Um livro de receitas", "A lista telefônica"], 0, "Um livro imaginário, guardado por Deus."]],
+  fontes: [MT("Erdos")]
+},
+{
+  id: "shannon", nome: "Claude Shannon", chamada: "Mediu a informação", quem: "Matemático e engenheiro", povo: "Estados Unidos",
+  nasc: "1916", morte: "2001", local: "Petoskey, em Michigan", hoje: "Estados Unidos", mapa: [45.3736, -84.9553],
+  capa: "shannon1", retrato: "Fotografia dos Laboratórios Bell.",
+  frase: ["Informação é a resolução da incerteza.", "Frase atribuída a Shannon"],
+  resumo: "Mostrou que texto, som e imagem podem virar uma fila de zeros e uns, e que dá para corrigir os erros do caminho. Toda mensagem do seu celular passa por essa ideia.",
+  historia: [
+    ["Boole encontra o fio", "No mestrado, em 1937, percebeu que os interruptores ligados e desligados obedecem à álgebra de Boole, feita quase cem anos antes. Foi a base dos circuitos digitais."],
+    ["O artigo de 1948", "Nos Laboratórios Bell, publicou Uma teoria matemática da comunicação. Antes dele, telefone, telégrafo e rádio pareciam problemas separados. Ele mostrou que todos carregam a mesma coisa: informação."],
+    ["Monociclo no corredor", "À noite, andava de monociclo pelos corredores, às vezes jogando bolinhas para o alto. Com a esposa, Betty, fez um rato mecânico que aprendia o caminho de um labirinto."]
+  ],
+  conceitos: [
+    ["Cinco perguntas bastam", "Pense num número de 1 a 31. Para cada cartela, diga se ele aparece. Com cinco respostas de sim ou não, o app descobre qual é.", "cartelas"],
+    ["O que é um bit", "É a informação de uma resposta entre duas igualmente possíveis, como cara ou coroa. Com 2 bits distinguimos 4 casos; com 3, 8; com 10, 1.024."],
+    ["Repetir para não errar", "Num telefone com chiado, repetimos: “B de bola”. Shannon provou que, com códigos bem escolhidos, dá para reduzir os erros quanto quisermos, até certo limite de velocidade de cada canal."]
+  ],
+  fatos: [
+    ["fato", "A palavra “bit” aparece impressa pela primeira vez no artigo de 1948. Ele mesmo disse que a sugestão foi do colega John Tukey."],
+    ["fato", "Em 1950, publicou um plano para um computador jogar xadrez."],
+    ["fato", "Inventou uma calculadora que trabalhava com números romanos."],
+    ["fato", "Achava que a sua teoria estava sendo usada para coisas demais, e pediu cautela."]
+  ],
+  filosofia: ["Informação é o mesmo que sentido?", "Para Shannon, uma piada e uma sequência sorteada podem ter os mesmos bits. O que a matemática mede e o que ela deixa de fora numa mensagem?"],
+  galeria: ["shannon3", "shannon4"],
+  videos: [["owIDIe6qguU", "Claude Shannon", "Verve Científica", "4 min"]],
+  cartoes: [["O que é um bit?", "A informação de uma escolha entre duas opções igualmente possíveis."], ["Quantos casos se distinguem com 5 bits?", "32, que é 2 elevado a 5."], ["O que Shannon fez com a álgebra de Boole?", "Usou-a para projetar circuitos elétricos."]],
+  quiz: [["Com 3 respostas de sim ou não, quantos casos você distingue?", ["3", "6", "8", "9"], 2, "2 × 2 × 2 = 8."],
+    ["De quem foi a sugestão da palavra “bit”, segundo Shannon?", ["Tukey", "Turing", "Boole", "Von Neumann"], 0, "John Tukey trabalhava nos mesmos laboratórios."],
+    ["O que fazia o rato mecânico dele?", ["Tocava piano", "Aprendia o caminho de um labirinto", "Somava", "Jogava damas"], 1, "Depois de explorar, ia direto ao alvo."]],
+  fontes: [MT("Shannon"), SEP("information", "a informação")]
+},
+{
+  id: "johnson", nome: "Katherine Johnson", chamada: "Calculou o caminho de volta", quem: "Matemática da Nasa", povo: "Estados Unidos",
+  nasc: "1918", morte: "2020", local: "White Sulphur Springs, na Virgínia Ocidental", hoje: "Estados Unidos", mapa: [37.7965, -80.2976],
+  capa: "johnson1", retrato: "Fotografia da Nasa, de 1983.",
+  resumo: "Numa época em que pessoas negras não podiam sentar onde quisessem, ela perguntou, insistiu e entrou nas reuniões. Suas contas levaram astronautas ao espaço e os trouxeram para casa.",
+  historia: [
+    ["A família que se mudava", "Na sua cidade, a escola para crianças negras parava antes do ensino médio. Todo outono, a mãe levava os filhos para morar a cerca de 200 quilômetros, para que pudessem estudar. Katherine entrou na faculdade antes dos 15 anos."],
+    ["Um professor atento", "O matemático William Claytor viu nela uma pesquisadora e criou uma disciplina só para ela. Formou-se aos 18 anos, em matemática e francês, e foi dar aula em escolas."],
+    ["“Chamem a moça”", "Em 1953, entrou para o grupo de mulheres negras que faziam contas na agência que virou a Nasa. Em 1962, antes de dar a volta na Terra, John Glenn pediu que ela conferisse à mão os números do computador. Só então aceitou voar."]
+  ],
+  conceitos: [
+    ["Subir, girar ou escapar", "Uma nave cai o tempo todo. Se vai rápido o bastante, a Terra se curva por baixo dela, e ela nunca chega ao chão. Mude a velocidade no alto e veja o caminho.", "orbita"],
+    ["Começar pelo fim", "Diziam onde a cápsula devia cair, e ela calculava para trás o momento e a direção do lançamento. É assim que se resolve muita equação: do resultado até o começo."],
+    ["Geometria que voa", "O voo de Alan Shepard, em 1961, foi quase uma parábola. O de Glenn foi uma elipse. São as curvas que os gregos estudaram cortando cones."]
+  ],
+  fatos: [
+    ["fato", "Em 1960, assinou um relatório sobre órbitas. Foi a primeira vez que uma mulher da sua divisão apareceu como autora."],
+    ["fato", "Trabalhou também nas contas das viagens à Lua e do ônibus espacial."],
+    ["fato", "Em 2015, com 97 anos, recebeu do presidente Barack Obama a Medalha da Liberdade."],
+    ["fato", "Sua história virou livro e filme: Estrelas Além do Tempo. O filme muda alguns detalhes para contar melhor."]
+  ],
+  filosofia: ["Quantos talentos perdemos?", "Katherine chegou longe porque a família mudava de cidade todo ano. Quantos não puderam? O que a sua escola pode fazer para não perder ninguém?"],
+  galeria: ["johnson2", "johnson3", "johnson6", "johnson5"],
+  videos: [["3Y8a3ko_sV0", "Katherine Johnson, a cientista que ajudou a Apollo 11", "Observatório do Terceiro Setor", "3 min"]],
+  cartoes: [["O que John Glenn pediu antes de voar?", "Que Katherine Johnson conferisse à mão as contas do computador."], ["Por que uma nave em órbita não chega ao chão?", "Ela cai, mas anda tão rápido que a Terra se curva por baixo dela."], ["Que curva é uma órbita?", "Uma elipse. O círculo é um caso especial."]],
+  quiz: [["Em 1962, Katherine conferiu as contas do voo de…", ["Yuri Gagarin", "Neil Armstrong", "Santos Dumont", "John Glenn"], 3, "Foi o primeiro americano a dar a volta na Terra."],
+    ["Como ela planejava um lançamento?", ["Do ponto de chegada para trás", "Por sorteio", "Copiando outro voo", "Só com o computador"], 0, "Partia do lugar em que a cápsula devia cair."],
+    ["Em que ela se formou?", ["Física e química", "Matemática e francês", "História", "Direito"], 1, "Aos 18 anos."]],
+  fontes: [MT("Johnson_Katherine"), { t: "Nasa: biografia de Katherine Johnson", u: "https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/" }]
+},
+{
+  id: "mandelbrot", nome: "Benoit Mandelbrot", chamada: "A geometria das coisas ásperas", quem: "Matemático", povo: "Polônia, França e Estados Unidos",
+  nasc: "1924", morte: "2010", local: "Varsóvia", hoje: "Polônia", mapa: [52.2297, 21.0122],
+  capa: "mandelbrot1", retrato: "Fotografia de 2010, ano em que morreu.",
+  frase: ["Nuvens não são esferas, montanhas não são cones, litorais não são círculos.", "Mandelbrot, A geometria fractal da natureza"],
+  resumo: "Olhou para o que a geometria deixava de lado: a costa recortada, a nuvem, a couve-flor. Deu nome aos fractais e, com o computador, mostrou um mundo sem fim numa regra curta.",
+  historia: [
+    ["Fugas e um tio matemático", "De família judia, deixou a Polônia aos 11 anos e foi para a França, onde um tio era professor de matemática. Na guerra, viveu com medo de ser preso e estudou como pôde. Dizia que isso o ensinou a pensar por imagens."],
+    ["Um dia de aula", "Entrou na famosa Escola Normal de Paris e saiu depois de um dia: não gostava da matemática sem figuras que se fazia ali. Foi para outra escola."],
+    ["Liberdade na IBM", "Em 1958, foi trabalhar na IBM, nos Estados Unidos. Lá podia estudar o que quisesse: preços do algodão, ruídos de telefone, rios. Em todos achou o mesmo tipo de irregularidade."]
+  ],
+  conceitos: [
+    ["O conjunto de Mandelbrot", "A regra cabe numa linha: eleve ao quadrado, some um número, repita. Se o resultado não fugir para longe, o ponto é pintado de escuro. Toque na borda para aproximar.", "mandel"],
+    ["Quanto mede o litoral?", "Com uma régua de 100 km dá um valor. Com uma de 1 km, que entra nas baías, dá mais. Com uma de 1 m, muito mais. O comprimento depende da régua."],
+    ["A parte parece o todo", "Quebre um ramo de brócolis e ele parece um brócolis pequeno. Fractal é a forma que continua cheia de detalhes quando você se aproxima."]
+  ],
+  fatos: [
+    ["fato", "Criou a palavra “fractal” em 1975, a partir de uma palavra latina que quer dizer quebrado."],
+    ["fato", "O conjunto que leva seu nome já tinha sido desenhado em 1978 por Robert Brooks e Peter Matelski. As imagens de Mandelbrot, de 1980, o tornaram famoso."],
+    ["fato", "Aos 20 anos, recebeu do tio um artigo de Gaston Julia sobre o assunto e não gostou. Voltou a ele 30 anos depois."],
+    ["lenda", "Que na natureza existem fractais perfeitos. A semelhança se repete algumas vezes e para. O infinito é da matemática."]
+  ],
+  filosofia: ["O irregular também tem ordem?", "Durante séculos, a geometria estudou formas lisas e chamou o resto de confusão. O que você chama de bagunça talvez só espere outro jeito de olhar?"],
+  galeria: ["mandelbrot2", "mandelbrot3", "mandelbrot6"],
+  videos: [["XHIPlHunSYk", "O que são os fractais", "BBC News Brasil", "8 min"], ["2JUAojvFpCo", "O conjunto de Mandelbrot: como funciona", "Jimi Sol", "4 min"]],
+  cartoes: [["O que é um fractal?", "Uma forma que continua cheia de detalhes quando a aproximamos."], ["Por que o litoral não tem um comprimento certo?", "Porque ele cresce quando a régua diminui."], ["Qual é a regra do conjunto de Mandelbrot?", "Elevar ao quadrado, somar um número fixo e repetir."]],
+  quiz: [["Com uma régua menor, o litoral medido fica…", ["menor", "igual", "maior", "reto"], 2, "A régua menor acompanha mais curvas."],
+    ["A palavra “fractal” vem de uma que significa…", ["quebrado", "bonito", "redondo", "grande"], 0, "É parente de fração e fratura."],
+    ["Comece em 0. Eleve ao quadrado e some 1, três vezes. Onde chega?", ["1", "2", "3", "5"], 3, "0 vira 1, depois 2, depois 5. O número 1 foge do conjunto."]],
+  fontes: [MT("Mandelbrot")]
+},
+{
+  id: "grothendieck", nome: "Alexander Grothendieck", chamada: "Subiu tão alto que tudo ficou simples", quem: "Matemático", povo: "Apátrida, na França",
+  nasc: "1928", morte: "2014", local: "Berlim", hoje: "Alemanha", mapa: [52.52, 13.405],
+  capa: "grothendieck1", retrato: "Fotografia do século XX.",
+  resumo: "Menino refugiado, refez a geometria do século XX. Não atacava um problema: criava uma visão tão ampla que ele se desfazia. No auge, largou tudo por suas convicções.",
+  historia: [
+    ["Infância na guerra", "Filho de anarquistas, foi deixado aos cinco anos com uma família em Hamburgo. Na França, ele e a mãe ficaram presos em campos. O pai foi morto em Auschwitz. Ele estudou numa cidadezinha que escondia crianças judias."],
+    ["Por que, e não só como", "Na escola, incomodava-se com livros que ensinavam a calcular volumes sem dizer o que é volume. Sozinho, na faculdade, refez uma teoria que já existia, sem saber."],
+    ["A saída", "Em 1966, recusou-se a ir a Moscou receber a Medalha Fields, em protesto. Em 1970, deixou seu instituto ao saber que havia dinheiro militar. Em 1991, isolou-se numa aldeia dos Pireneus, onde viveu até morrer."]
+  ],
+  conceitos: [
+    ["Uma equação, muitos mundos", "x² + y² = 25 é um círculo? Depende de quais números você aceita. Avance e veja a mesma equação em mundos diferentes. Para ele, a forma verdadeira é tudo isso junto.", "mundos"],
+    ["A noz e o mar", "Há dois jeitos de abrir uma noz: com martelo ou deixando-a na água até a casca amolecer. Ele preferia o segundo. Em vez de força, aumentava a compreensão até o problema ceder."],
+    ["O valor de uma ideia simples", "Dizia que o zero também foi um passo “infantil”, e que a matemática ficou parada por séculos porque ninguém se atreveu a dá-lo."]
+  ],
+  fatos: [
+    ["fato", "Em 1967, deu aulas de matemática numa floresta do Vietnã, para onde a universidade tinha fugido das bombas."],
+    ["fato", "Em 1988, recusou o Prêmio Crafoord. Disse que não precisava do dinheiro."],
+    ["fato", "Suas ferramentas são usadas na prova do último teorema de Fermat."],
+    ["tradicao", "Conta-se que, quando lhe pediram um exemplo de número primo, respondeu 57. Mas 57 é 3 × 19. Virou o “primo de Grothendieck”."]
+  ],
+  filosofia: ["Vale a pena largar tudo por uma convicção?", "Ele abriu mão do cargo, dos prêmios e da companhia dos colegas. Foi coerência ou exagero? Onde você poria o seu limite?"],
+  galeria: ["grothendieck3", "grothendieck4"],
+  videos: [["UTUIoMa1naQ", "O gênio da matemática que desapareceu", "Newsthink", "9 min"]],
+  cartoes: [["Como Grothendieck preferia resolver problemas?", "Ampliando a teoria até a solução aparecer, como a noz que amolece na água."], ["Por que deixou seu instituto em 1970?", "Porque recebia dinheiro militar."], ["Por que 57 é o “primo de Grothendieck”?", "É uma brincadeira: 57 não é primo, é 3 × 19."]],
+  quiz: [["O número 57 é…", ["primo", "divisível por 3", "par", "um quadrado"], 1, "5 + 7 = 12, que é múltiplo de 3."],
+    ["Quais inteiros satisfazem x² + y² = 25?", ["2 e 3", "1 e 5", "3 e 4", "4 e 5"], 2, "9 + 16 = 25."],
+    ["Por que não foi receber a Medalha Fields?", ["Por protesto", "Por doença", "Por medo de avião", "Por esquecimento"], 0, "A cerimônia foi em Moscou, em 1966."]],
+  fontes: [MT("Grothendieck")]
+},
+{
+  id: "robinson", nome: "Julia Robinson", chamada: "Provou que não há receita para tudo", quem: "Matemática", povo: "Estados Unidos",
+  nasc: "1919", morte: "1985", local: "St. Louis, no Missouri", hoje: "Estados Unidos", mapa: [38.627, -90.1994],
+  capa: "robinson1", retrato: "Fotografia de 1975.",
+  frase: ["Preferiria ser lembrada, como um matemático deve ser, pelos teoremas que provei e pelos problemas que resolvi.", "Julia Robinson"],
+  resumo: "Doente, perdeu dois anos de escola. Adulta, passou mais de vinte anos num problema de Hilbert. Suas ideias foram a chave da resposta: nenhum método resolve todas as equações.",
+  historia: [
+    ["Dois anos sem escola", "Aos nove anos teve escarlatina e depois febre reumática. Ficou um ano de cama. Com uma professora particular, três manhãs por semana, recuperou quatro séries em um ano."],
+    ["Um livro e uma regra injusta", "Leu Homens da Matemática, de Bell, e descobriu que existiam matemáticos. Em Berkeley, casou-se com o professor Raphael Robinson. Pela regra da época, não pôde mais dar aula no departamento do marido."],
+    ["Amizade além da fronteira", "Em 1970, o jovem russo Yuri Matiyasevich pôs a peça que faltava. Ela ficou feliz e escreveu a ele. Em plena Guerra Fria, os dois passaram a trabalhar juntos por carta."]
+  ],
+  conceitos: [
+    ["Procurar sem saber quando parar", "Escolha um número e procure três cubos, positivos ou negativos, que somem ele. Às vezes aparece logo. Às vezes, nada. Quando desistir? Esse é o drama do décimo problema.", "cubos"],
+    ["O décimo problema de Hilbert", "Em 1900, Hilbert pediu um método que dissesse, para qualquer equação de coeficientes inteiros, se ela tem solução inteira. A resposta, em 1970, foi: esse método não existe."],
+    ["Não existir também se prova", "Dizer “ninguém achou” é fraco. Ela, Martin Davis, Hilary Putnam e Matiyasevich provaram algo mais forte: ninguém jamais achará."]
+  ],
+  fatos: [
+    ["fato", "Foi a primeira matemática eleita para a Academia Nacional de Ciências dos Estados Unidos, em 1976."],
+    ["fato", "Só então Berkeley lhe ofereceu o cargo de professora titular."],
+    ["fato", "Foi a primeira mulher a presidir a Sociedade Americana de Matemática."],
+    ["tradicao", "Pediram que descrevesse sua semana de trabalho. De segunda a quinta: tentar provar um teorema. Sexta: o teorema é falso."]
+  ],
+  filosofia: ["Saber o que é impossível ajuda?", "Provar que um método não existe parece uma derrota. Mas evita que alguém passe a vida procurando. Que impossível seria bom conhecer?"],
+  galeria: ["robinson4"],
+  videos: [["_kVY_JoSmeA", "Mulheres na matemática: Julia Bowman Robinson", "Monitoria de Matemática da EJA", "5 min"]],
+  cartoes: [["O que pedia o décimo problema de Hilbert?", "Um método para saber se qualquer equação de coeficientes inteiros tem solução inteira."], ["Qual foi a resposta?", "Que esse método não existe."], ["Quem completou a prova em 1970?", "Yuri Matiyasevich, sobre o trabalho de Julia Robinson, Davis e Putnam."]],
+  quiz: [["A equação 2x + 4y = 7 tem solução inteira?", ["Sim, x = 1", "Sim, x = 7", "Não, porque o lado esquerdo é sempre par", "Sim, infinitas"], 2, "2x + 4y é par, e 7 é ímpar."],
+    ["A resposta ao décimo problema de Hilbert foi…", ["o método existe", "ninguém sabe", "só com computador", "o método não existe"], 3, "É um dos grandes resultados do século XX."],
+    ["Como ela queria ser lembrada?", ["Pelos teoremas que provou", "Por ser a primeira mulher", "Pelos prêmios", "Por seus livros"], 0, "Ela disse isso com todas as letras."]],
+  fontes: [MT("Robinson_Julia")]
+},
+{
+  id: "wiles", nome: "Andrew Wiles", chamada: "O sonho de um menino na biblioteca", quem: "Matemático", povo: "Reino Unido",
+  nasc: "1953", morte: "", local: "Cambridge", hoje: "Reino Unido", mapa: [52.2053, 0.1218],
+  capa: "wiles1", retrato: "Fotografia do matemático.",
+  frase: ["Não sou uma pessoa que desiste de um problema.", "Andrew Wiles"],
+  resumo: "Aos dez anos, achou num livro um problema que entendeu na hora e que ninguém resolvia havia três séculos. Trinta anos depois, trabalhando em segredo, conseguiu.",
+  historia: [
+    ["O livro da biblioteca", "Voltando da escola, parou na biblioteca do bairro e abriu um livro sobre o último teorema de Fermat. Era simples de entender e ninguém tinha a prova. Ele decidiu tentar."],
+    ["Sete anos em silêncio", "Em 1986, soube que o teorema sairia de outra ideia, sobre curvas elípticas. Trabalhou em casa por cerca de sete anos e quase não contou a ninguém além da esposa."],
+    ["A queda e a volta", "Em junho de 1993, anunciou a prova em Cambridge. Meses depois, acharam uma falha. Com a ajuda de Richard Taylor, lutou por um ano. Em 19 de setembro de 1994, quando ia desistir, viu a saída. Disse que foi o momento mais importante da sua vida de trabalho."]
+  ],
+  conceitos: [
+    ["Duas listas que combinam", "De um lado, contam-se as soluções de uma equação num relógio de p horas. Do outro, abre-se um produto infinito e leem-se os coeficientes. São mundos distantes. Mude o p e compare os números.", "listas"],
+    ["Uma ponte entre dois mundos", "Wiles provou que muitas curvas elípticas têm uma forma modular como par. Se Fermat estivesse errado, haveria uma curva sem par. Logo, Fermat estava certo."],
+    ["A pergunta de Fermat", "3² + 4² = 5² funciona. Mas não existem inteiros positivos com x³ + y³ = z³, nem com expoente 4, 5 ou qualquer outro maior. A pergunta cabe numa linha. A prova ocupa mais de cem páginas."]
+  ],
+  fatos: [
+    ["fato", "Tinha passado dos 40 anos, idade máxima da Medalha Fields. Em 1998, ganhou uma placa de prata especial."],
+    ["fato", "Recebeu o Prêmio Abel em 2016."],
+    ["fato", "Em 2001, outros matemáticos completaram a ponte para todas as curvas elípticas."],
+    ["lenda", "Que ele encontrou a prova de Fermat. A dele usa ideias do século XX. Se Fermat tinha uma, ninguém sabe qual era."]
+  ],
+  filosofia: ["O que fazer quando se está travado?", "Wiles diz que quem faz matemática precisa aprender a gostar de estar travado. Como você reage quando um problema não anda: larga, insiste ou dá um tempo?"],
+  galeria: ["wiles5", "wiles2", "wiles3"],
+  videos: [["l6ev1lGq0B4", "O homem que resolveu o problema mais famoso do mundo", "Newsthink", "11 min"]],
+  cartoes: [["O que Andrew Wiles provou?", "O último teorema de Fermat."], ["Quantos anos ele tinha quando conheceu o problema?", "Dez."], ["Que dois mundos sua prova ligou?", "O das curvas elípticas e o das formas modulares."]],
+  quiz: [["Qual destas contas é verdadeira?", ["6² + 8² = 10²", "2² + 3² = 4²", "1³ + 2³ = 3³", "3³ + 4³ = 5³"], 0, "36 + 64 = 100. Com cubos, Wiles garante que nunca dá certo."],
+    ["O que aconteceu depois do anúncio de 1993?", ["Nada", "Acharam uma falha na prova", "Ele se aposentou", "Fermat foi desmentido"], 1, "Foi corrigida em 1994."],
+    ["Onde ele conheceu o problema?", ["Na televisão", "Num jornal", "Num livro da biblioteca", "Numa prova"], 2, "Era a biblioteca do bairro."]],
+  fontes: [MT("Wiles"), { t: "MacTutor: o último teorema de Fermat", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Fermat's_last_theorem/" }]
 }
 ];
 window.EPOCAS = [
@@ -2660,9 +3091,9 @@ window.EPOCAS = [
   { nome: "Mundo islâmico", texto: "O encontro da Grécia com a Índia: álgebra, luz e poesia.", ids: ["alkhwarizmi", "thabit", "alhazen", "biruni", "khayyam", "tusi", "kashi"] },
   { nome: "Renascimento", texto: "Mercadores, duelos e letras no lugar de números.", ids: ["fibonacci", "pacioli", "tartaglia", "cardano", "nunes", "viete", "napier"] },
   { nome: "Século XVII", texto: "Coordenadas, acaso, movimento: nasce o cálculo.", ids: ["galileu", "kepler", "descartes", "fermat", "pascal", "huygens", "newton", "leibniz", "bernoulli"] },
-  { nome: "Século das Luzes", texto: "Escrever tudo com clareza e ensinar a todos.", ids: ["chatelet", "euler", "agnesi", "lagrange"] },
-  { nome: "Século XIX", texto: "Provar o impossível, curvar o espaço, contar o infinito.", ids: ["fourier", "germain", "gauss", "cauchy", "lobachevsky", "abel", "galois", "boole", "lovelace", "nightingale", "riemann", "cantor", "kovalevskaya", "poincare"] },
-  { nome: "Séculos XX e XXI", texto: "Simetria, limites da razão e a máquina que calcula.", ids: ["hilbert", "noether", "ramanujan", "godel", "turing", "mirzakhani"] },
+  { nome: "Século das Luzes", texto: "Escrever tudo com clareza e ensinar a todos.", ids: ["chatelet", "euler", "agnesi", "lagrange", "laplace"] },
+  { nome: "Século XIX", texto: "Provar o impossível, curvar o espaço, contar o infinito.", ids: ["fourier", "germain", "gauss", "cauchy", "lobachevsky", "abel", "hamilton", "galois", "weierstrass", "boole", "lovelace", "nightingale", "riemann", "dedekind", "cantor", "kovalevskaya", "poincare"] },
+  { nome: "Séculos XX e XXI", texto: "Limites da razão, máquinas que calculam e um sonho de 350 anos.", ids: ["hilbert", "russell", "noether", "ramanujan", "kolmogorov", "neumann", "godel", "turing", "erdos", "shannon", "johnson", "robinson", "mandelbrot", "grothendieck", "wiles", "mirzakhani"] },
   { nome: "Brasil", texto: "De Souzinha, no tempo do Império, à Medalha Fields.", ids: ["gomesdesouza", "malbatahan", "marialaura", "marilia", "nachbin", "gomide", "manfredo", "elon", "newtondacosta", "ubiratan", "palis", "avila"] }
 ];
 // a ordem das páginas segue a ordem das épocas
@@ -2872,7 +3303,56 @@ window.LEGENDAS = {
   chatelet1: "Émilie du Châtelet, com o compasso na mão.",
   chatelet2: "A casa de Cirey, em gravura antiga.",
   chatelet3: "No livro de Voltaire, ela é a musa que reflete a luz de Newton.",
-  chatelet4: "O livro de física de Émilie, de 1740."
+  chatelet4: "O livro de física de Émilie, de 1740.",
+  laplace1: "Laplace com suas condecorações.",
+  laplace2: "Laplace em 1775, em pintura de Heinsius.",
+  laplace4: "O calorímetro que ele fez com Lavoisier para medir o calor.",
+  hamilton1: "William Rowan Hamilton.",
+  hamilton2: "Placa no lugar onde Hamilton nasceu, em Dublin.",
+  hamilton4: "A ponte Broom, onde ele riscou a fórmula.",
+  hamilton5: "Hamilton em pintura do século XIX.",
+  weierstrass1: "Karl Weierstrass, com sua assinatura.",
+  weierstrass3: "Um trecho da curva de Weierstrass.",
+  dedekind1: "Richard Dedekind quando jovem.",
+  dedekind2: "Dedekind já idoso.",
+  dedekind3: "Selo de 1981, com a fatoração em primos.",
+  dedekind4: "O túmulo de Dedekind, em Braunschweig.",
+  russell1: "Bertrand Russell em 1954.",
+  russell2: "Russell em 1924.",
+  russell4: "Trecho dos Principia: “segue-se daqui, depois de definida a adição, que 1 + 1 = 2”.",
+  russell5: "Busto de Russell em Londres.",
+  neumann1: "John von Neumann, na foto do crachá de Los Alamos.",
+  neumann2: "Diagrama de um programa, feito com Goldstine em 1947.",
+  neumann4: "O túmulo de Von Neumann, em Princeton.",
+  neumann6: "O EDVAC, o computador descrito no relatório de 1945.",
+  kolmogorov1: "Andrei Kolmogorov.",
+  kolmogorov3: "O livro de 1933, que pôs a probabilidade sobre axiomas.",
+  kolmogorov4: "Kolmogorov falando a uma plateia.",
+  kolmogorov5: "Kolmogorov prepara uma palestra.",
+  erdos1: "Paul Erdős em Budapeste, em 1992.",
+  erdos2: "Erdős com Fan Chung e Ronald Graham, em 1986.",
+  erdos3: "O túmulo de Erdős, em Budapeste.",
+  shannon1: "Claude Shannon.",
+  shannon3: "O labirinto e o rato mecânico, no museu do MIT.",
+  shannon4: "Estátua de Shannon, nos Estados Unidos.",
+  johnson1: "Katherine Johnson em 1983.",
+  johnson2: "Katherine Johnson na Nasa, em 1966.",
+  johnson3: "O relatório de 1960, com o nome dela na capa.",
+  johnson5: "Com a Medalha da Liberdade.",
+  johnson6: "Lançamento da Friendship 7, com John Glenn, em 1962.",
+  mandelbrot1: "Benoit Mandelbrot em 2010.",
+  mandelbrot2: "O conjunto de Mandelbrot.",
+  mandelbrot3: "Um detalhe da borda, muito ampliado.",
+  mandelbrot6: "O brócolis romanesco: cada ponta repete o todo.",
+  grothendieck1: "Alexander Grothendieck.",
+  grothendieck3: "Placa em Berlim, no chão da rua onde ele morou, em memória dos perseguidos pelo nazismo.",
+  grothendieck4: "O instituto perto de Paris onde trabalhou até 1970.",
+  robinson1: "Julia Robinson em 1975.",
+  robinson4: "A Aritmética de Diofanto, de 1621: as equações com inteiros já eram um desafio.",
+  wiles1: "Andrew Wiles.",
+  wiles2: "Wiles diante do monumento a Fermat, na França.",
+  wiles3: "Selo tcheco do ano 2000: a equação de Fermat, com a prova carimbada por cima.",
+  wiles5: "Andrew Wiles em Boston, em 1995."
 };
 
 // Na sala de aula: [ano sugerido, assunto, atividade, resposta]
@@ -2968,6 +3448,22 @@ Object.assign(window.SALA, {
   bernoulli: ["8º ano", "Probabilidade", "Cada aluno lança uma moeda 20 vezes e anota a porcentagem de caras. Depois somem os resultados da turma toda. Qual número fica mais perto de 50%?", "Quase sempre, o da turma. Com 30 alunos são 600 lançamentos, e a variação costuma ser bem menor que a de cada um."],
   chatelet: ["9º ano", "Grandezas ao quadrado", "A distância de freada cresce com o quadrado da velocidade. A 40 km/h, um carro freia em 8 m. Quantos metros precisa a 80 km/h? E a 120 km/h?", "A 80 km/h, 4 × 8 = 32 m. A 120 km/h, 9 × 8 = 72 m. Isso sem contar o tempo de reação de quem dirige."]
 });
+Object.assign(window.SALA, {
+  laplace: ["8º ano", "Probabilidade", "Ao lançar dois dados comuns, qual soma é mais provável? Faça uma tabela com os 36 resultados e calcule a chance da soma 7 e da soma 12.", "A soma 7, com 6 casos: {6/36} = {1/6}. A soma 12 só sai com 6 e 6: {1/36}."],
+  hamilton: ["6º ano", "A ordem das operações", "Pegue um livro com a capa para cima. Gire 90° no plano da mesa e depois tombe-o para a frente. Recomece e faça os dois giros na ordem contrária. Ficou igual? Dê outros exemplos em que a ordem muda o resultado.", "Não fica igual. Outros exemplos: meia e sapato; 5 − 3 e 3 − 5; 8 ÷ 2 e 2 ÷ 8. Na soma e na multiplicação de números, a ordem não importa."],
+  weierstrass: ["9º ano", "Gráficos e aproximação", "Num aplicativo de gráficos, desenhe y = x² e aproxime muito um ponto. O que acontece com a curva? Faça o mesmo com y = |x| no ponto 0.", "A parábola vai parecendo uma reta: é a tangente. O bico de |x| continua bico, por mais que se aproxime."],
+  dedekind: ["8º ano", "Números irracionais", "Sem a tecla de raiz, prenda √2 entre dois números com uma casa decimal. Depois com duas casas e com três. Confira elevando ao quadrado.", "1,4 e 1,5; 1,41 e 1,42; 1,414 e 1,415. Por exemplo, 1,414² = 1,999396 e 1,415² = 2,002225."],
+  russell: ["9º ano", "Lógica", "Em grupo, analisem: 1) “Esta frase é falsa.” 2) “Toda regra tem exceção.” 3) “Nunca diga nunca.” Qual delas não pode ser nem verdadeira nem falsa?", "A primeira: se for verdadeira, é falsa; se for falsa, é verdadeira. A segunda só pode ser falsa: se fosse verdadeira, ela mesma teria exceção. A terceira é um conselho, não uma afirmação."],
+  neumann: ["7º ano", "Dividir em partes justas", "Em duplas, um corta uma tira de papel em duas partes e o outro escolhe a sua. Repitam trocando os papéis e meçam. Onde é melhor cortar? E como fazer com três pessoas?", "No meio: assim o pior pedaço possível é o maior. Com três, uma saída é cortar em três partes e quem cortou ficar com a última. As partes devem ser iguais."],
+  kolmogorov: ["8º ano", "Probabilidade e conjuntos", "De 40 alunos, 20 gostam de futebol, 16 de vôlei e 8 dos dois. Sorteando um aluno, qual é a chance de ele gostar de pelo menos um? E de nenhum?", "20 + 16 − 8 = 28 alunos: {28/40} = 70%. De nenhum: 12 alunos, 30%."],
+  erdos: ["7º ano", "Contagem e lógica", "Numa festa com seis pessoas, todos se cumprimentam uma vez. Quantos apertos de mão? Desenhe os seis pontos e pinte as linhas de duas cores. Alguém da turma escapa de um triângulo de uma cor só?", "São 15 apertos: 5 + 4 + 3 + 2 + 1. Ninguém escapa. De cada ponto saem 5 linhas, e ao menos 3 têm a mesma cor. Se os pontos do outro lado tiverem entre si uma linha dessa cor, fecha o triângulo. Se não, eles formam um da outra cor."],
+  shannon: ["6º ano", "Potências de 2", "Um colega pensa num número de 1 a 100. Só pode responder “sim” ou “não”. Com quantas perguntas você garante a resposta? Descubra a melhor estratégia.", "Sete, perguntando sempre pela metade: “é maior que 50?”. Com 6 perguntas distinguimos 64 casos, o que é pouco. Com 7, são 128."],
+  johnson: ["9º ano", "Velocidade e circunferência", "Uma nave dá a volta na Terra num círculo de 6.600 km de raio, a 28.000 km/h. Quanto tempo leva uma volta? Use π = 3,14.", "A volta tem 2 × 3,14 × 6.600 = 41.448 km. O tempo é 41.448 ÷ 28.000 ≈ 1,48 h, perto de 1 hora e 29 minutos. Foi parecido com o voo de Glenn."],
+  mandelbrot: ["8º ano", "Medida e escala", "Num mapa, meça um trecho do litoral do Rio com passos de compasso de 2 cm. Repita com passos de 1 cm e de 0,5 cm. O que acontece com o comprimento?", "Ele cresce quando o passo diminui, porque os passos curtos entram nas curvas. O valor depende do mapa: compare os resultados dos grupos."],
+  grothendieck: ["8º ano", "Equações e conjuntos numéricos", "Ache todos os pares de números inteiros com x² + y² = 25. Não esqueça os negativos e o zero. Depois ache um par de decimais que também sirva.", "São 12 pares: (±5, 0), (0, ±5), (±3, ±4) e (±4, ±3). Com decimais, por exemplo, 1,4 e 4,8, pois 1,96 + 23,04 = 25."],
+  robinson: ["9º ano", "Equações com inteiros", "Com moedas de 2 e de 5 numa terra imaginária, quais valores inteiros você consegue pagar sem troco? E com moedas de 4 e de 6?", "Com 2 e 5, todos, menos 1 e 3. Com 4 e 6, só pares a partir de 4: a soma de dois pares nunca é ímpar. Para esse tipo de equação existe um método. Para todas as equações, não existe."],
+  wiles: ["9º ano", "Teorema de Pitágoras e potências", "Ache três ternos de inteiros positivos com x² + y² = z². Depois procure um com x³ + y³ = z³, com números até 12. Qual tentativa chega mais perto?", "Por exemplo: 3, 4, 5; 5, 12, 13; 8, 15, 17. Com cubos não existe. A quase solução é 9³ + 10³ = 1.729 e 12³ = 1.728: errou por 1."]
+});
 window.IDEIAS = [
 {
   id: "zero", sinal: "0", nome: "O zero", chamada: "O nada que virou número",
@@ -3037,6 +3533,7 @@ window.IDEIAS = [
     ["Itália, 1638", "Galileu nota que há tantos quadrados perfeitos quanto números, embora pareçam menos. Conclui que “maior” e “menor” não servem para o infinito.", "galileu"],
     ["Paris, 1821", "Cauchy doma as somas infinitas com a ideia de margem de erro.", "cauchy"],
     ["Halle, 1874", "Cantor prova que os números reais são mais numerosos que os naturais. Há mais de um infinito.", "cantor"],
+    ["Braunschweig, 1888", "Dedekind transforma a surpresa em definição: infinito é o que tem o tamanho de uma parte de si mesmo.", "dedekind"],
     ["Alemanha, 1925", "Hilbert declara: “Ninguém nos expulsará do paraíso que Cantor criou”.", "hilbert"],
     ["Século XX", "Gödel e Paul Cohen mostram que uma pergunta de Cantor sobre os tamanhos do infinito não pode ser decidida com as regras usuais.", "godel"]
   ],

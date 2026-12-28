@@ -1718,5 +1718,397 @@ window.CREDITOS={
   "licenca": "Public domain",
   "licencaUrl": "",
   "pagina": "https://commons.wikimedia.org/wiki/File:Institutions_de_physique_Du_Ch%C3%A2telet_couverture.jpg"
+ },
+ "laplace1": {
+  "arquivo": "img/laplace1.jpg",
+  "titulo": "Laplace, Pierre-Simon, marquis de.jpg",
+  "autor": "James Posselwhite",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Laplace,_Pierre-Simon,_marquis_de.jpg"
+ },
+ "laplace2": {
+  "arquivo": "img/laplace2.jpg",
+  "titulo": "Pierre-Simon de Laplace by Johann Ernst Heinsius (1775).jpg",
+  "autor": "Johann Ernst Heinsius",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pierre-Simon_de_Laplace_by_Johann_Ernst_Heinsius_(1775).jpg"
+ },
+ "laplace4": {
+  "arquivo": "img/laplace4.jpg",
+  "titulo": "Calorimeter of Lavoisier and La Place plate xi the s1784m49j 3f462600t dl full size.jpg",
+  "autor": "Lascelles, Henry; Paas, John, 1790-1832",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Calorimeter_of_Lavoisier_and_La_Place_plate_xi_the_s1784m49j_3f462600t_dl_full_size.jpg"
+ },
+ "hamilton1": {
+  "arquivo": "img/hamilton1.jpg",
+  "titulo": "William Rowan Hamilton portrait oval combined.png",
+  "autor": "Autor desconhecido",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:William_Rowan_Hamilton_portrait_oval_combined.png"
+ },
+ "hamilton2": {
+  "arquivo": "img/hamilton2.jpg",
+  "titulo": "William Rowan Hamilton Plaque.jpg",
+  "autor": "Dwmalone",
+  "licenca": "CC BY 4.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:William_Rowan_Hamilton_Plaque.jpg"
+ },
+ "hamilton4": {
+  "arquivo": "img/hamilton4.jpg",
+  "titulo": "Broome Bridge on the Royal Canal.jpg",
+  "autor": "JP",
+  "licenca": "CC BY-SA 2.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Broome_Bridge_on_the_Royal_Canal.jpg"
+ },
+ "hamilton5": {
+  "arquivo": "img/hamilton5.jpg",
+  "titulo": "William Rowan Hamilton painting.jpg",
+  "autor": "Autor desconhecido",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:William_Rowan_Hamilton_painting.jpg"
+ },
+ "weierstrass1": {
+  "arquivo": "img/weierstrass1.jpg",
+  "titulo": "Karl Weierstrass.jpg",
+  "autor": "Autor não informado",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Karl_Weierstrass.jpg"
+ },
+ "weierstrass3": {
+  "arquivo": "img/weierstrass3.jpg",
+  "titulo": "Weierstrass functionAMD.png",
+  "autor": "Prokofiev",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Weierstrass_functionAMD.png"
+ },
+ "dedekind1": {
+  "arquivo": "img/dedekind1.jpg",
+  "titulo": "ETH-BIB-Dedekind, Julius Wilhelm Richard (1831-1916)-Portrait-Portr 11953.tif (cropped).jpg",
+  "autor": "Johannes Ganz",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Dedekind,_Julius_Wilhelm_Richard_(1831-1916)-Portrait-Portr_11953.tif_(cropped).jpg"
+ },
+ "dedekind2": {
+  "arquivo": "img/dedekind2.jpg",
+  "titulo": "Richard Dedekind 1900s.jpg",
+  "autor": "Unknown (Mondadori Publishers)",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Richard_Dedekind_1900s.jpg"
+ },
+ "dedekind3": {
+  "arquivo": "img/dedekind3.jpg",
+  "titulo": "Stamp GDR 1981 Richard Dedekind.jpg",
+  "autor": "Correio da Alemanha Oriental",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Stamp_GDR_1981_Richard_Dedekind.jpg"
+ },
+ "dedekind4": {
+  "arquivo": "img/dedekind4.jpg",
+  "titulo": "Braunschweig Hauptfriedhof Richard Dedekind 01.jpg",
+  "autor": "Joern M",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Braunschweig_Hauptfriedhof_Richard_Dedekind_01.jpg"
+ },
+ "russell1": {
+  "arquivo": "img/russell1.jpg",
+  "titulo": "Bertrand Russell 1954.jpg",
+  "autor": "Unknown (Mondadori Publishers)",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bertrand_Russell_1954.jpg"
+ },
+ "russell2": {
+  "arquivo": "img/russell2.jpg",
+  "titulo": "Bertrand Russell in 1924.jpg",
+  "autor": "Autor desconhecido",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bertrand_Russell_in_1924.jpg"
+ },
+ "russell4": {
+  "arquivo": "img/russell4.jpg",
+  "titulo": "Principia Mathematica 54-43.png",
+  "autor": "Whitehead and Russell",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Principia_Mathematica_54-43.png"
+ },
+ "russell5": {
+  "arquivo": "img/russell5.jpg",
+  "titulo": "Bust Of Bertrand Russell-Red Lion Square-London.jpg",
+  "autor": "Lonpicman",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bust_Of_Bertrand_Russell-Red_Lion_Square-London.jpg"
+ },
+ "neumann1": {
+  "arquivo": "img/neumann1.jpg",
+  "titulo": "Vonneumann-john r.jpg",
+  "autor": "Los Alamos National Laboratory",
+  "licenca": "Attribution",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vonneumann-john_r.jpg"
+ },
+ "neumann2": {
+  "arquivo": "img/neumann2.jpg",
+  "titulo": "Flow chart of Planning and coding of problems for an electronic computing instrument, 1947.jpg",
+  "autor": "Goldstine, Herman Heine, and John Von Neumann.",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Flow_chart_of_Planning_and_coding_of_problems_for_an_electronic_computing_instrument,_1947.jpg"
+ },
+ "neumann4": {
+  "arquivo": "img/neumann4.jpg",
+  "titulo": "John von neumann tomb 2004.jpg",
+  "autor": "Antonio Giovanni Colombo",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "pagina": "https://commons.wikimedia.org/wiki/File:John_von_neumann_tomb_2004.jpg"
+ },
+ "neumann6": {
+  "arquivo": "img/neumann6.jpg",
+  "titulo": "Edvac.jpg",
+  "autor": "Autor não informado",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Edvac.jpg"
+ },
+ "kolmogorov1": {
+  "arquivo": "img/kolmogorov1.jpg",
+  "titulo": "Andrej Nikolajewitsch Kolmogorov.jpg",
+  "autor": "Konrad Jacobs",
+  "licenca": "CC BY-SA 2.0 de",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Andrej_Nikolajewitsch_Kolmogorov.jpg"
+ },
+ "kolmogorov3": {
+  "arquivo": "img/kolmogorov3.jpg",
+  "titulo": "Kolmogoroff Grundbegriffe.png",
+  "autor": "KurtSchwitters",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Kolmogoroff_Grundbegriffe.png"
+ },
+ "kolmogorov4": {
+  "arquivo": "img/kolmogorov4.jpg",
+  "titulo": "Математик Андрей Колмогоров в аудитории.jpg",
+  "autor": "Vsevolod Tarasevich",
+  "licenca": "CC BY 4.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA_%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9_%D0%9A%D0%BE%D0%BB%D0%BC%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B2_%D0%B2_%D0%B0%D1%83%D0%B4%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8.jpg"
+ },
+ "kolmogorov5": {
+  "arquivo": "img/kolmogorov5.jpg",
+  "titulo": "Kolm lect prep.jpg",
+  "autor": "Terrence L. Fine",
+  "licenca": "CC BY 2.5",
+  "licencaUrl": "https://creativecommons.org/licenses/by/2.5",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Kolm_lect_prep.jpg"
+ },
+ "erdos1": {
+  "arquivo": "img/erdos1.jpg",
+  "titulo": "Erdos budapest fall 1992 (cropped).jpg",
+  "autor": "Kmhkmh",
+  "licenca": "CC BY 3.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Erdos_budapest_fall_1992_(cropped).jpg"
+ },
+ "erdos2": {
+  "arquivo": "img/erdos2.jpg",
+  "titulo": "Ronald graham couple with erdos 1986.jpg",
+  "autor": "Che Graham",
+  "licenca": "CC BY 3.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ronald_graham_couple_with_erdos_1986.jpg"
+ },
+ "erdos3": {
+  "arquivo": "img/erdos3.jpg",
+  "titulo": "Erdős Pál sírja.jpg",
+  "autor": "Dr Varga József",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Erd%C5%91s_P%C3%A1l_s%C3%ADrja.jpg"
+ },
+ "shannon1": {
+  "arquivo": "img/shannon1.jpg",
+  "titulo": "C.E. Shannon. Tekniska museet 43069 (2x3 crop).jpg",
+  "autor": "Unknown photographer, Bell Telephone Laboratories",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:C.E._Shannon._Tekniska_museet_43069_(2x3_crop).jpg"
+ },
+ "shannon3": {
+  "arquivo": "img/shannon3.jpg",
+  "titulo": "Theseus Maze by Claude Shannon, 1952 - MIT Museum - DSC03702.JPG",
+  "autor": "Daderot",
+  "licenca": "CC0",
+  "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Theseus_Maze_by_Claude_Shannon,_1952_-_MIT_Museum_-_DSC03702.JPG"
+ },
+ "shannon4": {
+  "arquivo": "img/shannon4.jpg",
+  "titulo": "AT&T Claude Shannon Statue (rotated).jpg",
+  "autor": "BobTheBryan",
+  "licenca": "CC BY-SA 4.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:AT%26T_Claude_Shannon_Statue_(rotated).jpg"
+ },
+ "johnson1": {
+  "arquivo": "img/johnson1.jpg",
+  "titulo": "Katherine Johnson 1983.jpg",
+  "autor": "NASA",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Katherine_Johnson_1983.jpg"
+ },
+ "johnson2": {
+  "arquivo": "img/johnson2.jpg",
+  "titulo": "Katherine Johnson at NASA, in 1966.jpg",
+  "autor": "Adam Cuerden",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Katherine_Johnson_at_NASA,_in_1966.jpg"
+ },
+ "johnson3": {
+  "arquivo": "img/johnson3.jpg",
+  "titulo": "Johnson NASA Paper.jpg",
+  "autor": "NASA",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Johnson_NASA_Paper.jpg"
+ },
+ "johnson5": {
+  "arquivo": "img/johnson5.jpg",
+  "titulo": "Katherine Johnson medal.jpeg",
+  "autor": "Bill Ingalls",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Katherine_Johnson_medal.jpeg"
+ },
+ "johnson6": {
+  "arquivo": "img/johnson6.jpg",
+  "titulo": "Launch of Friendship 7 - GPN-2000-000686.jpg",
+  "autor": "NASA/photographer unknown",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Launch_of_Friendship_7_-_GPN-2000-000686.jpg"
+ },
+ "mandelbrot1": {
+  "arquivo": "img/mandelbrot1.jpg",
+  "titulo": "Benoit Mandelbrot, TED 2010 (3x4 cropped).jpg",
+  "autor": "Steve Jurvetson",
+  "licenca": "CC BY 2.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Benoit_Mandelbrot,_TED_2010_(3x4_cropped).jpg"
+ },
+ "mandelbrot2": {
+  "arquivo": "img/mandelbrot2.jpg",
+  "titulo": "Mandel zoom 00 mandelbrot set.jpg",
+  "autor": "Created by Wolfgang Beyer with the program Ultra Fractal 3.",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mandel_zoom_00_mandelbrot_set.jpg"
+ },
+ "mandelbrot3": {
+  "arquivo": "img/mandelbrot3.jpg",
+  "titulo": "Mandel zoom 04 seehorse tail.jpg",
+  "autor": "Created by Wolfgang Beyer with the program Ultra Fractal 3.",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mandel_zoom_04_seehorse_tail.jpg"
+ },
+ "mandelbrot6": {
+  "arquivo": "img/mandelbrot6.jpg",
+  "titulo": "Romanesco Brassica oleracea Richard Bartz.jpg",
+  "autor": "Richard Bartz, Munich aka Makro Freak",
+  "licenca": "CC BY-SA 2.5",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Romanesco_Brassica_oleracea_Richard_Bartz.jpg"
+ },
+ "grothendieck1": {
+  "arquivo": "img/grothendieck1.jpg",
+  "titulo": "Alexander Grothendieck.jpg",
+  "autor": "Konrad Jacobs, Erlangen, Copyright by MFO",
+  "licenca": "CC BY-SA 2.0 de",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Alexander_Grothendieck.jpg"
+ },
+ "grothendieck3": {
+  "arquivo": "img/grothendieck3.jpg",
+  "titulo": "Stolperstein Brunnenstr 165 (Mitte) Alexander Grothendieck.jpg",
+  "autor": "OTFW, Berlin",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Stolperstein_Brunnenstr_165_(Mitte)_Alexander_Grothendieck.jpg"
+ },
+ "grothendieck4": {
+  "arquivo": "img/grothendieck4.jpg",
+  "titulo": "IHES main building.jpg",
+  "autor": "Autor não informado",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "pagina": "https://commons.wikimedia.org/wiki/File:IHES_main_building.jpg"
+ },
+ "robinson1": {
+  "arquivo": "img/robinson1.jpg",
+  "titulo": "Julia Robinson 1975 (re-scanned).jpg",
+  "autor": "George Bergman",
+  "licenca": "CC BY-SA 4.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Julia_Robinson_1975_(re-scanned).jpg"
+ },
+ "robinson4": {
+  "arquivo": "img/robinson4.jpg",
+  "titulo": "Diophantus title I 1621.jpg",
+  "autor": "Facsimile",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Diophantus_title_I_1621.jpg"
+ },
+ "wiles1": {
+  "arquivo": "img/wiles1.jpg",
+  "titulo": "Andrew wiles1-3.jpg",
+  "autor": "C. J. Mozzochi, Princeton N.J",
+  "licenca": "Attribution",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Andrew_wiles1-3.jpg"
+ },
+ "wiles2": {
+  "arquivo": "img/wiles2.jpg",
+  "titulo": "Wiles vor Sockel.JPG",
+  "autor": "Klaus Barner",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Wiles_vor_Sockel.JPG"
+ },
+ "wiles3": {
+  "arquivo": "img/wiles3.jpg",
+  "titulo": "Czech stamp 2000 m259.jpg",
+  "autor": "Z. Ziegler, M. Ondrachek",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Czech_stamp_2000_m259.jpg"
+ },
+ "wiles5": {
+  "arquivo": "img/wiles5.jpg",
+  "titulo": "Andrew Wiles, Boston 1995.JPG",
+  "autor": "Klaus Barner",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Andrew_Wiles,_Boston_1995.JPG"
  }
 };

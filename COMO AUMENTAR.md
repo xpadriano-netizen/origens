@@ -8,8 +8,8 @@
 5. Rodar `node montar.js` (atualiza créditos e o uso sem internet). `node montar.js --icones` refaz o ícone.
 6. Testar no tamanho do celular antes de publicar.
 
-Já feitos: 86. Meta: 100. Última leva: Laplace, Hamilton, Weierstrass, Dedekind, Russell, Von Neumann, Kolmogorov, Erdős, Shannon, Katherine Johnson, Mandelbrot, Grothendieck, Julia Robinson, Andrew Wiles.
-A frase da tela inicial que diz “Oitenta e seis vidas...” (no `index.html`) precisa mudar junto.
+Já feitos: 100. Meta alcançada em dezembro de 2026.
+A frase da tela inicial que diz “Cem vidas...” (no `index.html`) precisa mudar junto.
 A ordem das páginas segue sozinha a ordem dos `ids` em `EPOCAS`.
 Rever de tempos em tempos a página de Riemann: em novembro de 2026 foi anunciada uma prova da hipótese, ainda em exame.
 
