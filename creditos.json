@@ -366,5 +366,637 @@
   "licenca": "Public domain",
   "licencaUrl": "",
   "pagina": "https://commons.wikimedia.org/wiki/File:Image-Al-Kit%C4%81b_al-mu%E1%B8%ABta%E1%B9%A3ar_f%C4%AB_%E1%B8%A5is%C4%81b_al-%C4%9Fabr_wa-l-muq%C4%81bala.jpg"
+ },
+ "liuhui1": {
+  "arquivo": "img/liuhui1.jpg",
+  "titulo": "Liu hui.jpg",
+  "autor": "Unknown",
+  "licenca": "CC BY-SA 4.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Liu_hui.jpg"
+ },
+ "liuhui2": {
+  "arquivo": "img/liuhui2.jpg",
+  "titulo": "Sea island survey.jpg",
+  "autor": "Liu Hui",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Sea_island_survey.jpg"
+ },
+ "alhazen1": {
+  "arquivo": "img/alhazen1.jpg",
+  "titulo": "Ibn al-Haytham crop.jpg",
+  "autor": "Adolph Boÿ, engraved by Jeremias Falck. Used as the frontispiece to Johannes Hevelius, Sel",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ibn_al-Haytham_crop.jpg"
+ },
+ "alhazen2": {
+  "arquivo": "img/alhazen2.jpg",
+  "titulo": "Thesaurus opticus Titelblatt.jpg",
+  "autor": "Unknown illustratorUnknown illustrator",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Thesaurus_opticus_Titelblatt.jpg"
+ },
+ "alhazen3": {
+  "arquivo": "img/alhazen3.jpg",
+  "titulo": "Alhazen1652.png",
+  "autor": "Copy of the Kitab al-Manazir (MS Fatih 3212, vol. 1, fol. 81b, Süleimaniye Mosque Library,",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Alhazen1652.png"
+ },
+ "khayyam1": {
+  "arquivo": "img/khayyam1.jpg",
+  "titulo": "Hakim Omar Khayam - panoramio.jpg",
+  "autor": "Alireza Javaheri",
+  "licenca": "CC BY 3.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Hakim_Omar_Khayam_-_panoramio.jpg"
+ },
+ "khayyam2": {
+  "arquivo": "img/khayyam2.jpg",
+  "titulo": "Mausoleum of Omar Khayyám.jpg",
+  "autor": "Ninara from Helsinki, Finland",
+  "licenca": "CC BY 2.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Omar_Khayy%C3%A1m.jpg"
+ },
+ "bhaskara1": {
+  "arquivo": "img/bhaskara1.jpg",
+  "titulo": "Page from Lilavati, the first volume of Siddhānta Śiromaṇī. Use of the Pythagorean theorem in the corner.jpg",
+  "autor": "17th century artist",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Page_from_Lilavati,_the_first_volume_of_Siddh%C4%81nta_%C5%9Airoma%E1%B9%87%C4%AB._Use_of_the_Pythagorean_theorem_in_the_corner.jpg"
+ },
+ "madhava1": {
+  "arquivo": "img/madhava1.jpg",
+  "titulo": "Koodal Maanikka temple.jpg",
+  "autor": "Krishnanow",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Koodal_Maanikka_temple.jpg"
+ },
+ "madhava2": {
+  "arquivo": "img/madhava2.jpg",
+  "titulo": "Pages from Yuktibhasa.jpg",
+  "autor": "Jyesthadeva (author) J. L. Whish (collector)",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pages_from_Yuktibhasa.jpg"
+ },
+ "fibonacci1": {
+  "arquivo": "img/fibonacci1.jpg",
+  "titulo": "Leonardo Fibonacci.JPG",
+  "autor": "Taty2007",
+  "licenca": "CC BY-SA 4.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Leonardo_Fibonacci.JPG"
+ },
+ "fibonacci2": {
+  "arquivo": "img/fibonacci2.jpg",
+  "titulo": "Liber abbaci magliab f124r.jpg",
+  "autor": "",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Liber_abbaci_magliab_f124r.jpg"
+ },
+ "cardano1": {
+  "arquivo": "img/cardano1.jpg",
+  "titulo": "Girolamo Cardano. Stipple engraving by R. Cooper. Wellcome V0001004.jpg",
+  "autor": "",
+  "licenca": "CC BY 4.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Girolamo_Cardano._Stipple_engraving_by_R._Cooper._Wellcome_V0001004.jpg"
+ },
+ "cardano2": {
+  "arquivo": "img/cardano2.jpg",
+  "titulo": "Cardano, Girolamo – De subtilitate, 1559 – BEIC 3024364.jpg",
+  "autor": "Girolamo Cardano",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cardano,_Girolamo_%E2%80%93_De_subtilitate,_1559_%E2%80%93_BEIC_3024364.jpg"
+ },
+ "cardano3": {
+  "arquivo": "img/cardano3.jpg",
+  "titulo": "Niccolò Tartaglia.jpg",
+  "autor": "",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Niccol%C3%B2_Tartaglia.jpg"
+ },
+ "viete1": {
+  "arquivo": "img/viete1.jpg",
+  "titulo": "Francois Viete.jpg",
+  "autor": "",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Francois_Viete.jpg"
+ },
+ "viete2": {
+  "arquivo": "img/viete2.jpg",
+  "titulo": "Viète - Opere, 1646 - 4260358.tif",
+  "autor": "Viète, François",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Vi%C3%A8te_-_Opere,_1646_-_4260358.tif"
+ },
+ "napier1": {
+  "arquivo": "img/napier1.jpg",
+  "titulo": "John Napier of Merchiston, 1616.jpg",
+  "autor": "Autor desconhecido",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:John_Napier_of_Merchiston,_1616.jpg"
+ },
+ "napier2": {
+  "arquivo": "img/napier2.jpg",
+  "titulo": "Logarithms book Napier.jpg",
+  "autor": "John Napier",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Logarithms_book_Napier.jpg"
+ },
+ "napier3": {
+  "arquivo": "img/napier3.jpg",
+  "titulo": "Merchiston castle.jpg",
+  "autor": "Autor desconhecido",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Merchiston_castle.jpg"
+ },
+ "descartes1": {
+  "arquivo": "img/descartes1.jpg",
+  "titulo": "Frans Hals - Portret van René Descartes.jpg",
+  "autor": "After Frans Hals",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg"
+ },
+ "descartes2": {
+  "arquivo": "img/descartes2.jpg",
+  "titulo": "Dispute of Queen Cristina Vasa and Rene Descartes.png",
+  "autor": "Nils Forsberg",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Dispute_of_Queen_Cristina_Vasa_and_Rene_Descartes.png"
+ },
+ "descartes3": {
+  "arquivo": "img/descartes3.jpg",
+  "titulo": "Handwritten letter by Descartes December 1638.jpg",
+  "autor": "PHGCOM",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Handwritten_letter_by_Descartes_December_1638.jpg"
+ },
+ "fermat1": {
+  "arquivo": "img/fermat1.jpg",
+  "titulo": "Pierre de Fermat.jpg",
+  "autor": "Autor desconhecido",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pierre_de_Fermat.jpg"
+ },
+ "fermat2": {
+  "arquivo": "img/fermat2.jpg",
+  "titulo": "Diophantus-II-8-Fermat.jpg",
+  "autor": "",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Diophantus-II-8-Fermat.jpg"
+ },
+ "pascal1": {
+  "arquivo": "img/pascal1.jpg",
+  "titulo": "Blaise Pascal Versailles, circa 1690.JPG",
+  "autor": "unknown; a copy of the painting of François II Quesnel, which was made for Gérard Edelinck",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Blaise_Pascal_Versailles,_circa_1690.JPG"
+ },
+ "pascal2": {
+  "arquivo": "img/pascal2.jpg",
+  "titulo": "Pascaline-CnAM 823-1-IMG 1506-black.jpg",
+  "autor": "Rama",
+  "licenca": "CC BY-SA 3.0 fr",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pascaline-CnAM_823-1-IMG_1506-black.jpg"
+ },
+ "pascal3": {
+  "arquivo": "img/pascal3.jpg",
+  "titulo": "Florin Périer measuring the mercury level in a Torricelli barometer near the top of the Puy de Dôme.jpg",
+  "autor": "Dargent, Yan, 1824-1899, engraver; Figuier, Louis, 1819-1894.",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Florin_P%C3%A9rier_measuring_the_mercury_level_in_a_Torricelli_barometer_near_the_top_of_the_Puy_de_D%C3%B4me.jpg"
+ },
+ "newton1": {
+  "arquivo": "img/newton1.jpg",
+  "titulo": "Portrait of Sir Isaac Newton, 1689 (brightened).jpg",
+  "autor": "Godfrey Kneller",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg"
+ },
+ "newton2": {
+  "arquivo": "img/newton2.jpg",
+  "titulo": "NewtonsPrincipia.jpg",
+  "autor": "Isaac Newton",
+  "licenca": "CC0",
+  "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "pagina": "https://commons.wikimedia.org/wiki/File:NewtonsPrincipia.jpg"
+ },
+ "newton3": {
+  "arquivo": "img/newton3.jpg",
+  "titulo": "Newton's tree, Botanic Gardens, Cambridge (sign).jpg",
+  "autor": "Azeira",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Newton%27s_tree,_Botanic_Gardens,_Cambridge_(sign).jpg"
+ },
+ "leibniz1": {
+  "arquivo": "img/leibniz1.jpg",
+  "titulo": "Christoph Bernhard Francke - Bildnis des Philosophen Leibniz (ca. 1695).jpg",
+  "autor": "Christoph Bernhard Francke",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Christoph_Bernhard_Francke_-_Bildnis_des_Philosophen_Leibniz_(ca._1695).jpg"
+ },
+ "leibniz2": {
+  "arquivo": "img/leibniz2.jpg",
+  "titulo": "Leibniz Calculator.jpg",
+  "autor": "Gottfried Wilhelm Leibniz Bibliothek – Niedersächsische Landesbibliothek (Hannover)",
+  "licenca": "CC BY-SA 4.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Leibniz_Calculator.jpg"
+ },
+ "leibniz3": {
+  "arquivo": "img/leibniz3.jpg",
+  "titulo": "Diagram of I Ching hexagrams owned by Gottfried Wilhelm Leibniz, 1701.jpg",
+  "autor": "Autor desconhecido",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Diagram_of_I_Ching_hexagrams_owned_by_Gottfried_Wilhelm_Leibniz,_1701.jpg"
+ },
+ "euler1": {
+  "arquivo": "img/euler1.jpg",
+  "titulo": "Leonhard Euler - Jakob Emanuel Handmann (Kunstmuseum Basel).jpg",
+  "autor": "Jakob Emanuel Handmann",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Leonhard_Euler_-_Jakob_Emanuel_Handmann_(Kunstmuseum_Basel).jpg"
+ },
+ "euler2": {
+  "arquivo": "img/euler2.jpg",
+  "titulo": "Konigsberg bridges.png",
+  "autor": "Bogdan Giuşcă",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Konigsberg_bridges.png"
+ },
+ "euler3": {
+  "arquivo": "img/euler3.jpg",
+  "titulo": "Euler-10 Swiss Franc banknote (front).jpg",
+  "autor": "User:Pascal.Tesson",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Euler-10_Swiss_Franc_banknote_(front).jpg"
+ },
+ "agnesi1": {
+  "arquivo": "img/agnesi1.jpg",
+  "titulo": "Maria Gaetana Agnesi.jpg",
+  "autor": "Autor desconhecido",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Maria_Gaetana_Agnesi.jpg"
+ },
+ "agnesi2": {
+  "arquivo": "img/agnesi2.jpg",
+  "titulo": "Il frontispizio delle Instituzioni analitiche dell' Agnesi.png",
+  "autor": "Maria Gaetana Agnesi",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Il_frontispizio_delle_Instituzioni_analitiche_dell%27_Agnesi.png"
+ },
+ "agnesi3": {
+  "arquivo": "img/agnesi3.jpg",
+  "titulo": "Il diploma di nomina dell' Agnesi all' Università di Bologna.png",
+  "autor": "Administrative document",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Il_diploma_di_nomina_dell%27_Agnesi_all%27_Universit%C3%A0_di_Bologna.png"
+ },
+ "germain1": {
+  "arquivo": "img/germain1.jpg",
+  "titulo": "Germain - Œuvres philosophiques, 1896 (Illustration page 4).jpg",
+  "autor": "s:fr:Auteur:Sophie Germain",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Germain_-_%C5%92uvres_philosophiques,_1896_(Illustration_page_4).jpg"
+ },
+ "germain2": {
+  "arquivo": "img/germain2.jpg",
+  "titulo": "Echladni.jpg",
+  "autor": "Ludwig Albert von Montmorillon",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Echladni.jpg"
+ },
+ "germain3": {
+  "arquivo": "img/germain3.jpg",
+  "titulo": "Plaque Sophie Germain, 13 rue de Savoie, Paris 6.jpg",
+  "autor": "Wikimedia Commons / Mu",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Plaque_Sophie_Germain,_13_rue_de_Savoie,_Paris_6.jpg"
+ },
+ "gauss1": {
+  "arquivo": "img/gauss1.jpg",
+  "titulo": "Carl Friedrich Gauss 1840 by Jensen.jpg",
+  "autor": "Christian Albrecht Jensen",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Gauss_1840_by_Jensen.jpg"
+ },
+ "gauss2": {
+  "arquivo": "img/gauss2.jpg",
+  "titulo": "Carl Friedrich Gauß, Pastellgemälde von Johann Christian August Schwartz, 1803, ohne Rahmen.jpg",
+  "autor": "Johann Christian August Schwartz",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Gau%C3%9F,_Pastellgem%C3%A4lde_von_Johann_Christian_August_Schwartz,_1803,_ohne_Rahmen.jpg"
+ },
+ "gauss3": {
+  "arquivo": "img/gauss3.jpg",
+  "titulo": "Goettingen Sternwarte 01.jpeg",
+  "autor": "Heinrich Christoph Grape",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Goettingen_Sternwarte_01.jpeg"
+ },
+ "lobachevsky1": {
+  "arquivo": "img/lobachevsky1.jpg",
+  "titulo": "Lobachevsky 03 crop.jpg",
+  "autor": "Lev Kryukov",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lobachevsky_03_crop.jpg"
+ },
+ "lobachevsky2": {
+  "arquivo": "img/lobachevsky2.jpg",
+  "titulo": "Stamp of USSR 1890.jpg",
+  "autor": "Post of USSR",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Stamp_of_USSR_1890.jpg"
+ },
+ "abel1": {
+  "arquivo": "img/abel1.jpg",
+  "titulo": "Niels Henrik Abel.jpg",
+  "autor": "Johan Gørbitz",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Niels_Henrik_Abel.jpg"
+ },
+ "abel2": {
+  "arquivo": "img/abel2.jpg",
+  "titulo": "Abelmonumentet 1.jpg",
+  "autor": "GAD",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Abelmonumentet_1.jpg"
+ },
+ "abel3": {
+  "arquivo": "img/abel3.jpg",
+  "titulo": "Abel-kladd.jpg",
+  "autor": "Niels Henrik Abel",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Abel-kladd.jpg"
+ },
+ "galois1": {
+  "arquivo": "img/galois1.jpg",
+  "titulo": "Evariste galois.jpg",
+  "autor": "Autor desconhecido",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Evariste_galois.jpg"
+ },
+ "galois2": {
+  "arquivo": "img/galois2.jpg",
+  "titulo": "E. Galois Letter.jpg",
+  "autor": "Évariste Galois",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:E._Galois_Letter.jpg"
+ },
+ "galois3": {
+  "arquivo": "img/galois3.jpg",
+  "titulo": "Révolution de 1830 - Combat devant l'hôtel de ville - 28.07.1830.jpg",
+  "autor": "",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:R%C3%A9volution_de_1830_-_Combat_devant_l%27h%C3%B4tel_de_ville_-_28.07.1830.jpg"
+ },
+ "lovelace1": {
+  "arquivo": "img/lovelace1.jpg",
+  "titulo": "Ada Lovelace portrait.jpg",
+  "autor": "Alfred Edward Chalon",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ada_Lovelace_portrait.jpg"
+ },
+ "lovelace2": {
+  "arquivo": "img/lovelace2.jpg",
+  "titulo": "Diagram for the computation of Bernoulli numbers.jpg",
+  "autor": "Ada Lovelace",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Diagram_for_the_computation_of_Bernoulli_numbers.jpg"
+ },
+ "lovelace3": {
+  "arquivo": "img/lovelace3.jpg",
+  "titulo": "AnalyticalMachine Babbage London.jpg",
+  "autor": "Bruno Barral (ByB)",
+  "licenca": "CC BY-SA 2.5",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "pagina": "https://commons.wikimedia.org/wiki/File:AnalyticalMachine_Babbage_London.jpg"
+ },
+ "riemann1": {
+  "arquivo": "img/riemann1.jpg",
+  "titulo": "Georg Friedrich Bernhard Riemann.jpeg",
+  "autor": "",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Georg_Friedrich_Bernhard_Riemann.jpeg"
+ },
+ "riemann2": {
+  "arquivo": "img/riemann2.jpg",
+  "titulo": "2009 11 riemann 008.jpg",
+  "autor": "g.rondena",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:2009_11_riemann_008.jpg"
+ },
+ "cantor1": {
+  "arquivo": "img/cantor1.jpg",
+  "titulo": "Georg Cantor (Porträt).jpg",
+  "autor": "Autor desconhecido",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Georg_Cantor_(Portr%C3%A4t).jpg"
+ },
+ "cantor2": {
+  "arquivo": "img/cantor2.jpg",
+  "titulo": "Georg Cantor3.jpg",
+  "autor": "Autor desconhecido",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Georg_Cantor3.jpg"
+ },
+ "cantor3": {
+  "arquivo": "img/cantor3.jpg",
+  "titulo": "Passage with the set definition of Georg Cantor.png",
+  "autor": "Georg Cantor",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Passage_with_the_set_definition_of_Georg_Cantor.png"
+ },
+ "kovalevskaya1": {
+  "arquivo": "img/kovalevskaya1.jpg",
+  "titulo": "Sofja Wassiljewna Kowalewskaja 1.jpg",
+  "autor": "Autor desconhecido",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Sofja_Wassiljewna_Kowalewskaja_1.jpg"
+ },
+ "kovalevskaya2": {
+  "arquivo": "img/kovalevskaya2.jpg",
+  "titulo": "Sofya Kovalevskaya at 18.jpg",
+  "autor": "Unknown",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Sofya_Kovalevskaya_at_18.jpg"
+ },
+ "kovalevskaya3": {
+  "arquivo": "img/kovalevskaya3.jpg",
+  "titulo": "Stamp of USSR 1635g.jpg",
+  "autor": "Post of USSR",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Stamp_of_USSR_1635g.jpg"
+ },
+ "hilbert1": {
+  "arquivo": "img/hilbert1.jpg",
+  "titulo": "Hilbert.jpg",
+  "autor": "Autor desconhecido",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Hilbert.jpg"
+ },
+ "hilbert2": {
+  "arquivo": "img/hilbert2.jpg",
+  "titulo": "Göttingen Stadtfriedhof Grab David Hilbert.jpg",
+  "autor": "Kassandro",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:G%C3%B6ttingen_Stadtfriedhof_Grab_David_Hilbert.jpg"
+ },
+ "hilbert3": {
+  "arquivo": "img/hilbert3.jpg",
+  "titulo": "Mathematik Göttingen.jpg",
+  "autor": "Daniel Schwen",
+  "licenca": "CC BY-SA 2.5",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mathematik_G%C3%B6ttingen.jpg"
+ },
+ "noether1": {
+  "arquivo": "img/noether1.jpg",
+  "titulo": "Emmy Noether (3x4 cropped).jpg",
+  "autor": "Autor desconhecido. Editora: Mathematical Association of America [3], Brooklyn ",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Emmy_Noether_(3x4_cropped).jpg"
+ },
+ "noether2": {
+  "arquivo": "img/noether2.jpg",
+  "titulo": "Emmy noether postcard 1915.jpg",
+  "autor": "Emmy Noether",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Emmy_noether_postcard_1915.jpg"
+ },
+ "noether3": {
+  "arquivo": "img/noether3.jpg",
+  "titulo": "Bryn Mawr College Cloisters.JPG",
+  "autor": "Jeffrey M. Vinocur",
+  "licenca": "CC BY 2.5",
+  "licencaUrl": "https://creativecommons.org/licenses/by/2.5",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bryn_Mawr_College_Cloisters.JPG"
+ },
+ "ramanujan1": {
+  "arquivo": "img/ramanujan1.jpg",
+  "titulo": "Srinivasa Ramanujan-Add. MS a94 version2 (cropped).jpg",
+  "autor": "Autor desconhecido",
+  "licenca": "CC BY 4.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Srinivasa_Ramanujan-Add._MS_a94_version2_(cropped).jpg"
+ },
+ "ramanujan2": {
+  "arquivo": "img/ramanujan2.jpg",
+  "titulo": "RamanujanCambridge.jpg",
+  "autor": "Charles F. Wilson",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:RamanujanCambridge.jpg"
+ },
+ "ramanujan3": {
+  "arquivo": "img/ramanujan3.jpg",
+  "titulo": "Ramanujan's \"Master Theorem\" page.jpg",
+  "autor": "Srinavasa Ramanujan",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ramanujan%27s_%22Master_Theorem%22_page.jpg"
+ },
+ "godel1": {
+  "arquivo": "img/godel1.jpg",
+  "titulo": "Young Kurt Gödel as a student in 1925.jpg",
+  "autor": "Autor desconhecido",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Young_Kurt_G%C3%B6del_as_a_student_in_1925.jpg"
+ },
+ "godel2": {
+  "arquivo": "img/godel2.jpg",
+  "titulo": "Kurt godel tomb 2004.jpg",
+  "autor": "Antonio G Colombo",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Kurt_godel_tomb_2004.jpg"
+ },
+ "turing1": {
+  "arquivo": "img/turing1.jpg",
+  "titulo": "Alan turing header.jpg",
+  "autor": "Elliott & Fry",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Alan_turing_header.jpg"
+ },
+ "turing2": {
+  "arquivo": "img/turing2.jpg",
+  "titulo": "Bombe-rebuild.jpg",
+  "autor": "",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bombe-rebuild.jpg"
+ },
+ "turing3": {
+  "arquivo": "img/turing3.jpg",
+  "titulo": "Turing-statue-Bletchley 14.jpg",
+  "autor": "Antoine Taveneaux",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Turing-statue-Bletchley_14.jpg"
  }
 }

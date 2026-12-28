@@ -2,6 +2,7 @@
 // {a/b} vira fração. s: "fato" (documentado), "tradicao" (contado por autores antigos, séculos depois), "lenda" (sem apoio ou negado pelos historiadores).
 const MT = n => ({ t: "MacTutor, Universidade de St Andrews (biografia)", u: "https://mathshistory.st-andrews.ac.uk/Biographies/" + n + "/" });
 const SEP = (n, t) => ({ t: "Stanford Encyclopedia of Philosophy: " + t, u: "https://plato.stanford.edu/entries/" + n + "/" });
+const MT2 = (n, t) => ({ t: "MacTutor: " + t, u: "https://mathshistory.st-andrews.ac.uk/Biographies/" + n + "/" });
 window.PESSOAS = [
 {
   id: "ahmes", nome: "Ahmes", chamada: "O escriba que assinou a matemática", quem: "Escriba", povo: "Egito",
@@ -630,6 +631,933 @@ window.PESSOAS = [
     ["Como Al-Khwarizmi escrevia as equações?", ["Com x e y", "Só com palavras", "Com desenhos de animais", "Em notação moderna"], 1, "Os símbolos da álgebra vieram séculos depois."],
     ["Para que ele escreveu a Álgebra?", ["Para prever o futuro", "Para problemas práticos, como heranças e comércio", "Para construir navios", "Para ensinar grego"], 1, "Ele queria ensinar o mais fácil e mais útil."]],
   fontes: [MT("Al-Khwarizmi"), { t: "MacTutor: a matemática árabe, um brilho esquecido?", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Arabic_mathematics/" }]
+},
+{
+  id: "liuhui", nome: "Liu Hui", chamada: "Quem explicou o porquê na China", quem: "Matemático", povo: "China, reino de Wei",
+  nasc: "c. 220 d.C.", morte: "c. 280 d.C.", local: "Reino de Wei", hoje: "norte da China", mapa: [37.87, 112.55],
+  datas: "Só uma data é segura: 263, o ano em que escreveu seu comentário.",
+  capa: "liuhui1", retrato: "Desenho moderno. Não existe retrato de Liu Hui feito em vida.",
+  resumo: "A China tinha um grande livro de matemática, Os Nove Capítulos, com 246 problemas e as receitas para resolvê-los. Liu Hui fez o que faltava: explicou por que as receitas funcionam.",
+  frase: ["Deixemos o problema para quem souber dizer a verdade.", "Liu Hui, sobre o volume da esfera, que não conseguiu resolver"],
+  historia: [
+    ["O menino e o livro", "Quase nada se sabe de sua vida. Ele mesmo conta que leu Os Nove Capítulos quando menino e voltou a estudá-los a fundo já adulto. Vivia num país recém-dividido, logo depois da queda da dinastia Han."],
+    ["O comentário de 263", "Os Nove Capítulos ensinavam a medir campos, repartir grãos e cobrar impostos, sem justificar nada. Liu Hui acrescentou explicações, desenhos e provas. Boa parte da matemática chinesa posterior aprendeu com ele a perguntar por quê."],
+    ["O manual da ilha", "Escreveu também um pequeno manual com nove problemas de medir o que não se alcança: a altura de uma ilha, a profundidade de um vale, a largura de um rio. O primeiro problema deu nome ao livro."]
+  ],
+  conceitos: [
+    ["Medir uma ilha sem sair da praia", "Duas estacas iguais, alinhadas com a ilha. De cada uma, recue até ver o topo da ilha na ponta da estaca. A diferença entre os dois recuos revela a altura. Mova a distância entre as estacas.", "ilha"],
+    ["Cortar o círculo", "Partiu do hexágono e foi dobrando os lados: 12, 24, 48, 96. Quanto mais fino o corte, menor a sobra. Com 96 lados, chegou a 3,14 para o π, o mesmo valor que usamos na escola."],
+    ["Varetas vermelhas e pretas", "Os chineses calculavam com varetas sobre uma mesa. Liu Hui explica que as vermelhas representam os números positivos e as pretas, os negativos. É o contrário das cores do banco de hoje."]
+  ],
+  fatos: [
+    ["fato", "Usou 3,14 para o π, obtido com um polígono de 96 lados."],
+    ["fato", "O sistema de equações do capítulo 8 é resolvido por eliminação, o método que hoje leva o nome de Gauss."],
+    ["fato", "Reconheceu por escrito o que não sabia resolver: o volume da esfera."],
+    ["tradicao", "Que Os Nove Capítulos viessem do ano 1000 a.C., como ele acreditava. Os historiadores hoje pensam em algo próximo de 200 a.C."]
+  ],
+  filosofia: ["Saber fazer é saber?", "Os Nove Capítulos já davam a resposta certa. Liu Hui achou pouco. Quando um aluno acerta a conta sem entender o motivo, ele sabe ou apenas repete?"],
+  galeria: ["liuhui2"],
+  videos: [["FRVPG2y_5aw", "Como Liu Hui calculou o π (inglês)", "Eclectic Works", "6 min"]],
+  cartoes: [["Que livro Liu Hui comentou?", "Os Nove Capítulos da Arte Matemática, em 263."], ["Que valor ele usou para o π, e com que polígono?", "3,14, com um polígono de 96 lados."], ["Que cores indicavam positivo e negativo nas varetas chinesas?", "Vermelho para positivo, preto para negativo."]],
+  quiz: [["O que Liu Hui acrescentou aos Nove Capítulos?", ["Mais impostos", "As explicações e provas", "Os algarismos indianos", "Um mapa da China"], 1, "O livro trazia receitas; ele mostrou por que funcionam."],
+    ["Começando do hexágono e dobrando os lados, qual destes polígonos aparece?", ["50 lados", "64 lados", "96 lados", "100 lados"], 2, "6, 12, 24, 48, 96."],
+    ["O que o primeiro problema de seu manual mede?", ["A altura de uma ilha", "O peso de um elefante", "A idade do rei", "A distância da Lua"], 0, "Por isso o livro se chama Manual da Ilha do Mar."]],
+  fontes: [MT("Liu_Hui"), { t: "MacTutor: Os Nove Capítulos", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Nine_chapters/" }]
+},
+{
+  id: "alhazen", nome: "Ibn al-Haytham", chamada: "Alhazen, o homem que explicou a visão", quem: "Matemático e físico", povo: "Mundo islâmico",
+  nasc: "c. 965", morte: "c. 1040", local: "Baçorá", hoje: "Basra, Iraque", mapa: [30.5085, 47.7804],
+  capa: "alhazen1", retrato: "Detalhe de uma gravura de 1647, na abertura de um livro sobre a Lua. É um retrato imaginado.",
+  resumo: "Conhecido na Europa como Alhazen. Mostrou que vemos porque a luz sai dos objetos e entra nos olhos, e não o contrário. Uniu geometria e experiência como poucos antes dele.",
+  frase: ["Quem busca a verdade deve fazer-se inimigo de tudo o que lê.", "Ibn al-Haytham, Dúvidas sobre Ptolomeu (em resumo)"],
+  historia: [
+    ["O plano do rio Nilo", "Contou-se ao califa do Egito, al-Hakim, que Ibn al-Haytham sabia controlar as águas do Nilo. O califa o chamou e lhe deu uma equipe. Rio acima, ele percebeu que as obras não funcionariam."],
+    ["A loucura fingida", "Al-Hakim era imprevisível e perigoso. Diz um biógrafo antigo que Ibn al-Haytham se fingiu de louco para escapar do castigo e ficou confinado em casa até a morte do califa, em 1021. Usou o tempo para estudar."],
+    ["O Livro de Óptica", "Sua grande obra tem sete livros. Traduzida para o latim, foi lida na Europa durante séculos, por gente como Roger Bacon e Kepler."]
+  ],
+  conceitos: [
+    ["A câmara escura", "A luz anda em linha reta. Por um furo pequeno, o que vem de cima vai para baixo, e a imagem aparece de cabeça para baixo. É o princípio da câmera fotográfica. Mova a parede do fundo.", "camara"],
+    ["O problema de Alhazen", "Num espelho redondo, em que ponto a luz de uma vela deve bater para chegar ao seu olho? Ele resolveu com cônicas, cruzando um círculo e uma hipérbole. Em equação, dá um problema de grau 4."],
+    ["Números perfeitos", "Um número é perfeito quando é igual à soma de seus divisores menores: 6 = 1 + 2 + 3. Euclides achou uma forma de fabricar perfeitos pares. Ibn al-Haytham tentou mostrar que não há outros pares. Euler provou isso mais de 700 anos depois."]
+  ],
+  fatos: [
+    ["fato", "Deu a primeira explicação correta de como enxergamos."],
+    ["fato", "Deixou uma autobiografia intelectual, de 1027, que fala das ideias, mas não dos acontecimentos de sua vida."],
+    ["tradicao", "Ter fingido loucura para escapar do califa. A história vem de um biógrafo que viveu bem depois."],
+    ["lenda", "Que tenha inventado o método científico sozinho. Foi um passo muito importante de uma construção de muitos."]
+  ],
+  filosofia: ["Devemos confiar nos mestres?", "Ele admirava Ptolomeu e escreveu um livro só com dúvidas sobre ele. Duvidar de quem admiramos é falta de respeito ou é a forma mais séria de respeito?"],
+  galeria: ["alhazen2", "alhazen3"],
+  videos: [["4Dk2CfO5PAY", "O experimento que mudou como vemos a luz", "Smithsonian Channel", "4 min"]],
+  cartoes: [["Como enxergamos, segundo Ibn al-Haytham?", "A luz sai dos objetos e entra nos olhos."], ["Por que a imagem na câmara escura é invertida?", "Porque a luz anda em linha reta e os raios se cruzam no furo."], ["O que é um número perfeito?", "O que é igual à soma de seus divisores menores, como 6 = 1 + 2 + 3."]],
+  quiz: [["Qual destes números é perfeito?", ["12", "28", "10", "36"], 1, "1 + 2 + 4 + 7 + 14 = 28."],
+    ["Que rio ele foi chamado a controlar?", ["Tigre", "Eufrates", "Nilo", "Jordão"], 2, "Ao ver o rio de perto, percebeu que o plano não daria certo."],
+    ["Na câmara escura, a imagem aparece…", ["maior e colorida", "de cabeça para baixo", "em dobro", "sem forma"], 1, "Os raios se cruzam no furo."]],
+  fontes: [MT("Al-Haytham"), SEP("arabic-islamic-natural", "filosofia natural árabe e islâmica")]
+},
+{
+  id: "khayyam", nome: "Omar Khayyam", chamada: "O poeta das equações cúbicas", quem: "Matemático, astrônomo e poeta", povo: "Pérsia",
+  nasc: "1048", morte: "1131", local: "Nishapur, na Pérsia", hoje: "Nishapur, Irã", mapa: [36.2133, 58.7958],
+  capa: "khayyam1", retrato: "Estátua moderna. É um retrato imaginado.",
+  resumo: "O mundo o conhece pelos versos sobre o vinho e o tempo que passa. Mas foi também o primeiro a organizar uma teoria geral das equações do terceiro grau.",
+  frase: ["Khayyam, que costurou as tendas da ciência, caiu na fornalha da dor.", "Verso atribuído a ele, brincando com o próprio nome: Khayyam quer dizer “fabricante de tendas”"],
+  historia: [
+    ["Samarcanda", "Estudou em Nishapur e, por volta de 1070, foi para Samarcanda, onde um jurista importante o apoiou. Ali escreveu seu grande tratado de álgebra."],
+    ["O observatório de Isfahan", "O sultão Malik-Shah o chamou para dirigir um observatório. Khayyam preparou tabelas astronômicas e participou da reforma do calendário, em 1079. Foram cerca de 18 anos de paz."],
+    ["Tempos difíceis", "Em 1092, o sultão morreu e seu ministro foi assassinado. O observatório perdeu o apoio, e religiosos acusaram Khayyam de duvidar demais. Ele seguiu escrevendo e ensinando."]
+  ],
+  conceitos: [
+    ["Resolver com curvas", "Para achar x em x³ + 4x = 4c, Khayyam cruzava uma parábola e um círculo. O ponto de encontro dá a resposta. Mova o tamanho do círculo.", "cubica"],
+    ["O ano mais exato", "Calculou a duração do ano em 365,2422 dias. É praticamente o valor de hoje. O calendário que ajudou a criar inspirou o que o Irã usa até agora, em que o ano começa no primeiro dia da primavera."],
+    ["As paralelas outra vez", "Tentou provar o quinto postulado de Euclides usando um quadrilátero com dois ângulos retos e dois lados iguais. Sem querer, demonstrou propriedades de geometrias que só seriam aceitas no século XIX."]
+  ],
+  fatos: [
+    ["fato", "Afirmou que a cúbica geral não se resolve só com régua e compasso. A prova disso levou mais de 700 anos."],
+    ["fato", "Estudou o triângulo numérico que hoje leva o nome de Pascal. Al-Karaji o conhecia antes dele."],
+    ["fato", "Ficou famoso no Ocidente como poeta pela tradução de Edward FitzGerald, em 1859."],
+    ["tradicao", "Ser o autor de centenas de quartetos do Rubaiyat. Ninguém sabe ao certo quantos são mesmo dele."]
+  ],
+  filosofia: ["A certeza e o vinho", "Nos versos, ele duvida de quase tudo. Nas equações, busca a prova completa. Pode a mesma pessoa amar a certeza na matemática e a dúvida na vida?"],
+  galeria: ["khayyam2"],
+  videos: [["2t-Gv8RoXSM", "A solução geométrica de Khayyam para a cúbica (inglês)", "Mathematical Association of America", "2 min"]],
+  cartoes: [["Que equações Omar Khayyam estudou de forma geral?", "As cúbicas, do terceiro grau, resolvidas com cônicas."], ["Como se chama o livro de poemas atribuído a ele?", "Rubaiyat."], ["O que significa o nome Khayyam?", "Fabricante de tendas."]],
+  quiz: [["Que curvas Khayyam cruzava para resolver cúbicas?", ["Duas retas", "Cônicas, como parábola e círculo", "Espirais", "Triângulos"], 1, "O ponto de encontro dá a solução."],
+    ["A expressão x³ + 4x = 16 tem uma solução inteira. Qual?", ["1", "2", "3", "4"], 1, "8 + 8 = 16."],
+    ["O que ele ajudou a reformar em 1079?", ["As moedas", "O alfabeto", "O calendário", "Os impostos"], 2, "O ano dele quase não difere do medido hoje."]],
+  fontes: [MT("Khayyam"), SEP("umar-khayyam", "Umar Khayyam")]
+},
+{
+  id: "bhaskara", nome: "Bhaskara II", chamada: "O mestre do livro de Lilavati", quem: "Matemático e astrônomo", povo: "Índia",
+  nasc: "1114", morte: "c. 1185", local: "Vijayapura", hoje: "sul da Índia", mapa: [16.8302, 75.71],
+  capa: "bhaskara1", retrato: "Não existe retrato confiável. A foto mostra uma página do Lilavati, com o teorema de Pitágoras no canto.",
+  resumo: "É chamado de Bhaskaracharya, “Bhaskara, o mestre”. Escreveu aritmética e álgebra em versos, com abelhas, elefantes e colares. No Brasil, seu nome ficou ligado à fórmula do segundo grau, que não é dele.",
+  historia: [
+    ["Filho de astrólogo", "Aprendeu matemática com o pai, Mahesvara. Tornou-se chefe do observatório de Ujjain, o grande centro indiano de astronomia, onde Brahmagupta trabalhara antes dele."],
+    ["A pérola no relógio", "Conta-se que o horóscopo da filha, Lilavati, indicava uma só hora certa para casar. Um relógio de água marcaria o momento, mas uma pérola do vestido caiu e entupiu o furo. A hora passou. Para consolá-la, o pai lhe deu um livro com seu nome."],
+    ["Um livro que conversa", "O Lilavati fala com o leitor: “Diga-me, menina de olhos brilhantes…”. Foi usado em escolas da Índia por séculos e traduzido para o persa em 1587."]
+  ],
+  conceitos: [
+    ["Veja!", "Uma prova do teorema de Pitágoras sem palavras: quatro triângulos e um quadradinho formam o quadrado do lado maior. Mude os lados e confira as áreas.", "veja"],
+    ["A fórmula tem o nome errado?", "Chamar a fórmula do segundo grau de “Bhaskara” é costume do Brasil. Métodos para essas equações já existiam na Babilônia e em Brahmagupta, muito antes. Bhaskara a ensinava por completar quadrados, e citava um autor anterior, Sridhara."],
+    ["Um enigma com solução gigante", "Achar inteiros com 61x² + 1 = y². Bhaskara resolveu com um método cíclico: o menor x é 226.153.980. Fermat propôs o mesmo problema aos europeus 500 anos depois."]
+  ],
+  fatos: [
+    ["fato", "Percebeu que um número positivo tem duas raízes quadradas, uma positiva e uma negativa."],
+    ["fato", "Discutiu a divisão por zero e disse que o resultado é uma quantidade infinita. Hoje dizemos que ela não está definida."],
+    ["tradicao", "A história do casamento de Lilavati. Aparece na tradução persa, quatro séculos depois, e não há prova de que seja verdadeira."],
+    ["lenda", "Que tenha criado a “fórmula de Bhaskara”. É um nome usado quase só no Brasil."]
+  ],
+  filosofia: ["O nome muda a coisa?", "Milhões de brasileiros aprendem uma fórmula com o nome de quem não a criou. Vale corrigir um costume? Ou o nome já ganhou história própria?"],
+  galeria: [],
+  videos: [["8gfViwFWSgY", "De onde surge a fórmula de Bhaskara?", "Principia Matemática", "11 min"]],
+  cartoes: [["A fórmula do segundo grau é de Bhaskara?", "Não. O nome é costume do Brasil; métodos para essas equações são bem mais antigos."], ["O que é o Lilavati?", "O livro de aritmética de Bhaskara II, escrito em versos."], ["Quantas raízes quadradas tem um número positivo?", "Duas: uma positiva e uma negativa."]],
+  quiz: [["Em que país é comum dizer “fórmula de Bhaskara”?", ["Índia", "França", "Brasil", "Inglaterra"], 2, "Fora daqui, diz-se fórmula quadrática."],
+    ["Na prova do “Veja!”, com lados 3 e 4, qual é a área do quadradinho do meio?", ["1", "7", "12", "25"], 0, "(4 − 3)² = 1. E 4 triângulos de área 6 dão 24: total 25."],
+    ["Segundo a tradição, o que entupiu o relógio de água?", ["Uma folha", "Uma pérola", "Uma formiga", "Um grão de arroz"], 1, "A história é bonita, mas não há prova de que aconteceu."]],
+  fontes: [MT("Bhaskara_II"), { t: "MacTutor: a equação de Pell", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Pell/" }]
+},
+{
+  id: "madhava", nome: "Madhava de Sangamagrama", chamada: "Somou infinitas parcelas", quem: "Matemático e astrônomo", povo: "Índia, Kerala",
+  nasc: "c. 1350", morte: "c. 1425", local: "Sangamagrama, em Kerala", hoje: "perto de Cochin, Índia", mapa: [10.3528, 76.2130],
+  capa: "madhava1", retrato: "Não conhecemos retrato de Madhava. A foto mostra um templo de Irinjalakuda, em Kerala, lugar que muitos identificam com a antiga Sangamagrama.",
+  resumo: "No sul da Índia, mais de 200 anos antes de Newton e Leibniz, um astrônomo aprendeu a somar infinitas parcelas e chegar a um número exato. Com isso, calculou o π com 11 casas decimais.",
+  historia: [
+    ["A escola de Kerala", "Madhava viveu numa região de templos, coqueiros e comércio de especiarias. Formou discípulos que passaram o saber de mestre a aluno por cerca de dois séculos."],
+    ["Livros perdidos", "Seus textos de matemática se perderam. Sabemos o que descobriu porque os seguidores o citam com carinho: “isto foi dito por Madhava”. Um deles, Jyesthadeva, explicou as provas em malaiala, a língua do povo, e não em sânscrito."],
+    ["Redescoberto tarde", "A Europa só soube disso no século XIX, quando um inglês, Charles Whish, publicou um artigo sobre esses livros. Quase ninguém deu atenção. O reconhecimento veio no século XX."]
+  ],
+  conceitos: [
+    ["O π numa soma sem fim", "Comece com 4. Tire 4/3, some 4/5, tire 4/7… Cada passo erra para um lado, depois para o outro, cada vez menos. Aumente o número de parcelas.", "seriepi"],
+    ["A correção esperta", "Essa soma é muito lenta. Madhava achou um pequeno ajuste para colocar no fim e acelerar a conta. É uma ideia muito moderna: não basta chegar perto, é preciso saber quanto falta."],
+    ["Seno e cosseno como somas", "Escreveu o seno e o cosseno como somas infinitas de potências do ângulo. É o que está por trás das funções da sua calculadora."]
+  ],
+  fatos: [
+    ["fato", "Seu valor para o π, 3,14159265359, está certo em 11 casas."],
+    ["fato", "A soma de 4 − 4/3 + 4/5 − … é chamada hoje de série de Madhava-Leibniz."],
+    ["fato", "Conhecemos sua obra pelas citações de discípulos, como Nilakantha e Jyesthadeva."],
+    ["lenda", "Que os jesuítas tenham levado suas ideias a Newton e Leibniz. É uma hipótese já levantada, mas nunca se achou um documento que a comprove."]
+  ],
+  filosofia: ["Uma soma infinita pode acabar?", "Zenão dizia que infinitos passos nunca terminam. Madhava somou infinitas parcelas e achou um número. Quem tem razão, ou os dois falam de coisas diferentes?"],
+  galeria: ["madhava2"],
+  videos: [],
+  cartoes: [["Quantas casas do π Madhava acertou?", "Onze: 3,14159265359."], ["Como começa a série de Madhava para o π?", "4 − 4/3 + 4/5 − 4/7 + …"], ["Quantos anos antes de Newton e Leibniz ele viveu?", "Mais de 200."]],
+  quiz: [["Quanto é 4 − 4/3, a primeira aproximação depois do 4?", ["1", "cerca de 2,67", "cerca de 3,14", "3"], 1, "Erra para baixo; a próxima parcela erra para cima."],
+    ["Como sabemos o que Madhava descobriu?", ["Por seu diário", "Pelas citações dos discípulos", "Por inscrições em pedra", "Por cartas a Newton"], 1, "Os livros dele sobre isso se perderam."],
+    ["Em que região da Índia ele viveu?", ["Kerala", "Punjab", "Bengala", "Caxemira"], 0, "No extremo sul, perto do mar."]],
+  fontes: [MT("Madhava"), { t: "MacTutor: panorama da matemática indiana", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_mathematics/" }]
+},
+{
+  id: "fibonacci", nome: "Fibonacci", chamada: "Leonardo de Pisa e os nove sinais", quem: "Matemático", povo: "Itália",
+  nasc: "c. 1170", morte: "c. 1250", local: "Pisa", hoje: "Pisa, Itália", mapa: [43.7228, 10.4017],
+  capa: "fibonacci1", retrato: "Retrato imaginado, feito muitos séculos depois.",
+  resumo: "Chamava-se Leonardo. Aprendeu a calcular com os algarismos indianos no norte da África e escreveu o livro que os espalhou pela Europa. Os coelhos eram só um dos problemas.",
+  frase: ["Com estes nove sinais e com o sinal 0 escreve-se qualquer número.", "Fibonacci, Liber abaci, 1202 (em resumo)"],
+  historia: [
+    ["Um menino na alfândega", "O pai cuidava dos negócios dos mercadores de Pisa em Bugia, na atual Argélia. Chamou o filho para lá e o pôs numa escola de cálculo. O menino se encantou com “a arte dos nove sinais dos indianos”."],
+    ["O livro de 1202", "Viajou pelo Egito, Síria, Grécia, Sicília e Provença, aprendendo com cada povo. De volta a Pisa, escreveu o Liber abaci, com contas de câmbio, juros, misturas e lucro. Era matemática para quem trabalhava."],
+    ["Diante do imperador", "O imperador Frederico II gostava de sábios. Um homem da corte propôs desafios a Leonardo, que os resolveu. Já velho, recebeu da cidade de Pisa um salário pelos serviços prestados."]
+  ],
+  conceitos: [
+    ["Os coelhos e a espiral", "Quantos casais de coelhos haverá em um ano, se cada casal gera outro por mês a partir do segundo mês? 1, 1, 2, 3, 5, 8… Cada número é a soma dos dois anteriores. Aumente e veja os quadrados se encaixarem.", "espiral"],
+    ["Rumo ao número de ouro", "Divida cada número da sequência pelo anterior: 2, 1,5, 1,667, 1,6, 1,625… O resultado se aproxima de 1,618, o número de ouro, que já aparecia em Euclides."],
+    ["Quadrados feitos de ímpares", "Ele notou que 1 = 1, 1 + 3 = 4, 1 + 3 + 5 = 9. Somar ímpares em ordem dá sempre um quadrado. Está no Livro dos Quadrados, de 1225, sua obra mais profunda."]
+  ],
+  fatos: [
+    ["fato", "Aprendeu os algarismos indo-arábicos em Bugia, na atual Argélia."],
+    ["fato", "A sequência já era conhecida na Índia, por estudiosos da poesia que contavam sílabas longas e curtas."],
+    ["fato", "Às vezes assinava Bigollo, que pode querer dizer “viajante” ou “à toa”."],
+    ["lenda", "Que a sequência esteja em tudo na natureza. Aparece mesmo em pinhas e girassóis, mas a concha do náutilo, por exemplo, não segue a espiral de ouro."]
+  ],
+  filosofia: ["Quem é o dono de uma ideia?", "Os algarismos vieram da Índia, passaram pelos árabes e chegaram à Europa num livro italiano. Uma ideia pertence a quem cria, a quem aperfeiçoa ou a quem espalha?"],
+  galeria: ["fibonacci2"],
+  videos: [["cHZWZhHQq4g", "O que é a sequência de Fibonacci", "BBC News Brasil", "7 min"]],
+  cartoes: [["Como se forma a sequência de Fibonacci?", "Cada número é a soma dos dois anteriores."], ["Que livro espalhou os algarismos indo-arábicos na Europa?", "O Liber abaci, de 1202."], ["Para que número tende a razão entre termos vizinhos?", "Cerca de 1,618, o número de ouro."]],
+  quiz: [["Depois de 13 e 21, qual é o próximo?", ["29", "34", "42", "31"], 1, "13 + 21 = 34."],
+    ["Onde Fibonacci aprendeu os novos algarismos?", ["Em Roma", "No norte da África", "Em Paris", "Na China"], 1, "Em Bugia, onde o pai trabalhava."],
+    ["Quanto é 1 + 3 + 5 + 7?", ["12", "15", "16", "20"], 2, "Quatro ímpares em ordem: 4² = 16."]],
+  fontes: [MT("Fibonacci")]
+},
+{
+  id: "cardano", nome: "Gerolamo Cardano", chamada: "Médico, jogador e quebrador de segredos", quem: "Médico e matemático", povo: "Itália",
+  nasc: "1501", morte: "1576", local: "Pavia", hoje: "Pavia, Itália", mapa: [45.1847, 9.1582],
+  capa: "cardano1", retrato: "Gravura feita bem depois de sua morte.",
+  resumo: "Foi um dos médicos mais procurados da Europa, viciado em jogo e autor de um livro que mudou a álgebra. Nele publicou a solução da equação do terceiro grau, que tinha jurado guardar em segredo.",
+  frase: ["Deixando de lado as torturas mentais, multiplique 5 + √−15 por 5 − √−15.", "Cardano, Ars Magna, 1545"],
+  historia: [
+    ["O segredo de Tartaglia", "Niccolò Tartaglia tinha descoberto como resolver certas cúbicas e ganhou um duelo de matemática com isso. O apelido quer dizer “gago”: quando menino, um soldado o feriu no rosto. Cardano insistiu até ouvir o método, em forma de verso, e jurou não publicar."],
+    ["A quebra do juramento", "Em 1543, Cardano viu em Bolonha um caderno de Scipione del Ferro, com a mesma solução, mais antiga. Sentiu-se livre e publicou tudo em 1545, dando crédito aos dois. Tartaglia nunca o perdoou."],
+    ["Vida de tragédias", "Seu filho mais velho foi executado por envenenar a esposa. O próprio Cardano foi preso pela Inquisição, em 1570. Terminou os dias em Roma, escrevendo a história da própria vida."]
+  ],
+  conceitos: [
+    ["O número impossível", "Reparta 10 em duas partes cujo produto seja 40. Com números comuns, o maior produto é 25. Cardano escreveu a resposta assim mesmo: 5 + √−15 e 5 − √−15. Mova e tente chegar a 40.", "quarenta"],
+    ["Graus 3 e 4", "O livro trouxe a fórmula da cúbica e a do quarto grau, achada por seu aluno Ludovico Ferrari, que entrou na casa como criado. Faltava o grau 5. A resposta só viria com Abel, quase 300 anos depois."],
+    ["A sorte tem regras", "De tanto jogar dados e cartas, escreveu um livro sobre jogos em que compara os casos favoráveis com todos os possíveis. É um dos primeiros estudos de probabilidade, publicado só em 1663."]
+  ],
+  fatos: [
+    ["fato", "Deu crédito a Del Ferro e a Tartaglia no próprio livro."],
+    ["fato", "Foi o primeiro a escrever contas com raízes de números negativos, que chamou de “sutis e inúteis”."],
+    ["tradicao", "O juramento a Tartaglia. Conhecemos as palavras exatas só pela versão do próprio Tartaglia."],
+    ["lenda", "Que tenha previsto o dia da própria morte e parado de comer para acertar."]
+  ],
+  filosofia: ["Um segredo pode pertencer a alguém?", "Cardano quebrou a palavra, mas deu ao mundo uma descoberta. Tartaglia guardou o segredo para vencer duelos. Quem agiu pior? O conhecimento pode ter dono?"],
+  galeria: ["cardano3", "cardano2"],
+  videos: [["fhsfDq-awKk", "Segredos, intrigas e equações cúbicas", "M3 Matemática Multimídia (Unicamp)", "13 min"]],
+  cartoes: [["Quem descobriu a solução da cúbica antes de Cardano?", "Scipione del Ferro e, depois, Tartaglia."], ["Que tipo de número apareceu na Ars Magna?", "Raízes de números negativos, os futuros números complexos."], ["Quem resolveu a equação do quarto grau?", "Ludovico Ferrari, aluno de Cardano."]],
+  quiz: [["Qual é o maior produto de dois números reais que somam 10?", ["20", "24", "25", "40"], 2, "5 × 5. Por isso 40 exige números de outro tipo."],
+    ["O que quer dizer “Tartaglia”?", ["Tartaruga", "Gago", "Sábio", "Soldado"], 1, "Ele foi ferido no rosto quando criança."],
+    ["Que atividade levou Cardano a estudar probabilidade?", ["A medicina", "Os jogos", "A guerra", "A música"], 1, "Jogou a vida inteira, e pagou caro por isso."]],
+  fontes: [MT("Cardan"), MT2("Tartaglia", "Tartaglia")]
+},
+{
+  id: "viete", nome: "François Viète", chamada: "Pôs letras no lugar dos números", quem: "Advogado e matemático", povo: "França",
+  nasc: "1540", morte: "1603", local: "Fontenay-le-Comte", hoje: "Fontenay-le-Comte, França", mapa: [46.4667, -0.8064],
+  capa: "viete1", retrato: "Gravura antiga de Viète.",
+  resumo: "Era advogado e conselheiro de reis. Nas horas vagas, teve uma ideia que mudou tudo: usar letras também para os números conhecidos. Foi aí que nasceu a fórmula.",
+  frase: ["Não deixar nenhum problema sem solução.", "Viète, a última frase da Introdução à Arte Analítica, 1591"],
+  historia: [
+    ["Matemático nas folgas", "Formou-se em direito e trabalhou para famílias nobres e para a corte. Dizia não ser matemático de profissão, mas alguém que se alegrava com esses estudos quando tinha tempo."],
+    ["O decifrador do rei", "Em 1589, a França interceptou uma carta em código do rei da Espanha. Viète trabalhou por meses e decifrou tudo. O rei Filipe II achou aquilo tão impossível que reclamou ao papa: os franceses estariam usando magia."],
+    ["O desafio do grau 45", "Um embaixador disse a Henrique IV que nenhum francês resolveria uma equação de grau 45 proposta por Adriaan van Roomen. O rei chamou Viète, que percebeu ali um problema de ângulos disfarçado e o resolveu."]
+  ],
+  conceitos: [
+    ["Decifrar uma mensagem", "O código espanhol era muito mais difícil, mas a ideia de procurar o que faz sentido é a mesma. Aqui cada letra foi trocada por outra, alguns lugares adiante. Mova até conseguir ler.", "cifra"],
+    ["Vogais e consoantes", "Viète usou vogais para o que se procura e consoantes para o que se conhece. Antes, cada equação era um caso. Com letras, uma só conta resolve todas. Descartes trocou depois para x, y, z e a, b, c."],
+    ["Soma e produto das raízes", "Se x² − 5x + 6 = 0, as raízes 2 e 3 somam 5 e multiplicadas dão 6. Essas relações, que ele estudou para raízes positivas, são conhecidas como relações de Viète. No Brasil, também como relações de Girard."]
+  ],
+  fatos: [
+    ["fato", "Decifrou a carta espanhola completa em março de 1590."],
+    ["fato", "Escreveu a primeira notação algébrica sistemática, em 1591."],
+    ["fato", "Achou a primeira expressão do π como produto infinito, em 1593."],
+    ["tradicao", "A acusação de magia feita por Filipe II ao papa, sempre contada em suas biografias."]
+  ],
+  filosofia: ["O que muda quando damos nome ao que já sabemos?", "Trocar 5 por uma letra parece perder informação. Mas é o que permite falar de todos os casos de uma vez. Por que, às vezes, dizer menos permite saber mais?"],
+  galeria: ["viete2"],
+  videos: [["ZjlQ3ScS2Tk", "François Viète", "Nelson Montovani", "5 min"]],
+  cartoes: [["Qual foi a grande ideia de Viète?", "Usar letras também para os números conhecidos."], ["Como ele separava conhecidos e desconhecidos?", "Consoantes para os conhecidos, vogais para os desconhecidos."], ["Em x² − Sx + P = 0, o que são S e P?", "A soma e o produto das raízes."]],
+  quiz: [["Quais são a soma e o produto das raízes de x² − 7x + 12 = 0?", ["7 e 12", "12 e 7", "−7 e 12", "3 e 4"], 0, "As raízes são 3 e 4."],
+    ["Como Filipe II explicou que seu código fora lido?", ["Traição", "Magia", "Sorte", "Erro do carteiro"], 1, "Ele achava o código impossível de quebrar."],
+    ["Qual era a profissão de Viète?", ["Advogado", "Médico", "Padre", "Soldado"], 0, "A matemática era para as horas de folga."]],
+  fontes: [MT("Viete")]
+},
+{
+  id: "napier", nome: "John Napier", chamada: "Trocou multiplicar por somar", quem: "Proprietário rural e teólogo", povo: "Escócia",
+  nasc: "1550", morte: "1617", local: "Castelo de Merchiston, Edimburgo", hoje: "Edimburgo, Escócia", mapa: [55.9333, -3.2139],
+  capa: "napier1", retrato: "Pintura de 1616, um ano antes de sua morte.",
+  resumo: "Um senhor de terras escocês passou cerca de 20 anos fazendo contas para que os outros não precisassem fazê-las. Inventou os logaritmos, que serviram à ciência por mais de 350 anos.",
+  historia: [
+    ["O senhor de Merchiston", "Nasceu num castelo. O pai tinha só uns 16 anos. Napier cuidou das terras, experimentou adubos e escreveu um livro de teologia que considerava sua obra mais importante."],
+    ["Uma descrição maravilhosa", "Astrônomos e navegantes perdiam meses multiplicando números enormes. Em 1614, Napier publicou uma tabela que transformava essas contas em somas. O título dizia: Descrição da Maravilhosa Regra dos Logaritmos."],
+    ["O encontro com Briggs", "O professor Henry Briggs viajou de Londres a Edimburgo só para conhecê-lo. Conta-se que ficaram quase quinze minutos se olhando com admiração, sem dizer nada. Juntos, decidiram simplificar a tabela para a base 10."]
+  ],
+  conceitos: [
+    ["Multiplicar somando", "Numa régua em que a posição de cada número é o seu logaritmo, somar comprimentos multiplica os números. Escolha dois fatores e leia o resultado. A régua de cálculo, feita com essa ideia logo depois, foi à Lua com os astronautas.", "regualog"],
+    ["O que é um logaritmo?", "É a resposta a “qual expoente?”. Como 10² = 100, o logaritmo de 100 na base 10 é 2. Dobrar o som, medir terremotos e acidez: tudo isso usa logaritmos."],
+    ["Os ossos de Napier", "Varetas com a tabuada escrita na diagonal. Lado a lado, permitem multiplicar números grandes só com somas pequenas. Muitas vezes eram feitas de osso ou marfim."]
+  ],
+  fatos: [
+    ["fato", "Publicou os logaritmos em 1614."],
+    ["fato", "Kepler usou logaritmos em seus trabalhos sobre os planetas."],
+    ["fato", "Ajudou a firmar o uso do ponto decimal."],
+    ["tradicao", "O galo preto: cobriu um galo de fuligem e disse que ele cantaria ao ser tocado pelo ladrão. O criado culpado não o tocou e saiu com as mãos limpas."]
+  ],
+  filosofia: ["Vale gastar a vida poupando o tempo dos outros?", "Ele calculou por 20 anos para que milhares de pessoas calculassem menos. Que trabalhos invisíveis, feitos por outros, sustentam o seu dia?"],
+  galeria: ["napier2", "napier3"],
+  videos: [["E0ZvlULDcHE", "Origem histórica dos logaritmos", "Reducática", "4 min"]],
+  cartoes: [["O que é o logaritmo de 1.000 na base 10?", "3, porque 10³ = 1.000."], ["O que os logaritmos permitem fazer?", "Trocar multiplicações por somas."], ["Quem ajudou Napier a passar para a base 10?", "Henry Briggs."]],
+  quiz: [["Se log 2 ≈ 0,30 e log 3 ≈ 0,48, quanto é log 6?", ["0,14", "0,78", "1,44", "0,60"], 1, "6 = 2 × 3, então somamos: 0,30 + 0,48."],
+    ["O que eram os “ossos de Napier”?", ["Um jogo", "Varetas para multiplicar", "Fósseis", "Armas"], 1, "Traziam a tabuada escrita."],
+    ["Por que o criado culpado foi descoberto?", ["Fugiu", "Confessou", "Tinha as mãos limpas", "O galo cantou"], 2, "Só ele teve medo de tocar no galo."]],
+  fontes: [MT("Napier")]
+},
+{
+  id: "descartes", nome: "René Descartes", chamada: "Juntou a álgebra e a geometria", quem: "Filósofo e matemático", povo: "França",
+  nasc: "1596", morte: "1650", local: "La Haye en Touraine", hoje: "cidade de Descartes, França", mapa: [46.9717, 0.6983],
+  capa: "descartes1", retrato: "Retrato de cerca de 1650, ligado ao pintor Frans Hals.",
+  resumo: "Duvidou de tudo para achar uma certeza: “penso, logo existo”. Na matemática, mostrou que uma equação pode ser desenhada e que uma curva pode ser escrita. O plano cartesiano leva seu nome.",
+  frase: ["Penso, logo existo.", "Descartes, Discurso do Método, 1637"],
+  historia: [
+    ["O menino que ficava na cama", "Tinha saúde frágil, e o colégio jesuíta o deixava dormir até as onze. Manteve o hábito a vida toda. Dizia que era na cama, em silêncio, que pensava melhor."],
+    ["Três sonhos", "Em novembro de 1619, servindo num exército perto de Ulm, teve três sonhos numa mesma noite. Viu neles um chamado: reconstruir todo o saber a partir de um método seguro, como o da geometria."],
+    ["A rainha madrugadora", "Viveu cerca de 20 anos na Holanda. Em 1649, a rainha Cristina da Suécia o convidou para lhe dar aulas, às cinco da manhã, no inverno de Estocolmo. Meses depois, ele morreu de pneumonia."]
+  ],
+  conceitos: [
+    ["A reta que é uma equação", "Todo ponto vira um par de números, e toda equação vira um desenho. Na reta y = ax + b, o a inclina e o b sobe ou desce. Experimente.", "cartesiano"],
+    ["A Geometria, de 1637", "Saiu como apêndice do Discurso do Método. Nela aparecem as letras do fim do alfabeto (x, y, z) para o que se procura, as do começo para o que se conhece, e o expoente escrito no alto, como em x³."],
+    ["A dúvida como método", "Se os sentidos enganam, o que sobra? Posso duvidar de tudo, menos de que estou duvidando. Desse ponto firme, ele quis deduzir o resto, passo a passo, como num teorema."]
+  ],
+  fatos: [
+    ["fato", "A Geometria foi publicada em 1637, junto com o Discurso do Método."],
+    ["fato", "Ele não desenhava os dois eixos como fazemos hoje. O plano com eixos perpendiculares se firmou depois."],
+    ["fato", "Fermat chegou às coordenadas na mesma época, por conta própria."],
+    ["lenda", "A mosca no teto: teria inventado as coordenadas ao ver uma mosca andar. Não há registro disso nos escritos dele."]
+  ],
+  filosofia: ["Existe algo de que não se possa duvidar?", "Faça o teste: tente achar uma certeza que resista a qualquer dúvida. A matemática resiste? Descartes imaginou até um gênio maligno que nos enganasse ao somar 2 e 3."],
+  galeria: ["descartes2", "descartes3"],
+  videos: [["SR6TcP6p8Yo", "Descartes e as coordenadas cartesianas", "Khan Academy Brasil", "11 min"]],
+  cartoes: [["Qual foi a grande união feita por Descartes?", "Entre a álgebra e a geometria: equações viram curvas."], ["Em y = ax + b, o que faz o b?", "Mostra onde a reta corta o eixo y."], ["Que frase resume o ponto firme da filosofia dele?", "“Penso, logo existo.”"]],
+  quiz: [["A reta y = 2x + 1 passa por qual ponto?", ["(1, 2)", "(2, 5)", "(3, 3)", "(0, 2)"], 1, "2 × 2 + 1 = 5."],
+    ["Quem mais criou a geometria analítica, na mesma época?", ["Newton", "Fermat", "Euler", "Galileu"], 1, "Os dois chegaram à ideia separadamente."],
+    ["De quem Descartes foi professor no fim da vida?", ["Do rei da França", "Da rainha da Suécia", "Do papa", "De Pascal"], 1, "As aulas eram às cinco da manhã."]],
+  fontes: [MT("Descartes"), SEP("descartes-mathematics", "a matemática de Descartes")]
+},
+{
+  id: "fermat", nome: "Pierre de Fermat", chamada: "O juiz que não cabia na margem", quem: "Jurista e matemático", povo: "França",
+  nasc: "c. 1601", morte: "1665", local: "Beaumont-de-Lomagne", hoje: "Beaumont-de-Lomagne, França", mapa: [43.8831, 0.9878],
+  datas: "O MacTutor registra 17 de agosto de 1601. Outros pesquisadores defendem 1607.",
+  capa: "fermat1", retrato: "Pintura do século XVII.",
+  resumo: "Trabalhava no tribunal de Toulouse e fazia matemática por prazer. Quase não publicava: desafiava os colegas por carta. Uma nota na margem de um livro ocupou os matemáticos por mais de 350 anos.",
+  frase: ["Descobri uma prova verdadeiramente notável, que esta margem é pequena demais para conter.", "Fermat, nota no seu exemplar da Aritmética de Diofanto"],
+  historia: [
+    ["Conselheiro em Toulouse", "Estudou direito e, em 1631, tornou-se funcionário do tribunal, o que lhe deu o direito de usar o “de” no nome. A matemática ficava para as horas livres."],
+    ["O mestre dos desafios", "Mandava problemas a Paris sem contar a resposta, e muita gente se irritava. Brigou com Descartes sobre tangentes. No fim, Descartes admitiu que o método de Fermat estava certo."],
+    ["A margem famosa", "Depois de sua morte, o filho Samuel publicou, em 1670, o livro de Diofanto com as notas do pai. Uma delas dizia que xⁿ + yⁿ = zⁿ não tem solução com inteiros positivos quando n é maior que 2."]
+  ],
+  conceitos: [
+    ["Primos que são soma de quadrados", "5 = 1 + 4, 13 = 4 + 9, 17 = 1 + 16. Mas 7 e 11 não conseguem. O segredo está no resto da divisão por 4. Passe pelos primos e descubra a regra.", "doisquadrados"],
+    ["Descida infinita", "Para provar que algo não existe, ele supunha uma solução e fabricava outra menor, e outra menor ainda. Como os inteiros positivos não descem para sempre, há contradição. Assim provou o caso n = 4."],
+    ["O último teorema", "Para n = 2 há muitas soluções, como 3² + 4² = 5². Para n maior que 2, nenhuma. Andrew Wiles anunciou a prova em 1993, achou uma falha e a corrigiu. O texto final saiu em 1995."]
+  ],
+  fatos: [
+    ["fato", "Trocou cartas com Pascal em 1654 e, com ele, fundou o cálculo de probabilidades."],
+    ["fato", "Criou a geometria analítica na mesma época que Descartes."],
+    ["fato", "Achou que 3, 5, 17, 257, 65.537 e todos os seguintes dessa família fossem primos. Euler mostrou que o próximo, 4.294.967.297, é divisível por 641."],
+    ["lenda", "Que ele tivesse mesmo uma prova completa. A maioria dos matemáticos acha que se enganou: a prova de Wiles usa ideias do século XX."]
+  ],
+  filosofia: ["Uma pergunta pode valer mais que a resposta?", "Tentando provar uma nota de margem, gerações criaram áreas inteiras da matemática. Que perguntas sem resposta já ensinaram algo a você?"],
+  galeria: ["fermat2"],
+  videos: [["qxd85bfGzrI", "O que é o último teorema de Fermat", "BBC News Brasil", "7 min"]],
+  cartoes: [["O que diz o último teorema de Fermat?", "xⁿ + yⁿ = zⁿ não tem solução com inteiros positivos se n for maior que 2."], ["Que primos ímpares são soma de dois quadrados?", "Os que deixam resto 1 na divisão por 4."], ["Quem provou o último teorema?", "Andrew Wiles, em 1995."]],
+  quiz: [["Qual destes primos é soma de dois quadrados?", ["7", "11", "19", "29"], 3, "29 = 4 + 25, e 29 deixa resto 1 na divisão por 4."],
+    ["Com quem Fermat discutiu probabilidade?", ["Newton", "Pascal", "Leibniz", "Cardano"], 1, "Em cartas, no verão de 1654."],
+    ["Em que livro estava a nota da margem?", ["Os Elementos", "A Aritmética de Diofanto", "O Almagesto", "O Liber abaci"], 1, "Junto do problema 8 do Livro II."]],
+  fontes: [MT("Fermat"), { t: "MacTutor: o último teorema de Fermat", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Fermat's_last_theorem/" }]
+},
+{
+  id: "pascal", nome: "Blaise Pascal", chamada: "Mediu o acaso e o vazio", quem: "Matemático, físico e filósofo", povo: "França",
+  nasc: "1623", morte: "1662", local: "Clermont, na Auvérnia", hoje: "Clermont-Ferrand, França", mapa: [45.7772, 3.087],
+  capa: "pascal1", retrato: "Pintura de cerca de 1690, feita depois de sua morte.",
+  resumo: "Aos 16 anos escreveu sobre cônicas; aos 19 começou a construir uma máquina de calcular. Ajudou a fundar a probabilidade e deixou páginas sobre a condição humana que ainda comovem.",
+  frase: ["O coração tem suas razões, que a razão desconhece.", "Pascal, Pensamentos"],
+  historia: [
+    ["Proibido de estudar geometria", "O pai achava que ele era novo demais e tirou os livros de matemática da casa. Aos 12 anos, Blaise descobriu sozinho que os ângulos do triângulo somam dois ângulos retos. O pai cedeu e lhe deu Euclides."],
+    ["A máquina para o pai", "O pai recolhia impostos e passava noites somando. Pascal construiu uma caixa com engrenagens que fazia a conta e o “vai um”. Fez dezenas de modelos. Eram caras e venderam pouco."],
+    ["A noite de 1654", "Depois de uma forte experiência religiosa, afastou-se quase por completo da ciência. Escreveu o relato num papel que levou costurado na roupa até morrer, aos 39 anos."]
+  ],
+  conceitos: [
+    ["O triângulo cheio de segredos", "Cada número é a soma dos dois de cima. Pinte os múltiplos de 2, 3 ou 5 e veja os desenhos que surgem.", "tripascal"],
+    ["Dividir um jogo interrompido", "Dois jogadores param antes do fim. Como repartir o dinheiro com justiça? Em cartas de 1654, Pascal e Fermat resolveram olhando para as chances futuras, e não para o passado. Nascia a probabilidade."],
+    ["O peso do ar", "Em 1648, pediu ao cunhado que subisse uma montanha com um tubo de mercúrio. Lá em cima, a coluna baixou: o ar pesa, e pesa menos no alto. A unidade de pressão se chama pascal."]
+  ],
+  fatos: [
+    ["fato", "O triângulo já era conhecido na China, na Índia e na Pérsia séculos antes."],
+    ["fato", "Wilhelm Schickard já havia projetado uma máquina de calcular em 1623. A de Pascal veio cerca de 20 anos depois, sem que ele soubesse da outra."],
+    ["fato", "Em 1662, ajudou a criar em Paris carruagens com rota e preço fixos, um dos primeiros transportes coletivos urbanos."],
+    ["tradicao", "Que pensou na cicloide para se distrair de uma dor de dente, e a dor passou."]
+  ],
+  filosofia: ["A aposta de Pascal", "Sem saber se Deus existe, ele propôs pensar como num jogo: o que se ganha e o que se perde em cada escolha. Dá para decidir uma fé com um cálculo? O que essa conta deixa de fora?"],
+  galeria: ["pascal2", "pascal3"],
+  videos: [["XMriWTvPXHI", "Os segredos matemáticos do triângulo de Pascal", "TED-Ed", "5 min"]],
+  cartoes: [["Como se forma o triângulo de Pascal?", "Cada número é a soma dos dois que estão acima dele."], ["O que Pascal e Fermat criaram em 1654?", "As bases do cálculo de probabilidades."], ["Quanto somam os números da linha n do triângulo (começando em 0)?", "2ⁿ."]],
+  quiz: [["Qual é a linha seguinte a 1, 3, 3, 1?", ["1, 4, 4, 1", "1, 4, 6, 4, 1", "1, 5, 5, 1", "1, 3, 6, 3, 1"], 1, "1 + 3 = 4 e 3 + 3 = 6."],
+    ["Para que ele fez a máquina de calcular?", ["Para vender ao rei", "Para ajudar o pai", "Para a escola", "Para jogar"], 1, "O pai era cobrador de impostos."],
+    ["O que acontece com o mercúrio do barômetro no alto da montanha?", ["Sobe", "Baixa", "Congela", "Nada"], 1, "Há menos ar em cima fazendo pressão."]],
+  fontes: [MT("Pascal"), SEP("pascal", "Blaise Pascal")]
+},
+{
+  id: "newton", nome: "Isaac Newton", chamada: "Uma lei para a maçã e para a Lua", quem: "Matemático e físico", povo: "Inglaterra",
+  nasc: "1643", morte: "1727", local: "Woolsthorpe, Lincolnshire", hoje: "Woolsthorpe, Inglaterra", mapa: [52.8092, -0.6306],
+  datas: "Pelo calendário inglês da época, nasceu no dia de Natal de 1642.",
+  capa: "newton1", retrato: "Pintura de Godfrey Kneller, de 1689, com Newton aos 46 anos.",
+  resumo: "Mostrou que a mesma lei explica a queda da maçã e o caminho da Lua. Para isso precisou de uma matemática que falasse do movimento, e a criou: o cálculo.",
+  frase: ["Se vi mais longe, foi por estar sobre ombros de gigantes.", "Newton, carta a Robert Hooke, 1675"],
+  historia: [
+    ["Uma infância difícil", "O pai morreu três meses antes de ele nascer. A mãe se casou de novo e o deixou com a avó. Cresceu calado, bom em construir relógios de sol e pequenos moinhos."],
+    ["Os anos da peste", "Em 1665, uma epidemia fechou a universidade de Cambridge. De volta à fazenda da família, antes de completar 25 anos, Newton lançou as bases do cálculo, da teoria das cores e da gravitação."],
+    ["Os Principia", "O astrônomo Edmond Halley o convenceu a escrever e pagou a edição. O livro saiu em 1687 e mudou a ciência. Depois, Newton dirigiu a Casa da Moeda e a Royal Society, e recebeu o título de Sir."]
+  ],
+  conceitos: [
+    ["A inclinação num só ponto", "Uma reta corta a curva em dois pontos. Aproxime o segundo do primeiro: a reta vira tangente, e a inclinação se aproxima de um número exato. É a derivada.", "secante"],
+    ["Ir e voltar", "Dada a posição, achar a velocidade. Dada a velocidade, achar a posição. Newton percebeu que os dois problemas são inversos, como multiplicar e dividir. É o coração do cálculo."],
+    ["Binômio para qualquer expoente", "Estendeu o triângulo de Pascal a expoentes negativos e fracionários. Assim podia calcular raízes com somas infinitas, como Madhava fizera com o π."]
+  ],
+  fatos: [
+    ["fato", "Chamava suas derivadas de “fluxões”. Escreveu sobre elas em 1671, mas o texto só foi impresso em 1736."],
+    ["fato", "Dedicou muito tempo à alquimia e ao estudo da Bíblia."],
+    ["tradicao", "Ver uma maçã cair o fez pensar na gravidade. O próprio Newton contou isso já velho."],
+    ["lenda", "Que a maçã tenha caído na cabeça dele."]
+  ],
+  filosofia: ["Descrever é explicar?", "Newton calculou a gravidade com perfeição, mas admitiu não saber o que ela é: “não invento hipóteses”. Saber prever uma coisa é o mesmo que entendê-la?"],
+  galeria: ["newton2", "newton3"],
+  videos: [],
+  cartoes: [["O que é a derivada, em desenho?", "A inclinação da reta tangente à curva num ponto."], ["O que a lei da gravitação uniu?", "A queda dos corpos na Terra e o movimento dos astros."], ["Em que ano saíram os Principia?", "1687."]],
+  quiz: [["Na curva y = x², qual é a inclinação da tangente em x = 1?", ["1", "2", "3", "0"], 1, "A derivada de x² é 2x."],
+    ["Por que Newton voltou à fazenda em 1665?", ["Por uma epidemia", "Por uma guerra", "Por dívidas", "Para se casar"], 0, "A peste fechou a universidade."],
+    ["Quem convenceu Newton a escrever os Principia?", ["Hooke", "Leibniz", "Halley", "Pascal"], 2, "O mesmo do cometa Halley."]],
+  fontes: [MT("Newton"), SEP("newton", "Isaac Newton")]
+},
+{
+  id: "leibniz", nome: "Gottfried Leibniz", chamada: "Sonhou com uma língua para pensar", quem: "Filósofo e matemático", povo: "Alemanha",
+  nasc: "1646", morte: "1716", local: "Leipzig", hoje: "Leipzig, Alemanha", mapa: [51.3397, 12.3731],
+  capa: "leibniz1", retrato: "Pintura de Christoph Bernhard Francke, de cerca de 1695.",
+  resumo: "Advogado, diplomata, bibliotecário, filósofo e inventor. Criou o cálculo por conta própria, com os sinais que usamos até hoje, e descreveu o sistema de zeros e uns dos computadores.",
+  frase: ["Calculemos!", "Leibniz: assim terminariam as discussões, se houvesse uma língua perfeita para o raciocínio"],
+  historia: [
+    ["O menino da biblioteca", "Perdeu o pai aos 6 anos e herdou seus livros. Lia latim por conta própria e queria entender de tudo. Aos 20, a universidade de Leipzig lhe negou o doutorado. Conseguiu-o em outra."],
+    ["Paris, 1672", "Foi a Paris em missão diplomática e lá conheceu Huygens, que lhe mostrou quanta matemática ainda não sabia. Em três anos, passou de curioso a criador do cálculo."],
+    ["A briga com Newton", "Publicou o cálculo em 1684, antes de Newton. Ingleses o acusaram de plágio. A Royal Society deu razão a Newton, mas o relatório foi escrito em segredo pelo próprio Newton. Hoje se aceita que os dois criaram o cálculo separadamente."]
+  ],
+  conceitos: [
+    ["Tudo com 0 e 1", "Cada posição vale o dobro da anterior: 1, 2, 4, 8, 16… Ligue e desligue as casas para formar números. É assim que o seu celular guarda este texto.", "binario"],
+    ["Sinais que pensam por nós", "O ∫ é um S alongado, de soma. O dx é uma diferença bem pequena. Escolheu cada sinal com cuidado: uma boa notação faz metade do trabalho."],
+    ["A máquina de quatro operações", "A de Pascal somava. Leibniz projetou uma que também multiplicava e dividia. Achava indigno que pessoas inteligentes perdessem horas como escravas do cálculo."]
+  ],
+  fatos: [
+    ["fato", "Usou o sinal ∫ pela primeira vez num manuscrito do fim de 1675."],
+    ["fato", "Viu uma ligação entre o binário e os hexagramas do I Ching, livro chinês que um missionário lhe mostrou."],
+    ["fato", "A soma 1 − 1/3 + 1/5 − … = π/4 leva seu nome e o de Madhava."],
+    ["tradicao", "Que só o secretário tenha ido ao enterro dele."]
+  ],
+  filosofia: ["O melhor dos mundos possíveis?", "Leibniz defendia que Deus escolheu o melhor mundo que podia existir. Voltaire fez piada disso em Cândido. Se este é o melhor, por que há sofrimento? O que quer dizer “possível”?"],
+  galeria: ["leibniz2", "leibniz3"],
+  videos: [["GxNUXB25aPM", "Leibniz, um gênio universal", "Verve Científica", "4 min"]],
+  cartoes: [["Quem criou o cálculo?", "Newton e Leibniz, cada um por si."], ["O que significa o sinal ∫?", "Um S alongado, de “soma”."], ["Quanto vale 1011 em binário?", "8 + 2 + 1 = 11."]],
+  quiz: [["Quanto é 110 em binário?", ["3", "6", "7", "110"], 1, "4 + 2 + 0."],
+    ["Quem escreveu o relatório que condenou Leibniz?", ["Halley", "O rei", "O próprio Newton", "Huygens"], 2, "E sem avisar ninguém."],
+    ["Que livro chinês interessou a Leibniz?", ["Os Nove Capítulos", "I Ching", "A Arte da Guerra", "Os Analectos"], 1, "Viu nas linhas inteiras e partidas um parente dos zeros e uns."]],
+  fontes: [MT("Leibniz"), SEP("leibniz", "Gottfried Wilhelm Leibniz")]
+},
+{
+  id: "euler", nome: "Leonhard Euler", chamada: "O mestre de todos nós", quem: "Matemático", povo: "Suíça",
+  nasc: "1707", morte: "1783", local: "Basileia", hoje: "Basileia, Suíça", mapa: [47.5596, 7.5886],
+  capa: "euler1", retrato: "Retrato feito em 1753 por Jakob Emanuel Handmann.",
+  resumo: "Foi um dos matemáticos que mais escreveram na história: mais de 800 trabalhos. Ficou cego e continuou, calculando de cabeça e ditando. Boa parte dos sinais que você usa passou pelas mãos dele.",
+  frase: ["Leiam Euler, leiam Euler: ele é o mestre de todos nós.", "Frase atribuída a Laplace"],
+  historia: [
+    ["Os domingos com Bernoulli", "O pai, pastor, queria que ele seguisse a igreja. Mas, nas tardes de domingo, o jovem levava suas dúvidas ao grande Johann Bernoulli, que percebeu o talento e convenceu a família."],
+    ["São Petersburgo e Berlim", "Trabalhou na Rússia e na corte de Frederico II, na Prússia. Teve 13 filhos, dos quais só 5 passaram da infância. Dizia ter feito descobertas com um bebê no colo e outras crianças brincando aos seus pés."],
+    ["A visão perdida", "Perdeu um olho ainda moço e o outro na velhice. Quase metade de sua obra veio depois de voltar à Rússia, já praticamente cego, com os filhos e ajudantes anotando."]
+  ],
+  conceitos: [
+    ["As sete pontes", "Em Königsberg, havia sete pontes. Dá para atravessar todas, sem repetir nenhuma? Euler olhou só para quantas pontes chegam a cada margem. Tire uma ponte e veja o que muda.", "pontes"],
+    ["Vértices, arestas e faces", "Em qualquer poliedro sem buracos, V − A + F = 2. No cubo: 8 − 12 + 6 = 2. Vale para a pirâmide, o prisma e até a bola de futebol."],
+    ["Uma soma que dá π", "Quanto é 1 + 1/4 + 1/9 + 1/16 + …? Ninguém sabia. Em 1735, ele mostrou que é π²/6. O que um círculo faz numa soma de quadrados? A surpresa o tornou famoso."]
+  ],
+  fatos: [
+    ["fato", "Popularizou o π e criou ou firmou os sinais e, i, f(x) e Σ."],
+    ["fato", "O problema das pontes, de 1736, é visto como o começo da teoria dos grafos, usada em mapas e redes."],
+    ["fato", "A igualdade e^(iπ) + 1 = 0, tirada de uma fórmula dele, reúne cinco dos números mais importantes."],
+    ["lenda", "Que tenha “provado” a Deus com uma fórmula para calar o filósofo Diderot. A história circula sem documento."]
+  ],
+  filosofia: ["O que se ganha ao jogar fora?", "Nas pontes, Euler ignorou distâncias, ruas e casas. Sobraram pontos e linhas, e a resposta apareceu. O que é preciso esquecer para enxergar o essencial?"],
+  galeria: ["euler2", "euler3"],
+  videos: [["nZwSo4vfw6c", "Como as pontes de Königsberg mudaram a matemática", "TED-Ed", "5 min"]],
+  cartoes: [["Qual é a relação de Euler para poliedros?", "V − A + F = 2."], ["Quando dá para percorrer todas as pontes sem repetir?", "Quando há zero ou dois lugares com número ímpar de pontes."], ["Quanto é 1 + 1/4 + 1/9 + 1/16 + …?", "π²/6."]],
+  quiz: [["Um poliedro tem 6 vértices e 12 arestas. Quantas faces?", ["6", "8", "10", "4"], 1, "6 − 12 + F = 2, então F = 8: é o octaedro."],
+    ["Por que as sete pontes não têm solução?", ["São compridas demais", "Os quatro lugares têm número ímpar de pontes", "Falta uma ponte de volta", "O rio é largo"], 1, "Só pode haver zero ou dois lugares ímpares."],
+    ["O que aconteceu com Euler na velhice?", ["Parou de trabalhar", "Ficou cego e produziu ainda mais", "Virou pastor", "Mudou-se para a França"], 1, "Fazia as contas de cabeça e ditava."]],
+  fontes: [MT("Euler"), { t: "MacTutor: a origem da topologia", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Topology_in_mathematics/" }]
+},
+{
+  id: "agnesi", nome: "Maria Gaetana Agnesi", chamada: "Escreveu para a juventude", quem: "Matemática e filantropa", povo: "Itália",
+  nasc: "1718", morte: "1799", local: "Milão", hoje: "Milão, Itália", mapa: [45.4642, 9.19],
+  capa: "agnesi1", retrato: "Gravura antiga de Agnesi.",
+  resumo: "Falava várias línguas ainda menina e debatia filosofia com os sábios que visitavam sua casa. Escreveu um dos primeiros livros completos de cálculo, claro e bem organizado, para ensinar os jovens.",
+  historia: [
+    ["A mais velha de 21", "O pai, rico comerciante de seda, teve 21 filhos em três casamentos. Orgulhoso, exibia a filha em reuniões, onde ela discursava em latim. Tímida, Maria detestava isso e pediu para viver mais recolhida."],
+    ["O livro de 1748", "Ajudou a educar os irmãos e percebeu que faltava um bom livro. Levou anos escrevendo as Instituições Analíticas, em italiano, e não em latim, “para uso da juventude”. A Academia de Paris elogiou a obra."],
+    ["Tudo pelos pobres", "O papa Bento XIV a indicou para uma cátedra em Bolonha, em 1750. Ela aceitou a honra, mas nunca foi ensinar. Depois da morte do pai, dedicou a vida e o dinheiro aos doentes e idosos. Morreu pobre, no asilo que dirigia."]
+  ],
+  conceitos: [
+    ["A curva de Agnesi", "Um círculo, uma reta no alto e um ponto que desliza. A cada posição, marca-se um ponto da curva. Mova e veja o sino aparecer.", "versiera"],
+    ["O nome trocado", "Em italiano, a curva é la versiera, termo ligado a uma corda de navio. O tradutor inglês confundiu com avversiera, “mulher do diabo”, e escreveu witch, bruxa. Até hoje, em inglês, é “a bruxa de Agnesi”."],
+    ["Do simples ao difícil", "O livro começa na álgebra e vai até as equações diferenciais, com exemplos em cada passo. Reuniu, em ordem, ideias que estavam espalhadas em muitos autores e línguas."]
+  ],
+  fatos: [
+    ["fato", "Seu livro saiu em dois volumes, em 1748 e 1749, e foi traduzido para o francês e o inglês."],
+    ["fato", "A curva já tinha sido estudada por Fermat e por Guido Grandi, que lhe deu o nome."],
+    ["fato", "Aos 9 anos, apresentou um discurso em latim em defesa do estudo para as mulheres. O texto era de um de seus professores; ela o passou do italiano para o latim."],
+    ["tradicao", "Que resolvia problemas dormindo: levantava-se sonâmbula e deixava a resposta escrita."]
+  ],
+  filosofia: ["Quando é hora de parar?", "No auge da fama, Agnesi deixou a matemática para cuidar de quem precisava. Abandonou um talento ou escolheu um maior? O que se deve a um dom?"],
+  galeria: ["agnesi2", "agnesi3"],
+  videos: [["xsLYJKmEBAE", "Mulheres na matemática: Maria Gaetana Agnesi", "Monitoria de Matemática da EJA", "5 min"]],
+  cartoes: [["Que tipo de livro Agnesi escreveu?", "Um curso completo de álgebra e cálculo, em italiano, para jovens."], ["Por que a curva se chama “bruxa” em inglês?", "Por um erro de tradução de versiera."], ["A que ela se dedicou depois da matemática?", "Ao cuidado de pobres, doentes e idosos."]],
+  quiz: [["Em que língua ela escreveu seu livro?", ["Latim", "Francês", "Italiano", "Inglês"], 2, "Para que os jovens de seu país pudessem ler."],
+    ["Quem a indicou para a cátedra em Bolonha?", ["O rei da França", "O papa Bento XIV", "Euler", "Napoleão"], 1, "Ele havia estudado matemática quando jovem."],
+    ["A curva de Agnesi lembra…", ["um sino", "uma estrela", "um oito", "uma espiral"], 0, "Alta no meio e baixando para os dois lados."]],
+  fontes: [MT("Agnesi"), { t: "MacTutor: a curva de Agnesi", u: "https://mathshistory.st-andrews.ac.uk/Curves/Witch/" }]
+},
+{
+  id: "germain", nome: "Sophie Germain", chamada: "Assinava “Monsieur Le Blanc”", quem: "Matemática", povo: "França",
+  nasc: "1776", morte: "1831", local: "Paris", hoje: "Paris, França", mapa: [48.8566, 2.3522],
+  capa: "germain1", retrato: "Desenho de um busto, publicado no século XIX.",
+  resumo: "Impedida de entrar na universidade, estudou por anotações emprestadas e escreveu a grandes mestres com nome de homem. Avançou no teorema de Fermat e na matemática das vibrações.",
+  frase: ["Ela deve ter a mais nobre coragem, um talento extraordinário e um gênio superior.", "Gauss, carta a Sophie Germain, 1807 (em resumo)"],
+  historia: [
+    ["Arquimedes durante a Revolução", "Tinha 13 anos quando a Revolução Francesa a prendeu em casa. Na biblioteca do pai, leu sobre a morte de Arquimedes, distraído com um problema. Se a matemática podia absorver alguém assim, era o que ela queria."],
+    ["Velas escondidas", "Os pais achavam aquilo impróprio e tiravam-lhe a luz e o aquecimento à noite. Ela se enrolava em cobertas e estudava com velas escondidas. A família acabou aceitando, e o pai a sustentou a vida toda."],
+    ["O senhor Le Blanc", "A nova Escola Politécnica não aceitava mulheres. Germain conseguiu as anotações e enviou um trabalho a Lagrange com o nome de um aluno, Le Blanc. Depois fez o mesmo com Gauss, que descobriu a verdade em 1807 e a admirou ainda mais."]
+  ],
+  conceitos: [
+    ["O desenho do som", "Areia numa placa que vibra foge das partes que mexem e se junta nas que ficam paradas. Germain buscou a equação disso e ganhou o prêmio da Academia em 1816. Mude os dois modos.", "chladni"],
+    ["Primos de Germain", "Um primo p é “de Germain” quando 2p + 1 também é primo: 2, 3, 5, 11, 23… Com eles, ela avançou no teorema de Fermat para muitos expoentes de uma só vez, e não um por um."],
+    ["Uma identidade útil", "a⁴ + 4b⁴ = (a² + 2b² + 2ab)(a² + 2b² − 2ab). Com ela se mostra, por exemplo, que n⁴ + 4 nunca é primo se n for maior que 1."]
+  ],
+  fatos: [
+    ["fato", "Em 1807, temendo por Gauss durante a guerra, pediu a um general francês que cuidasse dele. Foi assim que ele soube quem era Le Blanc."],
+    ["fato", "Foi a primeira mulher a ganhar um prêmio da Academia de Ciências de Paris por trabalho próprio."],
+    ["fato", "Nunca teve diploma nem cargo. Morreu de câncer de mama aos 55 anos."],
+    ["tradicao", "Que Gauss tenha conseguido para ela um título em Göttingen, tarde demais. É muito repetido, mas falta documento."]
+  ],
+  filosofia: ["O nome abre a porta?", "O mesmo texto, assinado por Le Blanc, foi lido. Assinado por Sophie, talvez não. Quanto do que julgamos nas ideias vem de quem as assina?"],
+  galeria: ["germain2", "germain3"],
+  videos: [["Kzkln1pqyQk", "Sophie Germain e os números primos", "GPIMEM Unesp", "5 min"]],
+  cartoes: [["O que é um primo de Germain?", "Um primo p em que 2p + 1 também é primo."], ["Que nome ela usava nas cartas?", "Monsieur Le Blanc."], ["O que ela estudou nas placas com areia?", "As vibrações das superfícies elásticas."]],
+  quiz: [["Qual destes é primo de Germain?", ["7", "11", "13", "17"], 1, "2 × 11 + 1 = 23, que é primo."],
+    ["Quem inspirou Sophie a estudar matemática?", ["Hipátia", "A história de Arquimedes", "Seu professor", "Napoleão"], 1, "Leu sobre ele na biblioteca do pai."],
+    ["Onde a areia se junta na placa que vibra?", ["Onde vibra mais", "Onde fica parado", "Sempre no centro", "Nas bordas apenas"], 1, "São as linhas nodais."]],
+  fontes: [MT("Germain")]
+},
+{
+  id: "gauss", nome: "Carl Friedrich Gauss", chamada: "O príncipe dos matemáticos", quem: "Matemático e astrônomo", povo: "Alemanha",
+  nasc: "1777", morte: "1855", local: "Brunswick", hoje: "Braunschweig, Alemanha", mapa: [52.2689, 10.5268],
+  capa: "gauss1", retrato: "Retrato de 1840, de Christian Albrecht Jensen.",
+  resumo: "Filho de gente simples, foi menino-prodígio e virou referência em quase tudo: números, geometria, astronomia, estatística, magnetismo. Publicava pouco e só o que julgava perfeito.",
+  frase: ["Pouco, mas maduro.", "Lema de Gauss, em latim: pauca sed matura"],
+  historia: [
+    ["De 1 a 100", "O professor mandou somar de 1 a 100, para dar sossego. O pequeno Gauss respondeu quase na hora: 50 pares que somam 101, total 5.050. O assistente do professor, Bartels, passou a ajudá-lo."],
+    ["Dezessete lados", "Um duque pagou seus estudos. Aos 18 anos, Gauss descobriu como construir com régua e compasso um polígono de 17 lados, coisa que ninguém conseguira desde os gregos. Decidiu ali ser matemático."],
+    ["O planeta perdido", "Em 1801, os astrônomos viram Ceres por poucas semanas e o perderam atrás do Sol. Gauss calculou onde ele reapareceria. Em dezembro, estava quase no ponto exato."]
+  ],
+  conceitos: [
+    ["Que polígonos a régua e o compasso fazem?", "Triângulo, quadrado e pentágono, sim. Sete lados, não. Gauss achou a regra, ligada a primos muito especiais: 3, 5, 17, 257 e 65.537. Mude o número de lados.", "poligono"],
+    ["A conta do relógio", "Se são 10 horas e passam 5, são 3. Gauss criou um sinal para isso: 15 ≡ 3 (mod 12). Essa aritmética dos restos hoje protege senhas e compras na internet."],
+    ["A curva do sino", "Ao medir muitas vezes a mesma coisa, os erros pequenos são comuns e os grandes, raros. Gauss usou essa curva para lidar com medidas de astros. Ela aparece em alturas, notas e pesquisas."]
+  ],
+  fatos: [
+    ["fato", "Em sua tese, de 1799, provou que toda equação polinomial tem solução nos números complexos. A prova tinha um detalhe a completar, e ele deu outras três ao longo da vida."],
+    ["fato", "Descobriu uma geometria diferente da de Euclides, mas não publicou, por receio da reação."],
+    ["fato", "O método de resolver sistemas que leva seu nome já estava nos Nove Capítulos chineses."],
+    ["tradicao", "A soma de 1 a 100. Quem contou foi um amigo, depois da morte dele, e os números exatos foram acrescentados por outros."]
+  ],
+  filosofia: ["Guardar uma descoberta é errado?", "Quando outros publicavam novidades, Gauss às vezes dizia que já sabia. Abel e Bolyai sofreram com isso. Calar por perfeição é prudência ou é uma falta com os outros?"],
+  galeria: ["gauss2", "gauss3"],
+  videos: [["E1Z414J6zdg", "Gauss e a soma dos termos de uma PA", "Matemática Rio", "3 min"]],
+  cartoes: [["Como somar de 1 a 100 rapidamente?", "50 pares de 101: 5.050."], ["Que polígono Gauss construiu com régua e compasso?", "O de 17 lados."], ["O que significa 15 ≡ 3 (mod 12)?", "15 e 3 deixam o mesmo resto na divisão por 12."]],
+  quiz: [["Quanto é 1 + 2 + … + 20?", ["200", "210", "220", "400"], 1, "10 pares de 21."],
+    ["Qual polígono regular não pode ser feito com régua e compasso?", ["5 lados", "6 lados", "7 lados", "8 lados"], 2, "7 não é um dos primos especiais."],
+    ["São 9 horas. Que horas o relógio de 12 marca 20 horas depois?", ["5", "8", "17", "3"], 0, "29 deixa resto 5 na divisão por 12."]],
+  fontes: [MT("Gauss")]
+},
+{
+  id: "lobachevsky", nome: "Nikolai Lobachevsky", chamada: "Ousou mudar o espaço", quem: "Matemático", povo: "Rússia",
+  nasc: "1792", morte: "1856", local: "Nizhny Novgorod", hoje: "Nizhny Novgorod, Rússia", mapa: [56.2965, 43.9361],
+  capa: "lobachevsky1", retrato: "Retrato do século XIX.",
+  resumo: "Por mais de dois mil anos, tentaram provar o quinto postulado de Euclides. Lobachevsky fez o contrário: supôs que ele fosse falso e viu nascer uma geometria nova, sem nenhuma contradição.",
+  historia: [
+    ["Kazan, à beira da Sibéria", "Perdeu o pai aos 7 anos, e a mãe levou os três filhos para Kazan. Estudou como bolsista na universidade recém-aberta. Um de seus professores foi Bartels, o mesmo que ensinara o pequeno Gauss."],
+    ["Dezenove anos de reitor", "Dirigiu a universidade por 19 anos. Ergueu biblioteca, observatório e laboratórios. Quando a cólera chegou, em 1830, fechou os portões e abrigou alunos e famílias, e poucos adoeceram ali."],
+    ["Morreu sem saber", "Publicou sua geometria em 1829, numa revista local. A Academia de São Petersburgo a rejeitou. Já velho, perdeu o filho e a visão, e ditou o último livro. A fama só veio depois de sua morte."]
+  ],
+  conceitos: [
+    ["Triângulos que somam menos de 180°", "Neste disco, as “retas” são arcos, e a borda está infinitamente longe. Aumente o triângulo: quanto maior, menor a soma dos ângulos.", "hiper"],
+    ["Muitas paralelas", "Em Euclides, por um ponto fora de uma reta passa uma só paralela. Na geometria de Lobachevsky, passam infinitas. Todo o resto muda a partir daí."],
+    ["Qual é a geometria do mundo?", "Para ele, isso não se decide só pensando: é preciso medir. Tentou até usar estrelas. Mais tarde, Einstein descreveu a gravidade com uma geometria que também não é a de Euclides."]
+  ],
+  fatos: [
+    ["fato", "Foi o primeiro a publicar uma geometria não euclidiana, em 1829."],
+    ["fato", "O húngaro János Bolyai chegou à mesma ideia sozinho e publicou em 1832. Gauss também a conhecia, mas ficou calado."],
+    ["fato", "O disco da figura é um modelo posterior, usado por Beltrami e Poincaré."],
+    ["lenda", "Que tenha copiado a ideia de Gauss por meio de Bartels. Os estudos históricos não confirmam isso."]
+  ],
+  filosofia: ["O óbvio pode estar errado?", "Que só exista uma paralela parecia evidente a todos. O que você considera tão óbvio que nunca pensou em testar?"],
+  galeria: ["lobachevsky2"],
+  videos: [["LPET_HhN0VM", "O intrigante postulado das paralelas", "TED-Ed", "4 min"], ["i5goUkT1irw", "A história da geometria não euclidiana", "Extra History", "8 min"]],
+  cartoes: [["O que Lobachevsky fez com o quinto postulado?", "Trocou-o pelo contrário e construiu uma geometria sem contradições."], ["Quanto somam os ângulos de um triângulo na geometria dele?", "Menos de 180°."], ["Quem publicou a mesma ideia em 1832?", "János Bolyai."]],
+  quiz: [["Na geometria de Lobachevsky, quantas paralelas passam por um ponto fora da reta?", ["Nenhuma", "Uma", "Duas", "Infinitas"], 3, "Todas as que não encontram a reta."],
+    ["Quanto maior o triângulo, nessa geometria, a soma dos ângulos…", ["aumenta", "diminui", "fica em 180°", "vira 360°"], 1, "Mova o controle da figura para ver."],
+    ["Que cargo ele ocupou por 19 anos?", ["Prefeito", "Reitor", "Ministro", "Bispo"], 1, "Na Universidade de Kazan."]],
+  fontes: [MT("Lobachevsky"), { t: "MacTutor: geometria não euclidiana", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Non-Euclidean_geometry/" }]
+},
+{
+  id: "abel", nome: "Niels Henrik Abel", chamada: "Provou que não há fórmula", quem: "Matemático", povo: "Noruega",
+  nasc: "1802", morte: "1829", local: "Finnøy, perto de Stavanger", hoje: "Noruega", mapa: [59.17, 5.83],
+  capa: "abel1", retrato: "Retrato de Johan Gørbitz, de 1826, o único feito em vida.",
+  resumo: "Pobre e quase desconhecido, resolveu aos 21 anos um problema de quase três séculos: não existe fórmula geral para a equação do quinto grau. Morreu aos 26, poucos dias antes de chegar a boa notícia.",
+  frase: ["Estudando os mestres, e não os alunos.", "Abel, ao explicar como avançou tão depressa"],
+  historia: [
+    ["Um professor que acreditou", "Era um aluno comum até chegar um novo professor, Holmboe, que lhe deu Euler, Lagrange e Laplace para ler. O pai morreu em 1820, e a família ficou na miséria. Professores fizeram uma coleta para que ele continuasse."],
+    ["Seis páginas", "Em 1824 imprimiu com o próprio dinheiro a prova sobre o quinto grau. Para economizar, espremeu tudo em seis páginas, quase impossíveis de entender. Mandou a Gauss, que nem chegou a abrir."],
+    ["Tarde demais", "Em Paris, entregou à Academia um trabalho genial, e Cauchy o deixou de lado. Voltou sem dinheiro e com tuberculose. Em abril de 1829 ele morreu. Dois dias depois, o amigo Crelle escreveu contando que havia conseguido para ele um cargo em Berlim."]
+  ],
+  conceitos: [
+    ["Há solução, mas não há fórmula", "A curva y = x⁵ − 5x + c corta o eixo, então a equação tem solução. O que Abel provou é que nenhuma fórmula com raízes serve para todas as do quinto grau. Mude o c.", "quinta"],
+    ["Provar um “não”", "Procurar e não achar não prova nada. Abel mostrou que qualquer fórmula possível levaria a uma contradição. É uma das primeiras grandes provas de impossibilidade da matemática."],
+    ["A ordem não importa", "Quando a ∗ b = b ∗ a, dizemos que a operação é comutativa. Os grupos com essa propriedade se chamam abelianos, em homenagem a ele."]
+  ],
+  fatos: [
+    ["fato", "Paolo Ruffini já havia publicado uma prova em 1799, mas com uma falha. O resultado se chama teorema de Abel-Ruffini."],
+    ["fato", "O trabalho esquecido em Paris foi reencontrado e publicado em 1841."],
+    ["fato", "Desde 2003, a Noruega entrega o Prêmio Abel, um dos maiores da matemática."],
+    ["fato", "O folheto que mandou a Gauss foi achado ainda fechado, depois da morte de Gauss."]
+  ],
+  filosofia: ["Saber que é impossível ajuda?", "Durante séculos, gente brilhante gastou a vida atrás de uma fórmula que não existe. Descobrir um limite é uma derrota ou uma forma de liberdade?"],
+  galeria: ["abel3", "abel2"],
+  videos: [["ycXeTYR5SFg", "Prêmio Abel: a história (inglês)", "The Abel Prize", "3 min"]],
+  cartoes: [["O que Abel provou sobre o quinto grau?", "Que não existe fórmula geral com radicais."], ["O que é um grupo abeliano?", "Um grupo em que a ordem da operação não muda o resultado."], ["Com que idade Abel morreu?", "Aos 26 anos, de tuberculose."]],
+  quiz: [["Até que grau existe fórmula geral com raízes?", ["2", "3", "4", "5"], 2, "Ferrari resolveu o 4; Abel provou que no 5 não há."],
+    ["Qual operação não é comutativa?", ["Soma", "Multiplicação de números", "Subtração", "Nenhuma"], 2, "5 − 3 é diferente de 3 − 5."],
+    ["Por que a primeira prova saiu tão curta?", ["Preguiça", "Para economizar na impressão", "Exigência de Gauss", "Era um resumo de aula"], 1, "Ele mesmo pagou as seis páginas."]],
+  fontes: [MT("Abel")]
+},
+{
+  id: "galois", nome: "Évariste Galois", chamada: "Uma teoria antes dos 21", quem: "Matemático", povo: "França",
+  nasc: "1811", morte: "1832", local: "Bourg-la-Reine", hoje: "perto de Paris, França", mapa: [48.7794, 2.3158],
+  capa: "galois1", retrato: "Desenho de Galois por volta dos 15 anos.",
+  resumo: "Reprovado duas vezes na escola dos sonhos, preso por política, morto num duelo aos 20 anos. Deixou poucas páginas, e nelas uma das ideias mais fortes da matemática: estudar a simetria.",
+  frase: ["Não tenho tempo.", "Galois, anotação à margem de um manuscrito, na véspera do duelo"],
+  historia: [
+    ["Um aluno difícil", "Só descobriu a matemática aos 15 anos e largou o resto. Foi reprovado duas vezes na Escola Politécnica. A segunda vez, poucas semanas depois do suicídio do pai, prefeito perseguido por adversários."],
+    ["Textos perdidos", "Enviou seu trabalho à Academia de Paris. Uma versão ficou com Cauchy. Outra foi para Fourier, que morreu, e o texto sumiu. A terceira, Poisson devolveu dizendo que não dava para entender."],
+    ["A última noite", "Republicano ardente, foi expulso da escola e preso. Solto em 1832, foi desafiado para um duelo por razões que ainda se discutem. Passou a noite escrevendo ao amigo Chevalier. Ferido na barriga, morreu no dia seguinte, 31 de maio."]
+  ],
+  conceitos: [
+    ["As simetrias de um triângulo", "Gire e reflita. O triângulo continua no lugar, mas os vértices trocam. Há exatamente seis arrumações possíveis: elas formam um grupo.", "simetria"],
+    ["Embaralhar as raízes", "Galois olhou para as trocas possíveis entre as soluções de uma equação. Se o grupo dessas trocas pode ser desmontado em pedaços simples, há fórmula. Se não pode, não há."],
+    ["A chave de muitas portas", "A mesma teoria explica por que não se dobra o cubo nem se divide todo ângulo em três com régua e compasso. Problemas gregos, resolvidos por um rapaz de 20 anos."]
+  ],
+  fatos: [
+    ["fato", "Usou a palavra “grupo” no sentido matemático."],
+    ["fato", "Seus trabalhos só foram publicados em 1846, por Liouville."],
+    ["fato", "O teorema que diz quais equações têm fórmula já estava pronto antes da última noite."],
+    ["lenda", "Que tenha criado toda a teoria na véspera do duelo. Naquela noite ele revisou e resumiu o que já tinha feito."]
+  ],
+  filosofia: ["O que é a simetria?", "Um rosto, uma flor, uma equação. Simetria é poder mexer em algo e ele continuar igual. O que em você permanece igual, mesmo depois de tantas mudanças?"],
+  galeria: ["galois2", "galois3"],
+  videos: [["dxbQFG2g3Qc", "Galois, o adolescente que revolucionou a matemática", "Verve Científica", "4 min"]],
+  cartoes: [["Quantas simetrias tem um triângulo equilátero?", "Seis: três giros (contando o de 0°) e três reflexões."], ["O que a teoria de Galois decide?", "Se uma equação pode ser resolvida com radicais."], ["Com que idade Galois morreu?", "Aos 20 anos, depois de um duelo."]],
+  quiz: [["Quantas simetrias tem um quadrado?", ["4", "6", "8", "12"], 2, "Quatro giros e quatro reflexões."],
+    ["Quem publicou os textos de Galois em 1846?", ["Cauchy", "Liouville", "Poisson", "Gauss"], 1, "Catorze anos depois da morte dele."],
+    ["O que Poisson disse do trabalho?", ["Que era genial", "Que não dava para entender", "Que era copiado", "Nada"], 1, "Pediu explicações mais claras."]],
+  fontes: [MT("Galois"), { t: "MacTutor: o desenvolvimento da teoria dos grupos", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Development_group_theory/" }]
+},
+{
+  id: "lovelace", nome: "Ada Lovelace", chamada: "Programou antes do computador", quem: "Matemática", povo: "Inglaterra",
+  nasc: "1815", morte: "1852", local: "Londres", hoje: "Londres, Reino Unido", mapa: [51.5074, -0.1278],
+  capa: "lovelace1", retrato: "Aquarela atribuída a Alfred Edward Chalon, de cerca de 1840.",
+  resumo: "Filha do poeta Byron, uniu imaginação e matemática. Em 1843, publicou o passo a passo de um cálculo para uma máquina que nunca chegou a ser construída. Muitos o consideram o primeiro programa de computador.",
+  frase: ["A Máquina Analítica tece padrões algébricos, assim como o tear tece flores e folhas.", "Ada Lovelace, Notas, 1843"],
+  historia: [
+    ["Longe da poesia", "Os pais se separaram um mês depois de seu nascimento, e ela nunca mais viu o pai. A mãe encheu seus dias de matemática para que não virasse poeta como ele. Ada chamou o que fazia de “ciência poética”."],
+    ["O encontro com Babbage", "Aos 17 anos conheceu Charles Babbage e sua máquina de calcular. Entendeu logo a beleza daquilo. Contou com a amizade e as lições de Mary Somerville e de Augustus De Morgan."],
+    ["Notas maiores que o texto", "Traduziu um artigo do italiano Menabrea sobre a Máquina Analítica e acrescentou notas próprias, três vezes mais longas. Assinou só com as iniciais: A.A.L. Morreu de câncer, aos 36 anos."]
+  ],
+  conceitos: [
+    ["Um programa, passo a passo", "Um programa é uma lista de ordens simples com memória e repetição. Este soma 1 + 2 + 3 + 4 + 5. Avance e acompanhe o que a máquina guarda.", "programa"],
+    ["Além dos números", "Ada percebeu que, se notas musicais ou letras fossem representadas por números, a máquina poderia trabalhar com elas também. Era a ideia do computador de hoje, cem anos antes."],
+    ["A Nota G", "Sua última nota descreve, linha por linha, como calcular os números de Bernoulli. Tem variáveis, repetições e até um pequeno erro: talvez o primeiro “bug” da história."]
+  ],
+  fatos: [
+    ["fato", "As Notas saíram em 1843."],
+    ["fato", "A linguagem de programação Ada, dos anos 1980, foi batizada em sua homenagem."],
+    ["fato", "Sepultaram-na ao lado do pai, como ela pediu."],
+    ["tradicao", "Ser “a primeira programadora”. Muitos concordam. Outros lembram que Babbage já tinha escrito sequências de cálculo antes, sem publicar."]
+  ],
+  filosofia: ["Uma máquina pode criar?", "Ada escreveu que a máquina não tem pretensão de originar nada: só faz o que sabemos ordenar. Turing discutiu essa frase cem anos depois. E hoje, com a inteligência artificial, ela ainda vale?"],
+  galeria: ["lovelace2", "lovelace3"],
+  videos: [["rVDUzkWh1Ow", "Ada Lovelace, a primeira programadora", "ClickCiência UFSCar", "2 min"]],
+  cartoes: [["O que Ada Lovelace publicou em 1843?", "Notas sobre a Máquina Analítica, com um programa completo."], ["O que o programa da Nota G calculava?", "Os números de Bernoulli."], ["Quem projetou a Máquina Analítica?", "Charles Babbage."]],
+  quiz: [["Quem era o pai de Ada?", ["Babbage", "O poeta Byron", "De Morgan", "Newton"], 1, "Ela não teve lembrança dele."],
+    ["O que Ada viu de novo na máquina?", ["Que era barata", "Que poderia lidar com mais do que números", "Que voaria", "Que pensaria sozinha"], 1, "Música, por exemplo, se fosse codificada."],
+    ["Uma máquina soma 1, depois 2, depois 3, guardando o total. Quanto ela guarda no fim?", ["3", "5", "6", "123"], 2, "1 + 2 + 3 = 6."]],
+  fontes: [MT("Lovelace")]
+},
+{
+  id: "riemann", nome: "Bernhard Riemann", chamada: "Curvou o espaço e ouviu os primos", quem: "Matemático", povo: "Alemanha",
+  nasc: "1826", morte: "1866", local: "Breselenz, em Hanôver", hoje: "Breselenz, Alemanha", mapa: [53.0156, 11.0],
+  capa: "riemann1", retrato: "Gravura do século XIX.",
+  resumo: "Tímido e doente, publicou pouco. Mas cada texto abriu um mundo: a geometria que Einstein usaria e uma pergunta sobre os números primos que atravessou mais de 160 anos.",
+  historia: [
+    ["O filho do pastor", "Era o segundo de seis irmãos, numa família pobre e unida. Leu em seis dias um livro de Legendre com cerca de 900 páginas e o devolveu sabendo tudo. Foi estudar teologia, mas pediu ao pai licença para trocar pela matemática."],
+    ["A aula diante de Gauss", "Em 1854, precisava dar uma aula para se tornar professor. Dos três temas que ofereceu, Gauss escolheu o mais difícil: os fundamentos da geometria. Riemann falou quase sem fórmulas, e Gauss saiu entusiasmado, o que era raro."],
+    ["Oito páginas", "Em 1859, enviou à Academia de Berlim um texto curto sobre quantos primos existem até um número. No meio, uma frase dizia que algo era “muito provável”. Foi a Hipótese de Riemann. A tuberculose o levou aos 39 anos, na Itália."]
+  ],
+  conceitos: [
+    ["A escada dos primos", "A cada primo, a escada sobe um degrau. De perto, é irregular. De longe, segue uma curva suave. Aumente o número e compare.", "escadaprimos"],
+    ["A hipótese", "Riemann ligou os primos aos pontos em que uma função, a zeta, vale zero. Supôs que todos os zeros importantes ficam numa mesma reta. Se for assim, os primos se espalham do modo mais equilibrado possível."],
+    ["Espaços curvos", "Um espaço pode ter qualquer número de dimensões e curvar-se de um jeito em cada ponto. Sessenta anos depois, Einstein usou essa geometria para explicar a gravidade."]
+  ],
+  fatos: [
+    ["fato", "A hipótese está na lista de Hilbert, de 1900, e na dos sete problemas de um milhão de dólares, de 2000."],
+    ["fato", "Em novembro de 2026, o matemático Levent Alpöge, da empresa Anthropic, anunciou uma prova feita com inteligência artificial. Programas de verificação a aceitaram, e especialistas a consideram provavelmente correta."],
+    ["fato", "Quando esta página foi escrita, em dezembro de 2026, ninguém dizia compreender a prova por inteiro, e o prêmio não havia sido concedido. Vale procurar notícias novas."],
+    ["tradicao", "Que a governanta tenha queimado parte dos papéis dele depois de sua morte, antes que a detivessem."]
+  ],
+  filosofia: ["Uma prova que ninguém entende é uma prova?", "O computador confere cada passo e diz que está certo. Mas uma prova serve só para garantir a verdade, ou também para explicar por quê?"],
+  galeria: ["riemann2"],
+  videos: [["D2NSsQY2Oao", "A IA resolveu a Hipótese de Riemann?", "BBC News Brasil", "11 min"]],
+  cartoes: [["Do que trata a Hipótese de Riemann?", "Dos zeros da função zeta, que controlam como os primos se distribuem."], ["Quem usou a geometria de Riemann na física?", "Einstein, na relatividade geral."], ["Quem ouviu a aula de Riemann em 1854 e a escolheu?", "Gauss."]],
+  quiz: [["Quantos primos existem até 20?", ["6", "7", "8", "9"], 2, "2, 3, 5, 7, 11, 13, 17 e 19."],
+    ["À medida que os números crescem, os primos ficam…", ["mais frequentes", "mais raros, mas nunca acabam", "iguais", "impossíveis"], 1, "Euclides já sabia que não acabam."],
+    ["Em que ano Riemann escreveu sua hipótese?", ["1800", "1859", "1900", "2000"], 1, "Num texto de poucas páginas."]],
+  fontes: [MT("Riemann"), { t: "Instituto Clay: a Hipótese de Riemann", u: "https://www.claymath.org/millennium/riemann-hypothesis/" }, { t: "ScienceDaily, dezembro de 2026: a prova feita com IA", u: "https://www.sciencedaily.com/releases/2026/12/261220235615.htm" }]
+},
+{
+  id: "cantor", nome: "Georg Cantor", chamada: "Mostrou que há infinitos maiores", quem: "Matemático", povo: "Alemanha",
+  nasc: "1845", morte: "1918", local: "São Petersburgo", hoje: "São Petersburgo, Rússia", mapa: [59.9343, 30.3351],
+  capa: "cantor1", retrato: "Fotografia de Cantor já maduro.",
+  resumo: "Fez uma pergunta que parecia absurda: um infinito pode ser maior que outro? A resposta é sim. A teoria dos conjuntos nasceu daí, e com ela a base da matemática de hoje.",
+  frase: ["Vejo, mas não acredito.", "Cantor, carta a Dedekind, 1877"],
+  historia: [
+    ["Uma vida em Halle", "Nasceu na Rússia e foi para a Alemanha aos 11 anos. Passou a carreira na universidade de Halle, sonhando com Berlim, que nunca o chamou. O antigo professor Kronecker combatia suas ideias."],
+    ["Oposição e doença", "A partir de 1884, sofreu crises de depressão e foi internado várias vezes. Já se culpou a perseguição de Kronecker, mas hoje se pensa numa doença que viria de qualquer modo."],
+    ["O paraíso", "Aos poucos, os jovens aderiram. Hilbert declarou: “Ninguém nos expulsará do paraíso que Cantor criou para nós”. Cantor morreu num sanatório, em 1918, em plena guerra."]
+  ],
+  conceitos: [
+    ["O número que falta na lista", "Suponha uma lista com todos os números entre 0 e 1. Pegue o primeiro algarismo do primeiro, o segundo do segundo… e troque cada um. O número novo não está na lista!", "cantord"],
+    ["Contar por pares", "Há tantos números pares quanto naturais: 1 com 2, 2 com 4, 3 com 6… Nada sobra. Até as frações podem ser postas em fila. Esse é o infinito “contável”."],
+    ["Um infinito maior", "Os números reais não cabem em fila nenhuma: são mais numerosos que os naturais. Existe algum infinito entre os dois? Essa é a hipótese do contínuo. Provou-se que as regras usuais não bastam para decidir."]
+  ],
+  fatos: [
+    ["fato", "Provou em 1873 que os reais não podem ser contados. O argumento da diagonal é de 1891."],
+    ["fato", "Provou que um segmento tem tantos pontos quanto um quadrado inteiro. Foi aí que escreveu “vejo, mas não acredito”."],
+    ["fato", "Dedekind contribuiu nas cartas, e Cantor nem sempre lhe deu o crédito."],
+    ["lenda", "Que o estudo do infinito o tenha enlouquecido."]
+  ],
+  filosofia: ["O infinito existe?", "Aristóteles aceitava só o infinito que nunca termina, não o infinito pronto. Cantor tratou o infinito como coisa acabada, que se mede e compara. Descobriu algo real ou inventou um belo jogo?"],
+  galeria: ["cantor2", "cantor3"],
+  videos: [["3WtX6QMREtE", "Como um hotel infinito ficou sem espaço", "Veritasium em Português", "7 min"]],
+  cartoes: [["O que Cantor provou sobre os números reais?", "Que não podem ser postos em lista: são um infinito maior que o dos naturais."], ["Há mais naturais do que pares?", "Não. Dá para fazer pares um a um, sem sobra."], ["O que é a hipótese do contínuo?", "Que não há infinito entre o dos naturais e o dos reais."]],
+  quiz: [["Qual conjunto é “maior” que o dos naturais?", ["Pares", "Inteiros", "Frações", "Reais"], 3, "Os três primeiros podem ser listados."],
+    ["No emparelhamento n com 2n, qual é o par do 7?", ["7", "9", "14", "49"], 2, "2 × 7."],
+    ["Quem defendeu o “paraíso” de Cantor?", ["Kronecker", "Hilbert", "Gauss", "Riemann"], 1, "Kronecker foi o grande adversário."]],
+  fontes: [MT("Cantor"), { t: "MacTutor: o infinito", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Infinity/" }]
+},
+{
+  id: "kovalevskaya", nome: "Sofia Kovalevskaya", chamada: "A menina do papel de parede", quem: "Matemática e escritora", povo: "Rússia",
+  nasc: "1850", morte: "1891", local: "Moscou", hoje: "Moscou, Rússia", mapa: [55.7558, 37.6173],
+  capa: "kovalevskaya1", retrato: "Fotografia de Sofia Kovalevskaya.",
+  resumo: "Aprendeu cálculo numa parede, casou-se para poder viajar e estudar, e tornou-se a primeira mulher da Europa moderna com doutorado em matemática. Também escreveu romances.",
+  frase: ["É impossível ser matemático sem ter alma de poeta.", "Sofia Kovalevskaya, em carta"],
+  historia: [
+    ["Lições na parede", "Faltou papel de parede para o quarto das crianças, e usaram folhas de um curso de cálculo do tempo de estudante do pai. Aos 11 anos, Sofia passava horas tentando decifrar aqueles sinais."],
+    ["Casamento de papel", "Na Rússia, mulheres não podiam entrar na universidade nem viajar sem licença do pai ou do marido. Aos 18, casou-se por acordo com Vladimir Kovalevsky para ir à Alemanha. Em Berlim, Weierstrass lhe deu aulas particulares por quatro anos."],
+    ["Estocolmo", "Mesmo com doutorado, passou anos sem emprego. Em 1884, Mittag-Leffler a levou para a Suécia, onde se tornou professora titular em 1889. Morreu dois anos depois, de pneumonia, aos 41 anos."]
+  ],
+  conceitos: [
+    ["O pião que se entende", "Só três tipos de corpo girando têm solução completa. Euler e Lagrange acharam os dois primeiros. Sofia achou o terceiro. Aqui, um pião simples, do tipo de Lagrange: mova o tempo.", "piao"],
+    ["Equações que descrevem mudanças", "Calor, ondas e ventos são descritos por equações com várias variáveis ao mesmo tempo. O teorema de Cauchy-Kovalevskaya diz quando elas têm uma única solução."],
+    ["Os anéis de Saturno", "Um de seus três trabalhos de doutorado estudava a forma dos anéis. Qualquer um dos três, disse Weierstrass, já bastaria para o título."]
+  ],
+  fatos: [
+    ["fato", "Recebeu o doutorado em Göttingen, em 1874, com louvor e sem ter frequentado aulas ali."],
+    ["fato", "Em 1888, ganhou o prêmio Bordin da Academia de Paris. O trabalho era tão bom que aumentaram o valor."],
+    ["fato", "Escreveu memórias, um romance e uma peça de teatro."],
+    ["tradicao", "Que o papel de parede tenha sido decisivo. É ela mesma quem conta, em suas lembranças de infância."]
+  ],
+  filosofia: ["O matemático precisa de imaginação?", "Para ela, o poeta e o matemático fazem o mesmo: ver o que os outros não veem, e ver mais fundo. Você concorda? O que há de poesia numa demonstração?"],
+  galeria: ["kovalevskaya2", "kovalevskaya3"],
+  videos: [["VVzTYSh2FhE", "Mulheres na matemática: Sofia Kovalevskaya", "Monitoria de Matemática da EJA", "6 min"]],
+  cartoes: [["O que havia no papel de parede de Sofia?", "Lições de cálculo de Ostrogradski."], ["Quem lhe deu aulas particulares em Berlim?", "Karl Weierstrass."], ["Que movimento ela explicou?", "Um terceiro caso de rotação de um corpo sólido, o “pião de Kovalevskaya”."]],
+  quiz: [["Por que ela fez um casamento de fachada?", ["Por dinheiro", "Para poder estudar fora", "Por ordem do rei", "Para ser atriz"], 1, "Sem isso, não conseguiria sair da Rússia."],
+    ["Em que país ela foi professora universitária?", ["Rússia", "França", "Suécia", "Itália"], 2, "Em Estocolmo."],
+    ["Além de matemática, ela foi…", ["pintora", "escritora", "médica", "cantora"], 1, "Publicou memórias e ficção."]],
+  fontes: [MT("Kovalevskaya")]
+},
+{
+  id: "hilbert", nome: "David Hilbert", chamada: "Escreveu a lista do século", quem: "Matemático", povo: "Alemanha",
+  nasc: "1862", morte: "1943", local: "perto de Königsberg", hoje: "Kaliningrado, Rússia", mapa: [54.7104, 20.4522],
+  capa: "hilbert1", retrato: "Fotografia feita antes de 1912.",
+  resumo: "Em 1900, subiu ao palco em Paris e disse quais problemas a matemática deveria enfrentar. O século XX trabalhou neles. Acreditava que toda pergunta bem feita tem resposta.",
+  frase: ["Precisamos saber. Saberemos.", "Hilbert, 1930. A frase está em seu túmulo"],
+  historia: [
+    ["Königsberg", "Nasceu na região das sete pontes de Euler. Na universidade, ficou amigo de Minkowski. Os dois caminhavam todas as tardes discutindo matemática."],
+    ["Göttingen, capital do mundo", "Em 1895, foi para Göttingen e ajudou a fazer dela o maior centro da matemática. Defendeu Emmy Noether quando a universidade recusou contratar uma mulher."],
+    ["O fim de uma era", "Em 1933, os nazistas expulsaram os professores judeus. Conta-se que um ministro lhe perguntou se o instituto tinha sofrido com isso. “Sofrido? Ele não existe mais”, respondeu."]
+  ],
+  conceitos: [
+    ["O hotel infinito", "Um hotel com infinitos quartos, todos ocupados. Chega alguém. Há vaga? Peça a cada hóspede que passe para o quarto seguinte. E se chegar um ônibus com infinitos passageiros?", "hotel"],
+    ["Mesas, cadeiras e canecas", "Hilbert refez a geometria de Euclides sem depender de desenhos. O que importa não é o que é um ponto, mas as regras que ele obedece. Podíamos chamar pontos de mesas e retas de cadeiras."],
+    ["Os 23 problemas", "A lista de 1900 inclui a hipótese do contínuo e a de Riemann. Alguns foram resolvidos, outros só em parte. Um deles perguntava se a aritmética pode provar que não se contradiz. Gödel deu a resposta."]
+  ],
+  fatos: [
+    ["fato", "Publicou os Fundamentos da Geometria em 1899."],
+    ["fato", "Trabalhou nas equações da relatividade geral ao mesmo tempo que Einstein, em 1915, e nunca disputou a autoria."],
+    ["fato", "O hotel aparece numa aula dele, de 1924 ou 1925."],
+    ["tradicao", "Sobre Emmy Noether: “Senhores, isto é uma universidade, não uma casa de banhos”."]
+  ],
+  filosofia: ["Toda pergunta tem resposta?", "Hilbert dizia que na matemática não há “ignorabimus”, um “nunca saberemos”. Em 1930, na mesma cidade e um dia antes desse discurso, o jovem Gödel havia anunciado algo que abalaria essa esperança."],
+  galeria: ["hilbert3", "hilbert2"],
+  videos: [["Uj3_KqkI9Zo", "O paradoxo do hotel infinito", "TED-Ed", "6 min"]],
+  cartoes: [["O que Hilbert apresentou em Paris, em 1900?", "Uma lista de problemas para o século, 23 na versão publicada."], ["Como receber mais um no hotel infinito cheio?", "Cada hóspede passa do quarto n para o n + 1."], ["Que frase está no túmulo dele?", "“Precisamos saber. Saberemos.”"]],
+  quiz: [["Chega um ônibus com infinitos passageiros. Para onde vai o hóspede do quarto n?", ["n + 1", "2n", "n²", "Para a rua"], 1, "Assim os quartos ímpares ficam livres."],
+    ["Quantos problemas tem a lista publicada?", ["7", "10", "23", "100"], 2, "Em Paris, ele teve tempo de falar de dez."],
+    ["Quem Hilbert defendeu contra a universidade?", ["Emmy Noether", "Cantor", "Gauss", "Turing"], 0, "Não queriam contratá-la por ser mulher."]],
+  fontes: [MT("Hilbert"), SEP("hilbert-program", "o programa de Hilbert")]
+},
+{
+  id: "noether", nome: "Emmy Noether", chamada: "Ligou a simetria às leis da física", quem: "Matemática", povo: "Alemanha",
+  nasc: "1882", morte: "1935", local: "Erlangen", hoje: "Erlangen, Alemanha", mapa: [49.5897, 11.0078],
+  capa: "noether1", retrato: "Fotografia de Emmy Noether jovem.",
+  resumo: "Trabalhou anos sem salário e sem cargo. Mudou a álgebra para sempre e provou um teorema que os físicos usam todos os dias: por trás de cada lei de conservação há uma simetria.",
+  frase: ["O gênio matemático criador mais importante desde que começou o ensino superior das mulheres.", "Albert Einstein, 1935, no New York Times"],
+  historia: [
+    ["Ouvinte na sala", "Filha de matemático, preparou-se para ensinar línguas. Depois quis a matemática, mas mulheres só podiam assistir às aulas com licença do professor. Quando a regra mudou, matriculou-se, e fez o doutorado em 1907."],
+    ["Com o nome de Hilbert na porta", "Hilbert e Klein a chamaram a Göttingen em 1915. A faculdade não aceitou uma mulher docente. Durante anos, suas aulas foram anunciadas no nome de Hilbert, e ela não recebia nada."],
+    ["O exílio", "Em 1933, foi demitida pelos nazistas por ser judia. Continuou reunindo alunos em casa e depois foi para o Bryn Mawr College, nos Estados Unidos. Morreu em 1935, após uma cirurgia, aos 53 anos."]
+  ],
+  conceitos: [
+    ["O que não muda", "As leis da física são as mesmas hoje e amanhã. Desse fato nasce a conservação da energia. No pêndulo, a energia troca de forma, mas o total fica igual. Mova o tempo.", "energia"],
+    ["Uma simetria, uma lei", "Se a física não depende do lugar, conserva-se o movimento linear. Se não depende da direção, conserva-se a rotação. É por isso que a bailarina gira mais rápido ao fechar os braços."],
+    ["Pensar em estruturas", "Em vez de contas, Noether olhava para as regras que os objetos obedecem. Números, polinômios e simetrias passaram a ser estudados juntos. Os anéis noetherianos levam seu nome."]
+  ],
+  fatos: [
+    ["fato", "Publicou o teorema das simetrias em 1918. Einstein o elogiou em carta a Hilbert."],
+    ["fato", "Seus alunos, chamados “os meninos de Noether”, espalharam a nova álgebra pelo mundo."],
+    ["fato", "Dava conselhos e ideias de graça e deixava outros publicarem."],
+    ["tradicao", "Que, durante uma aula agitada, os grampos do cabelo caíam e ela nem percebia. Alunos contavam isso com carinho."]
+  ],
+  filosofia: ["O essencial é o que permanece?", "Noether procurava o que continua igual quando tudo o mais muda. A filosofia grega fazia a mesma pergunta. O que permanece quando trocamos de lugar, de tempo, de ponto de vista?"],
+  galeria: ["noether2", "noether3"],
+  videos: [["hHL2iM72ajQ", "Mulheres na matemática: uma breve história de Emmy Noether", "Universo Narrado", "10 min"]],
+  cartoes: [["O que diz o teorema de Noether?", "A cada simetria contínua da física corresponde uma lei de conservação."], ["Que simetria está ligada à conservação da energia?", "As leis não mudam com o tempo."], ["Em nome de quem as aulas dela eram anunciadas?", "De Hilbert."]],
+  quiz: [["Se as leis não dependem do lugar, o que se conserva?", ["A massa", "O movimento linear", "A cor", "A temperatura"], 1, "É a chamada quantidade de movimento."],
+    ["No pêndulo, onde a energia de movimento é maior?", ["No ponto mais alto", "No ponto mais baixo", "É sempre igual", "Nos dois extremos"], 1, "Embaixo, ele passa mais rápido."],
+    ["Por que ela foi demitida em 1933?", ["Por faltas", "Por ser judia, sob o nazismo", "Por aposentadoria", "Por escolha própria"], 1, "Muitos colegas tiveram o mesmo destino."]],
+  fontes: [MT("Noether_Emmy")]
+},
+{
+  id: "ramanujan", nome: "Srinivasa Ramanujan", chamada: "O homem que sonhava fórmulas", quem: "Matemático", povo: "Índia",
+  nasc: "1887", morte: "1920", local: "Erode, em Tamil Nadu", hoje: "Erode, Índia", mapa: [11.341, 77.7172],
+  capa: "ramanujan1", retrato: "Fotografia tirada na Inglaterra.",
+  resumo: "Sem diploma, com um livro velho e um caderno, descobriu sozinho milhares de resultados. Uma carta a um professor de Cambridge mudou sua vida, e a matemática.",
+  frase: ["Deviam ser verdadeiras, porque, se não fossem, ninguém teria imaginação para inventá-las.", "G. H. Hardy, sobre as fórmulas da primeira carta"],
+  historia: [
+    ["Um livro só", "Na escola, encontrou um livro com milhares de resultados e quase nenhuma explicação. Refez tudo por conta própria. Perdeu a bolsa da faculdade porque só estudava matemática. Trabalhou como escriturário no porto de Madras."],
+    ["A carta a Hardy", "Em janeiro de 1913, escreveu a G. H. Hardy, em Cambridge, com páginas de fórmulas sem prova. Outros professores haviam ignorado cartas assim. Hardy passou a noite com elas e o convidou."],
+    ["Frio e saudade", "Chegou em 1914. Vegetariano rigoroso, em plena guerra e no frio, adoeceu. Foi eleito para a Royal Society em 1918. Voltou à Índia em 1919 e morreu no ano seguinte, aos 32 anos, ainda escrevendo."]
+  ],
+  conceitos: [
+    ["De quantas formas somar?", "O 4 pode ser 4, 3+1, 2+2, 2+1+1 ou 1+1+1+1: são 5 partições. Parece simples, mas cresce depressa. Com Hardy, ele achou uma fórmula para contar. Mude o número.", "particoes"],
+    ["O número do táxi", "Hardy comentou que seu táxi tinha um número sem graça: 1729. “Não”, disse Ramanujan, “é o menor que se escreve como soma de dois cubos de dois modos”: 1³ + 12³ e 9³ + 10³."],
+    ["π a galope", "Deixou somas para o π tão rápidas que cada parcela dá cerca de oito casas novas. Computadores bateram recordes com fórmulas dessa família."]
+  ],
+  fatos: [
+    ["fato", "Deixou cadernos com milhares de resultados. A grande maioria está correta."],
+    ["fato", "Um “caderno perdido” do último ano foi reencontrado em 1976, em Cambridge."],
+    ["fato", "O dia do seu nascimento, 22 de dezembro, é o Dia Nacional da Matemática na Índia."],
+    ["tradicao", "Dizia que a deusa Namagiri lhe mostrava fórmulas em sonhos."]
+  ],
+  filosofia: ["De onde vêm as ideias?", "Hardy pedia provas; Ramanujan trazia visões. Um via a matemática como construção, o outro como revelação. Você já soube uma resposta antes de saber explicá-la?"],
+  galeria: ["ramanujan2", "ramanujan3"],
+  videos: [["RMB8s27Rjeo", "Quem foi Ramanujan?", "Toda a Matemática", "14 min"]],
+  cartoes: [["O que há de especial em 1729?", "É o menor número que é soma de dois cubos positivos de dois modos."], ["Quantas partições tem o número 4?", "Cinco."], ["Quem reconheceu o talento de Ramanujan?", "G. H. Hardy, de Cambridge."]],
+  quiz: [["Quantas partições tem o número 5?", ["5", "6", "7", "8"], 2, "5, 4+1, 3+2, 3+1+1, 2+2+1, 2+1+1+1 e 1+1+1+1+1."],
+    ["Quanto é 9³ + 10³?", ["1.729", "1.927", "1.900", "2.710"], 0, "729 + 1.000."],
+    ["Onde ele trabalhava quando escreveu a Hardy?", ["Num templo", "No porto de Madras", "Numa escola", "No correio"], 1, "Era escriturário nas contas do porto."]],
+  fontes: [MT("Ramanujan")]
+},
+{
+  id: "godel", nome: "Kurt Gödel", chamada: "Achou os limites da prova", quem: "Lógico e matemático", povo: "Áustria",
+  nasc: "1906", morte: "1978", local: "Brünn, no Império Austro-Húngaro", hoje: "Brno, Tchéquia", mapa: [49.1951, 16.6068],
+  capa: "godel1", retrato: "Fotografia de Gödel como estudante, em 1925.",
+  resumo: "Aos 25 anos, provou que a matemática nunca caberá inteira numa lista de regras: sempre haverá verdades que as regras não alcançam. É um dos resultados mais profundos já obtidos.",
+  historia: [
+    ["O senhor Por Quê", "Quando criança, a família o apelidou assim, de tanto que perguntava. Em Viena, frequentou reuniões de filósofos e ouvia mais do que falava. Raramente concordava com eles."],
+    ["1931", "Publicou os teoremas da incompletude um ano depois do doutorado. Von Neumann, na plateia do primeiro anúncio, foi dos poucos que entenderam na hora."],
+    ["Caminhadas com Einstein", "Fugiu da guerra em 1940, pela Sibéria e pelo Pacífico, e foi para Princeton. Ele e Einstein voltavam a pé para casa todos os dias, conversando. No fim da vida, com medo de ser envenenado, só comia o que a esposa Adele provava. Quando ela adoeceu, deixou de comer."]
+  ],
+  conceitos: [
+    ["A frase que fala de si", "“Esta frase não pode ser provada.” Suponha que ela é falsa e veja o que acontece. Suponha que é verdadeira. Gödel escreveu algo assim só com números.", "frase"],
+    ["Números que falam", "Deu um número a cada sinal, a cada fórmula e a cada prova. Assim, falar de provas virou falar de números, e a aritmética passou a poder falar de si mesma. Um texto guardado em números: a ideia está em todo computador."],
+    ["O segundo teorema", "Um sistema com aritmética, se não tiver contradições, não consegue provar isso usando só as próprias regras. Era exatamente o que Hilbert esperava conseguir."]
+  ],
+  fatos: [
+    ["fato", "O teorema vale para sistemas com regras claras, sem contradição e que contenham a aritmética. Não vale para tudo."],
+    ["fato", "Mostrou que não se pode refutar a hipótese do contínuo com as regras usuais. Paul Cohen mostrou, em 1963, que também não se pode prová-la."],
+    ["fato", "Encontrou uma solução para as equações de Einstein em que seria possível viajar ao passado."],
+    ["tradicao", "Na entrevista para virar cidadão americano, quis mostrar ao juiz uma falha na Constituição. Einstein e outro amigo tiveram de acalmá-lo."]
+  ],
+  filosofia: ["Verdadeiro é o mesmo que provado?", "Gödel separou as duas coisas: há verdades que certas regras não provam. Isso prova que a mente supera a máquina? Ele pensava que talvez sim. Muitos discordam."],
+  galeria: ["godel2"],
+  videos: [["I4pQbo5MQOs", "O paradoxo no coração da matemática", "TED-Ed", "5 min"]],
+  cartoes: [["O que diz o primeiro teorema de Gödel?", "Num sistema coerente que contenha a aritmética, há afirmações que não se provam nem se refutam."], ["Que esperança de Hilbert ele abalou?", "Provar, com as próprias regras, que a matemática não se contradiz."], ["Quem era seu grande amigo em Princeton?", "Albert Einstein."]],
+  quiz: [["Se a frase “não posso ser provada” fosse falsa, ela…", ["poderia ser provada", "seria um número", "desapareceria", "seria uma pergunta"], 0, "E teríamos provado algo falso: contradição."],
+    ["O teorema de Gödel vale para…", ["qualquer assunto", "sistemas coerentes que contêm a aritmética", "só a geometria", "a política"], 1, "É comum citá-lo fora de contexto."],
+    ["Como a família o chamava em criança?", ["Pequeno Einstein", "Senhor Por Quê", "Professor", "Mudo"], 1, "Perguntava sobre tudo."]],
+  fontes: [MT("Godel"), SEP("goedel-incompleteness", "os teoremas da incompletude")]
+},
+{
+  id: "turing", nome: "Alan Turing", chamada: "Imaginou o computador", quem: "Matemático e criptógrafo", povo: "Inglaterra",
+  nasc: "1912", morte: "1954", local: "Londres", hoje: "Londres, Reino Unido", mapa: [51.5074, -0.1278],
+  capa: "turing1", retrato: "Fotografia do estúdio Elliott & Fry.",
+  resumo: "Para responder a uma pergunta de Hilbert, inventou no papel uma máquina capaz de fazer qualquer cálculo. Pouco mais de dez anos depois, ela existia de verdade. Na guerra, ajudou a decifrar os códigos nazistas.",
+  frase: ["Só conseguimos ver um pouco à frente, mas já vemos ali muita coisa que precisa ser feita.", "Turing, última frase de Máquinas de Computar e Inteligência, 1950"],
+  historia: [
+    ["Um amigo", "Na escola, era desajeitado e genial. Fez um grande amigo, Christopher Morcom, com quem falava de ciência. Christopher morreu em 1930, e a pergunta sobre onde fica a mente ficou com Turing para sempre."],
+    ["Bletchley Park", "Durante a guerra, chefiou o grupo que lia as mensagens da marinha alemã, cifradas pela máquina Enigma. Partindo de um trabalho dos poloneses, projetou a Bombe, que testava as combinações. Tudo ficou em segredo por cerca de 30 anos."],
+    ["Uma injustiça", "Em 1952, foi condenado por ser homossexual, o que era crime no país. Para não ser preso, aceitou um tratamento com hormônios. Morreu em 1954, envenenado por cianeto, aos 41 anos. O governo pediu desculpas em 2009, e a rainha lhe deu o perdão em 2013."]
+  ],
+  conceitos: [
+    ["A máquina de papel", "Uma fita com casas, uma cabeça que lê, escreve e anda, e uma tabela de regras. Só isso basta para qualquer cálculo. Esta soma 1 a um número binário. Avance passo a passo.", "maquina"],
+    ["O que nenhum programa faz", "Existe um programa que examine qualquer outro e diga se ele vai parar um dia? Turing provou que não. É parente da diagonal de Cantor e do teorema de Gödel."],
+    ["O jogo da imitação", "Se, conversando por escrito, você não sabe se fala com uma pessoa ou com uma máquina, faz sentido dizer que ela pensa? É o teste de Turing, de 1950."]
+  ],
+  fatos: [
+    ["fato", "O artigo de 1936 descreve a máquina universal, capaz de imitar todas as outras: um computador com programas."],
+    ["fato", "Em 1952, explicou com equações como surgem manchas e listras nos animais."],
+    ["fato", "Era ótimo corredor de longa distância. Seu tempo na maratona ficou perto do nível olímpico da época."],
+    ["tradicao", "A maçã envenenada ao lado da cama. Havia uma maçã mordida, mas ela nunca foi examinada. A versão oficial foi suicídio; alguns pensam em acidente."],
+    ["lenda", "Que o símbolo da Apple seja uma homenagem a ele. O criador do desenho negou."]
+  ],
+  filosofia: ["O que é pensar?", "Turing trocou “a máquina pensa?” por “consigo distinguir?”. Resolveu a questão ou fugiu dela? Chegamos ao fim da viagem com a pergunta de sempre: o que há em nós que calcula, imagina e se admira?"],
+  galeria: ["turing2", "turing3"],
+  videos: [["wFvLFGNLvbU", "Alan Turing, o pai da computação moderna", "Verve Científica", "3 min"]],
+  cartoes: [["O que é uma máquina de Turing?", "Um modelo de cálculo com fita, cabeça de leitura e tabela de regras."], ["Que máquina alemã ele ajudou a decifrar?", "A Enigma."], ["O que é o problema da parada?", "Decidir se um programa vai parar. Nenhum programa resolve isso para todos os casos."]],
+  quiz: [["Em binário, quanto é 111 + 1?", ["112", "1000", "110", "1111"], 1, "7 + 1 = 8, que se escreve 1000."],
+    ["De quem era a pergunta que levou à máquina de Turing?", ["De Hilbert", "De Euler", "De Newton", "De Ada Lovelace"], 0, "Existe um método para decidir se qualquer afirmação é provável?"],
+    ["No jogo da imitação, o juiz tenta descobrir…", ["quem é mais rápido", "quem é a máquina", "a senha", "o vencedor"], 1, "Conversando só por escrito."]],
+  fontes: [MT("Turing"), SEP("turing", "Alan Turing")]
 }
 ];
 window.EPOCAS = [
@@ -637,9 +1565,17 @@ window.EPOCAS = [
   { nome: "Grécia antiga", texto: "Nasce a pergunta “por quê?”, e com ela a demonstração.", ids: ["tales", "pitagoras", "zenao", "hipocrates", "platao", "eudoxo", "aristoteles"] },
   { nome: "O tempo de Alexandria", texto: "A geometria vira ciência organizada e mede a Terra e o céu.", ids: ["euclides", "arquimedes", "eratostenes", "apolonio", "hiparco"] },
   { nome: "Alexandria romana", texto: "O céu em círculos, os primeiros símbolos, a última mestra.", ids: ["ptolomeu", "diofanto", "hipatia"] },
-  { nome: "Índia", texto: "O zero, os negativos e o seno.", ids: ["aryabhata", "brahmagupta"] },
-  { nome: "Bagdá", texto: "O encontro da Grécia com a Índia: nasce a álgebra.", ids: ["alkhwarizmi"] }
+  { nome: "China", texto: "Problemas do império e a razão por trás das receitas.", ids: ["liuhui"] },
+  { nome: "Índia", texto: "O zero, os negativos, o seno e as somas infinitas.", ids: ["aryabhata", "brahmagupta", "bhaskara", "madhava"] },
+  { nome: "Mundo islâmico", texto: "O encontro da Grécia com a Índia: álgebra, luz e poesia.", ids: ["alkhwarizmi", "alhazen", "khayyam"] },
+  { nome: "Renascimento", texto: "Mercadores, duelos e letras no lugar de números.", ids: ["fibonacci", "cardano", "viete", "napier"] },
+  { nome: "Século XVII", texto: "Coordenadas, acaso, movimento: nasce o cálculo.", ids: ["descartes", "fermat", "pascal", "newton", "leibniz"] },
+  { nome: "Século das Luzes", texto: "Escrever tudo com clareza e ensinar a todos.", ids: ["euler", "agnesi"] },
+  { nome: "Século XIX", texto: "Provar o impossível, curvar o espaço, contar o infinito.", ids: ["germain", "gauss", "lobachevsky", "abel", "galois", "lovelace", "riemann", "cantor", "kovalevskaya"] },
+  { nome: "Século XX", texto: "Simetria, limites da razão e a máquina que calcula.", ids: ["hilbert", "noether", "ramanujan", "godel", "turing"] }
 ];
+// a ordem das páginas segue a ordem das épocas
+{ const ordem = window.EPOCAS.flatMap(e => e.ids); window.PESSOAS.sort((a, b) => ordem.indexOf(a.id) - ordem.indexOf(b.id)); }
 // Legendas das imagens (a licença e o autor vêm do creditos.json)
 window.LEGENDAS = {
   capa: "A Escola de Atenas, de Rafael (1509 a 1511), no Vaticano. Platão e Aristóteles caminham no centro.",
@@ -676,5 +1612,84 @@ window.LEGENDAS = {
   brahmagupta2: "Manuscrito Bakhshali, da Índia, em casca de bétula. Nele, um ponto marca o lugar vazio, como o nosso zero. Sua idade é discutida.",
   alkhwarizmi1: "Monumento a Al-Khwarizmi em Madri.",
   alkhwarizmi2: "Selo soviético de 1983, pelos 1.200 anos de Al-Khwarizmi.",
-  alkhwarizmi3: "Página do livro de álgebra de Al-Khwarizmi."
+  alkhwarizmi3: "Página do livro de álgebra de Al-Khwarizmi.",
+  liuhui1: "Liu Hui, em desenho moderno.",
+  liuhui2: "O problema da ilha, numa edição chinesa antiga do manual de Liu Hui.",
+  alhazen1: "Alhazen, em gravura de 1647.",
+  alhazen2: "Folha de rosto da tradução latina de sua óptica, de 1572: arco-íris, espelhos e refração.",
+  alhazen3: "Os olhos e os nervos ópticos, numa cópia manuscrita do Livro de Óptica.",
+  khayyam1: "Estátua de Omar Khayyam.",
+  khayyam2: "O mausoléu de Omar Khayyam, em Nishapur.",
+  bhaskara1: "Página do Lilavati, com o teorema de Pitágoras no canto.",
+  madhava1: "O templo Koodalmanikyam, em Irinjalakuda, Kerala.",
+  madhava2: "Páginas do Yuktibhasa, em folhas de palmeira, livro que explica as descobertas de Madhava.",
+  fibonacci1: "Estátua de Fibonacci em Pisa, do século XIX.",
+  fibonacci2: "Página do Liber abaci, com a sequência dos coelhos à direita.",
+  cardano1: "Gerolamo Cardano, em gravura.",
+  cardano2: "De subtilitate, de Cardano, em edição de 1559.",
+  cardano3: "Niccolò Tartaglia, o rival.",
+  viete1: "François Viète.",
+  viete2: "Obras matemáticas de Viète, edição de 1646.",
+  napier1: "John Napier, em 1616.",
+  napier2: "Folha de rosto do livro dos logaritmos.",
+  napier3: "O castelo de Merchiston, onde Napier nasceu.",
+  descartes1: "René Descartes, na tradição de Frans Hals.",
+  descartes2: "A rainha Cristina da Suécia ouve Descartes, à direita, em pintura do século XVIII.",
+  descartes3: "Carta escrita por Descartes em dezembro de 1638.",
+  fermat1: "Pierre de Fermat.",
+  fermat2: "A edição de 1670, com a nota de Fermat junto do problema 8 do Livro II.",
+  pascal1: "Blaise Pascal, pintura de cerca de 1690.",
+  pascal2: "Uma Pascalina, a máquina de calcular de Pascal. Musée des Arts et Métiers, Paris.",
+  pascal3: "Florin Périer mede o mercúrio no alto do Puy de Dôme.",
+  newton1: "Isaac Newton em 1689.",
+  newton2: "Um exemplar da primeira edição dos Principia.",
+  newton3: "Em Cambridge, uma árvore descendente da macieira de Newton.",
+  leibniz1: "Gottfried Leibniz, por volta de 1695.",
+  leibniz2: "A máquina de calcular de Leibniz.",
+  leibniz3: "O diagrama do I Ching que pertenceu a Leibniz (1701).",
+  euler1: "Leonhard Euler, de Jakob Emanuel Handmann (1753).",
+  euler2: "As sete pontes de Königsberg, destacadas num mapa antigo.",
+  euler3: "Euler na nota de 10 francos suíços.",
+  agnesi1: "Maria Gaetana Agnesi.",
+  agnesi2: "Folha de rosto das Instituições Analíticas (1748).",
+  agnesi3: "O diploma de nomeação de Agnesi para a Universidade de Bolonha (1750).",
+  germain1: "Sophie Germain, em ilustração de 1896.",
+  germain2: "Ernst Chladni, que fez a areia desenhar o som e inspirou Germain.",
+  germain3: "Placa na casa em que ela morreu, em Paris: “filósofa e matemática”.",
+  gauss1: "Carl Friedrich Gauss, em retrato de 1840.",
+  gauss2: "Gauss em 1803, aos 26 anos.",
+  gauss3: "O antigo observatório de Göttingen.",
+  lobachevsky1: "Nikolai Lobachevsky.",
+  lobachevsky2: "Selo soviético de 1956, no centenário de sua morte.",
+  abel1: "Niels Henrik Abel.",
+  abel2: "Monumento a Abel, de Gustav Vigeland, em Oslo.",
+  abel3: "Rascunho de Abel, com contas e desenhos.",
+  galois1: "Évariste Galois, por volta dos 15 anos.",
+  galois2: "Página da última carta de Galois, escrita na véspera do duelo.",
+  galois3: "Paris em julho de 1830, a revolução que os diretores da escola impediram Galois de seguir.",
+  lovelace1: "Ada Lovelace, por volta de 1840.",
+  lovelace2: "A tabela da Nota G, com o cálculo dos números de Bernoulli.",
+  lovelace3: "Parte da Máquina Analítica de Babbage. Museu da Ciência, Londres.",
+  riemann1: "Bernhard Riemann.",
+  riemann2: "Lápide de Riemann, em Biganzolo, na Itália.",
+  cantor1: "Georg Cantor.",
+  cantor2: "Cantor quando jovem.",
+  cantor3: "A definição de conjunto escrita por Cantor, em tradução inglesa.",
+  kovalevskaya1: "Sofia Kovalevskaya.",
+  kovalevskaya2: "Sofia aos 18 anos.",
+  kovalevskaya3: "Selo soviético de 1951.",
+  hilbert1: "David Hilbert.",
+  hilbert2: "O túmulo de Hilbert, em Göttingen, com a frase “Precisamos saber. Saberemos.”",
+  hilbert3: "O Instituto de Matemática de Göttingen.",
+  noether1: "Emmy Noether.",
+  noether2: "Cartão-postal de Noether, de 1915, com assuntos de álgebra.",
+  noether3: "O claustro de Bryn Mawr, nos Estados Unidos, onde estão suas cinzas.",
+  ramanujan1: "Srinivasa Ramanujan.",
+  ramanujan2: "Ramanujan, ao centro, em Cambridge.",
+  ramanujan3: "Página de um manuscrito de Ramanujan.",
+  godel1: "Kurt Gödel em 1925.",
+  godel2: "O túmulo de Kurt e Adele Gödel, em Princeton.",
+  turing1: "Alan Turing.",
+  turing2: "Reconstrução da Bombe, em Bletchley Park.",
+  turing3: "Estátua de Turing em Bletchley Park, de Stephen Kettle, feita de lâminas de ardósia."
 };

@@ -8,8 +8,10 @@
 5. Rodar `node montar.js` (atualiza créditos e o uso sem internet). `node montar.js --icones` refaz o ícone.
 6. Testar no tamanho do celular antes de publicar.
 
-Já feitos: 20, de Ahmes a Al-Khwarizmi. Sugestão para a próxima leva: Al-Kindi, Al-Biruni, Alhazen, Omar Khayyam, Bhaskara II, Fibonacci, Al-Tusi, Madhava, Regiomontano, Tartaglia e Cardano.
-A frase da tela inicial que diz "Vinte vidas... à Bagdá de Al-Khwarizmi" (no `index.html`) precisa mudar junto.
+Já feitos: 50, de Ahmes a Turing. Sugestões para uma próxima leva: Al-Kindi, Al-Biruni, Al-Tusi, Al-Kashi, Lagrange, Laplace, Fourier, Cauchy, Boole, Poincaré, Mary Somerville, Mandelbrot, Maryam Mirzakhani e brasileiros (Gomes de Souza, Malba Tahan, Maria Laura Mouzinho Leite Lopes).
+A frase da tela inicial que diz “Cinquenta vidas... aos códigos de Turing” (no `index.html`) precisa mudar junto.
+A ordem das páginas segue sozinha a ordem dos `ids` em `EPOCAS`.
+Rever de tempos em tempos a página de Riemann: em novembro de 2026 foi anunciada uma prova da hipótese, ainda em exame.
 
 Uso sem internet: o `montar.js` dá um código a cada arquivo, e o celular só baixa de novo o que mudou.
 Wikimedia Commons: baixar devagar e só miniaturas de 500 ou 960 px; os originais são bloqueados.
