@@ -998,5 +998,141 @@ window.CREDITOS={
   "licenca": "CC BY-SA 3.0",
   "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Turing-statue-Bletchley_14.jpg"
+ },
+ "gomesdesouza1": {
+  "arquivo": "img/gomesdesouza1.jpg",
+  "titulo": "Joaquim Gomes de Souza (Souzinha).jpg",
+  "autor": "João Pedroso",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Joaquim_Gomes_de_Souza_(Souzinha).jpg"
+ },
+ "malbatahan1": {
+  "arquivo": "img/malbatahan1.jpg",
+  "titulo": "Júlio César de Melo e Sousa.png",
+  "autor": "Autor desconhecido; acervo familiar.",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:J%C3%BAlio_C%C3%A9sar_de_Melo_e_Sousa.png"
+ },
+ "malbatahan2": {
+  "arquivo": "img/malbatahan2.jpg",
+  "titulo": "Malba Taham recebe nova carteira de identidade em 1953.png",
+  "autor": "A Noite: Supplemento : Secção de Fotogravura (RJ) - 1930 a 1954",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Malba_Taham_recebe_nova_carteira_de_identidade_em_1953.png"
+ },
+ "malbatahan3": {
+  "arquivo": "img/malbatahan3.jpg",
+  "titulo": "Lobato e Tahan (1943).jpg",
+  "autor": "O Cruzeiro",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lobato_e_Tahan_(1943).jpg"
+ },
+ "malbatahan4": {
+  "arquivo": "img/malbatahan4.jpg",
+  "titulo": "Malba Tahan (1970).tif",
+  "autor": "Autor desconhecido",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Malba_Tahan_(1970).tif"
+ },
+ "marialaura1": {
+  "arquivo": "img/marialaura1.jpg",
+  "titulo": "Maria Laura Moura Mouzinho Leite Lopes.jpg",
+  "autor": "Fotógrafo desconhecido",
+  "licenca": "CC BY-SA 4.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Maria_Laura_Moura_Mouzinho_Leite_Lopes.jpg"
+ },
+ "marilia1": {
+  "arquivo": "img/marilia1.jpg",
+  "titulo": "Marília Chaves Peixoto.jpg",
+  "autor": "Marcello Amadeo",
+  "licenca": "CC BY-SA 4.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mar%C3%ADlia_Chaves_Peixoto.jpg"
+ },
+ "nachbin1": {
+  "arquivo": "img/nachbin1.jpg",
+  "titulo": "Leopoldo Nachbin formatura 1943.jpg",
+  "autor": "Autor desconhecido",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Leopoldo_Nachbin_formatura_1943.jpg"
+ },
+ "elon1": {
+  "arquivo": "img/elon1.jpg",
+  "titulo": "Pesquisadores elon lages lima foto.jpg",
+  "autor": "impa",
+  "licenca": "CC0",
+  "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pesquisadores_elon_lages_lima_foto.jpg"
+ },
+ "elon2": {
+  "arquivo": "img/elon2.jpg",
+  "titulo": "Entrada, Instituto Nacional de Matemática Pura e Aplicada (Rio de Janeiro).jpg",
+  "autor": "Andrevruas",
+  "licenca": "CC BY 3.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Entrada,_Instituto_Nacional_de_Matem%C3%A1tica_Pura_e_Aplicada_(Rio_de_Janeiro).jpg"
+ },
+ "elon3": {
+  "arquivo": "img/elon3.jpg",
+  "titulo": "Stamp of Brazil - 1967 - Colnect 263101 - Mobius Symbol.jpeg",
+  "autor": "Post of Brazil",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Stamp_of_Brazil_-_1967_-_Colnect_263101_-_Mobius_Symbol.jpeg"
+ },
+ "newtondacosta1": {
+  "arquivo": "img/newtondacosta1.jpg",
+  "titulo": "Newton Da Costa 1973 (re-scanned B, border-less).jpg",
+  "autor": "George Bergman",
+  "licenca": "CC BY-SA 4.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Newton_Da_Costa_1973_(re-scanned_B,_border-less).jpg"
+ },
+ "ubiratan3": {
+  "arquivo": "img/ubiratan3.jpg",
+  "titulo": "Ubiratan d'Ambrosio (IHCM).jpg",
+  "autor": "International Commission on the History of Mathematics (ICHM)",
+  "licenca": "CC BY-SA 4.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ubiratan_d%27Ambrosio_(IHCM).jpg"
+ },
+ "ubiratan2": {
+  "arquivo": "img/ubiratan2.jpg",
+  "titulo": "Ubiratan D'Ambrósio e a Etnomatematica.jpg",
+  "autor": "Zoce~ptwiki",
+  "licenca": "CC BY-SA 4.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ubiratan_D%27Ambr%C3%B3sio_e_a_Etnomatematica.jpg"
+ },
+ "palis1": {
+  "arquivo": "img/palis1.jpg",
+  "titulo": "Jacob Palis 1973 (de-bordered).jpg",
+  "autor": "George Bergman",
+  "licenca": "CC BY-SA 4.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Jacob_Palis_1973_(de-bordered).jpg"
+ },
+ "palis2": {
+  "arquivo": "img/palis2.jpg",
+  "titulo": "Jacob Palis.jpg",
+  "autor": "Greuel, Gert-Martin",
+  "licenca": "CC BY-SA 2.0 de",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Jacob_Palis.jpg"
+ },
+ "avila1": {
+  "arquivo": "img/avila1.jpg",
+  "titulo": "Artur Ávila.jpg",
+  "autor": "Katrin Schmid (courtesy of Mathematisches Forschungsinstitut Oberwolfach)",
+  "licenca": "CC BY-SA 2.0 de",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Artur_%C3%81vila.jpg"
  }
 };

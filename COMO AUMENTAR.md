@@ -8,8 +8,8 @@
 5. Rodar `node montar.js` (atualiza créditos e o uso sem internet). `node montar.js --icones` refaz o ícone.
 6. Testar no tamanho do celular antes de publicar.
 
-Já feitos: 50, de Ahmes a Turing. Sugestões para uma próxima leva: Al-Kindi, Al-Biruni, Al-Tusi, Al-Kashi, Lagrange, Laplace, Fourier, Cauchy, Boole, Poincaré, Mary Somerville, Mandelbrot, Maryam Mirzakhani e brasileiros (Gomes de Souza, Malba Tahan, Maria Laura Mouzinho Leite Lopes).
-A frase da tela inicial que diz “Cinquenta vidas... aos códigos de Turing” (no `index.html`) precisa mudar junto.
+Já feitos: 60, de Ahmes a Turing, mais dez brasileiros (época “Brasil”). Sugestões para uma próxima leva: Al-Kindi, Al-Biruni, Al-Tusi, Al-Kashi, Lagrange, Laplace, Fourier, Cauchy, Boole, Poincaré, Mary Somerville, Mandelbrot, Maryam Mirzakhani e mais brasileiros (Amoroso Costa, Teodoro Ramos, Maurício Peixoto, Elza Gomide, Manfredo do Carmo, Welington de Melo, Carolina Araujo).
+A frase da tela inicial que diz “Sessenta vidas... ao Brasil de hoje” (no `index.html`) precisa mudar junto.
 A ordem das páginas segue sozinha a ordem dos `ids` em `EPOCAS`.
 Rever de tempos em tempos a página de Riemann: em novembro de 2026 foi anunciada uma prova da hipótese, ainda em exame.
 
@@ -17,3 +17,5 @@ Uso sem internet: o `montar.js` dá um código a cada arquivo, e o celular só b
 Wikimedia Commons: baixar devagar e só miniaturas de 500 ou 960 px; os originais são bloqueados.
 
 O progresso fica em `origens-v1` no aparelho. O endereço é dividido com os outros apps: nunca apagar caches que não comecem com `origens-`.
+
+Retrato pequeno (menos de 300 px): pôr `medalha: true` na pessoa, para ele aparecer em moldura. Pessoa viva: `morte: ""`.

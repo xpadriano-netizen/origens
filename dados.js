@@ -1550,7 +1550,7 @@ window.PESSOAS = [
     ["tradicao", "A maçã envenenada ao lado da cama. Havia uma maçã mordida, mas ela nunca foi examinada. A versão oficial foi suicídio; alguns pensam em acidente."],
     ["lenda", "Que o símbolo da Apple seja uma homenagem a ele. O criador do desenho negou."]
   ],
-  filosofia: ["O que é pensar?", "Turing trocou “a máquina pensa?” por “consigo distinguir?”. Resolveu a questão ou fugiu dela? Chegamos ao fim da viagem com a pergunta de sempre: o que há em nós que calcula, imagina e se admira?"],
+  filosofia: ["O que é pensar?", "Turing trocou “a máquina pensa?” por “consigo distinguir?”. Resolveu a questão ou fugiu dela? E fica a pergunta de sempre: o que há em nós que calcula, imagina e se admira?"],
   galeria: ["turing2", "turing3"],
   videos: [["wFvLFGNLvbU", "Alan Turing, o pai da computação moderna", "Verve Científica", "3 min"]],
   cartoes: [["O que é uma máquina de Turing?", "Um modelo de cálculo com fita, cabeça de leitura e tabela de regras."], ["Que máquina alemã ele ajudou a decifrar?", "A Enigma."], ["O que é o problema da parada?", "Decidir se um programa vai parar. Nenhum programa resolve isso para todos os casos."]],
@@ -1558,6 +1558,308 @@ window.PESSOAS = [
     ["De quem era a pergunta que levou à máquina de Turing?", ["De Hilbert", "De Euler", "De Newton", "De Ada Lovelace"], 0, "Existe um método para decidir se qualquer afirmação é provável?"],
     ["No jogo da imitação, o juiz tenta descobrir…", ["quem é mais rápido", "quem é a máquina", "a senha", "o vencedor"], 1, "Conversando só por escrito."]],
   fontes: [MT("Turing"), SEP("turing", "Alan Turing")]
+},
+{
+  id: "gomesdesouza", nome: "Joaquim Gomes de Souza", chamada: "O primeiro doutor em matemática do Brasil", quem: "Matemático, médico e deputado", povo: "Brasil",
+  nasc: "1829", morte: "1864", local: "Itapecuru-Mirim", hoje: "Maranhão, Brasil", mapa: [-3.4025, -44.3508],
+  capa: "gomesdesouza1", retrato: "Gravura de 1873, com sua assinatura.",
+  resumo: "Souzinha, como todos o chamavam, aprendeu matemática quase sozinho, num país que ainda não tinha universidade. Aos 19 anos defendeu a primeira tese de doutorado em matemática do Brasil.",
+  historia: [
+    ["Do Maranhão ao Rio", "Era o sétimo de nove filhos. Aos 14 anos foi mandado para a Escola Militar, mas a vida de soldado não combinava com seu corpo franzino. Passou para a Medicina. Os livros de cálculo e astronomia o conquistaram, e ele largou o curso."],
+    ["Provas de uma vez só", "Em 1847 pediu algo raro: fazer os exames do curso inteiro de matemática sem ter assistido às aulas. Foi aprovado. Em 14 de outubro de 1848, defendeu a tese."],
+    ["Sozinho demais", "Sem colegas de pesquisa no Brasil, levou seus trabalhos a Paris e a Londres. Em Paris, formou-se médico. Voltou eleito deputado pelo Maranhão. Perdeu a esposa e o filho, adoeceu dos pulmões e morreu em Londres, aos 35 anos."]
+  ],
+  conceitos: [
+    ["Achar um planeta sem vê-lo", "Um astro invisível puxa outro para fora do caminho. Foi assim que se descobriu Netuno, em 1846. A tese de Souzinha estuda esse método. Mova o planeta escondido e veja o puxão.", "planeta"],
+    ["Uma dúvida de matemático", "Ele perguntou: se um planeta explica o desvio, outro planeta não poderia explicar o mesmo desvio? Uma resposta que funciona é a única resposta?"],
+    ["A incógnita é uma função", "Em Paris e Londres, apresentou estudos em que o desconhecido não é um número, mas uma função escondida dentro de uma integral. Hoje isso se chama equação integral."]
+  ],
+  fatos: [
+    ["fato", "Sua tese tem 55 páginas e é considerada o começo da pesquisa matemática no Brasil."],
+    ["fato", "Organizou uma antologia de poesia com 944 páginas e poemas em dezessete línguas."],
+    ["fato", "A Academia de Paris formou uma comissão para julgar seus trabalhos. Não há registro de que ela tenha se reunido."],
+    ["tradicao", "A fama de gênio sem igual. Depois da morte, quase todos o chamaram assim, mas um crítico de 1878 o chamou de charlatão. Hoje se reconhece o talento e também as falhas de quem trabalhou isolado."]
+  ],
+  filosofia: ["O talento basta?", "Souzinha tinha talento, mas não tinha com quem conversar sobre matemática. Quanto do que chamamos de gênio depende de colegas, livros e escola?"],
+  galeria: [],
+  videos: [["DKdETUBdyjs", "A história de Souzinha", "PIBID Matemática UFMA", "4 min"]],
+  cartoes: [["Quem foi o primeiro doutor em matemática do Brasil?", "Joaquim Gomes de Souza, o Souzinha, em 1848."], ["Que descoberta inspirou a tese dele?", "A de Netuno, encontrado por cálculos antes de ser visto."], ["O que é uma equação integral?", "Uma equação em que a incógnita é uma função dentro de uma integral."]],
+  quiz: [["Com que idade Souzinha defendeu a tese?", ["15", "19", "25", "35"], 1, "Nasceu em 1829 e defendeu em 1848."],
+    ["Como Netuno foi encontrado?", ["Por acaso", "Pelos desvios de Urano", "Por um eclipse", "Por uma sonda"], 1, "Os cálculos disseram para onde apontar o telescópio."],
+    ["Além de matemático, ele foi…", ["pintor", "deputado", "marinheiro", "padre"], 1, "Eleito pelo Maranhão."]],
+  fontes: [MT("Souza_Gomes")]
+},
+{
+  id: "malbatahan", nome: "Malba Tahan", chamada: "O árabe que nasceu no Rio", quem: "Professor e escritor", povo: "Brasil",
+  nasc: "1895", morte: "1974", local: "Rio de Janeiro", hoje: "Rio de Janeiro, Brasil", mapa: [-22.9068, -43.1729],
+  capa: "malbatahan1", retrato: "Júlio César de Mello e Souza ainda jovem.",
+  resumo: "Júlio César de Mello e Souza foi um professor carioca que inventou um escritor árabe. Com os contos de Malba Tahan e O Homem que Calculava, fez o Brasil gostar de matemática.",
+  historia: [
+    ["Aulas para os sapos", "Cresceu em Queluz, no interior paulista, onde a mãe dava aula na sala de casa. Criava sapos no quintal e fazia de conta que eram seus alunos. Anos depois, os amigos lhe davam sapos de louça e de madeira."],
+    ["O autor que não existia", "Um jornal ignorou seus contos. Ele os pediu de volta, assinou com um nome estrangeiro inventado e foi publicado no dia seguinte. Aprendeu a lição. Estudou árabe e o Alcorão por anos e, em 1925, estreou como Malba Tahan."],
+    ["O professor", "Deu aula no Colégio Pedro II, onde havia estudado. Defendia jogos, histórias e problemas da vida real, contra a decoreba. Percorreu o país formando professores e lutou contra o preconceito sofrido pelos doentes de hanseníase. Morreu no Recife, numa viagem para dar um curso."]
+  ],
+  conceitos: [
+    ["Os 35 camelos", "Três irmãos devem dividir 35 camelos: a metade, um terço e um nono. As contas não dão certo, até alguém emprestar um camelo. Avance e descubra o truque.", "camelos"],
+    ["Por que sobra?", "{1/2} + {1/3} + {1/9} = {17/18}. As partes não completam o inteiro! O que falta é a sobra que permite devolver o camelo emprestado, e ainda ganhar um."],
+    ["Primeiro o encanto", "Para ele, o aluno aprende quando há história, desafio e sentido. A demonstração vem depois da curiosidade, não antes."]
+  ],
+  fatos: [
+    ["fato", "O Dia Nacional da Matemática, 6 de maio, é o dia do nascimento dele. A lei é de 2013."],
+    ["fato", "Em 1953, o nome Malba Tahan passou a constar em sua carteira de identidade."],
+    ["fato", "Publicou mais de cem livros. O Homem que Calculava foi traduzido para várias línguas."],
+    ["lenda", "Que Malba Tahan tenha nascido perto de Meca. A biografia falsa saía junto com os contos, e muita gente acreditou."]
+  ],
+  filosofia: ["Uma história pode ensinar matemática?", "Beremiz, o calculista, nunca existiu, mas as contas dele estão certas. Pode uma ficção levar a uma verdade? Que história faria você gostar de um assunto difícil?"],
+  galeria: ["malbatahan2", "malbatahan3", "malbatahan4"],
+  videos: [["7LzBcOUq2TE", "O árabe que nunca existiu", "Equação Secreta", "9 min"]],
+  cartoes: [["Quem era Malba Tahan?", "O professor carioca Júlio César de Mello e Souza."], ["Por que 6 de maio é o Dia Nacional da Matemática?", "É o dia do nascimento dele."], ["Qual é o segredo dos 35 camelos?", "{1/2} + {1/3} + {1/9} = {17/18}: a divisão não completa o inteiro."]],
+  quiz: [["Quanto é {1/2} + {1/3} + {1/9}?", ["1", "{17/18}", "{3/14}", "{19/18}"], 1, "Com denominador 18: 9 + 6 + 2 = 17."],
+    ["Em que escola do Rio ele foi aluno e professor?", ["IMPA", "Colégio Pedro II", "Colégio Naval", "UERJ"], 1, "Entrou como aluno em 1909."],
+    ["Que bicho ele criava em criança?", ["Gatos", "Sapos", "Camelos", "Pombos"], 1, "E lhes dava aula."]],
+  fontes: [MT("Souza")]
+},
+{
+  id: "marialaura", nome: "Maria Laura Leite Lopes", chamada: "Ensinou o Brasil a ensinar", quem: "Matemática e educadora", povo: "Brasil",
+  nasc: "1917", morte: "2013", local: "Timbaúba", hoje: "Pernambuco, Brasil", mapa: [-7.505, -35.318],
+  capa: "marialaura1", medalha: true, retrato: "Fotografia de Maria Laura.",
+  resumo: "Uma das duas primeiras doutoras em matemática do Brasil. Ajudou a criar o IMPA, foi afastada pela ditadura e, na volta, dedicou-se ao que mais importava para ela: a formação dos professores.",
+  historia: [
+    ["Um professor em Recife", "Filha de uma professora e de um comerciante, dizia dever a vocação ao professor Luiz Freire, que também despertou Leopoldo Nachbin. A família mudou-se para o Rio em 1935, e ela se formou em matemática em 1941."],
+    ["Fundar um país de ciência", "Doutorou-se em 1949 e foi dar aula de geometria no ITA, então recém-criado. Participou das articulações que deram origem ao CNPq e, em 1952, ao IMPA. Casou-se com o físico José Leite Lopes."],
+    ["O exílio e a volta", "Em 1969 foi aposentada à força pelo AI-5. Viveu nos Estados Unidos e na França, e em Estrasburgo conheceu as pesquisas sobre o ensino de matemática. Voltou em 1974 com essa missão. Nos anos 1980, reintegrada à UFRJ, ajudou a criar o Projeto Fundão."]
+  ],
+  conceitos: [
+    ["Ver a área com as mãos", "No geoplano, uma tábua com pregos e um elástico, dá para experimentar antes da fórmula. Arraste a ponta do triângulo. A forma muda. E a área?", "geoplano"],
+    ["Educação matemática", "Saber matemática e saber ensiná-la são coisas diferentes. A educação matemática pesquisa como se aprende, onde se erra e que materiais ajudam."],
+    ["Professor com professor", "No Projeto Fundão, da UFRJ, professores da escola e da universidade estudam juntos, criam atividades e testam em sala. O professor não recebe pronto: ele pesquisa."]
+  ],
+  fatos: [
+    ["fato", "Ajudou a fundar, em 1976, o GEPEM, grupo pioneiro de educação matemática. Presidiu-o por oito anos."],
+    ["fato", "Recebeu o título de professora emérita da UFRJ em 1996."],
+    ["fato", "Ela e Marília Chaves Peixoto têm teses de 1949. Muitas fontes apontam Maria Laura como a primeira doutora em matemática do país. Outras apontam Marília."],
+    ["fato", "As fontes também divergem no dia em que nasceu: janeiro ou outubro de 1917."]
+  ],
+  filosofia: ["Para que serve ensinar matemática?", "Maria Laura poderia ter seguido só na pesquisa, mas escolheu a sala de aula. O que muda num país quando mais gente aprende a raciocinar?"],
+  galeria: [],
+  videos: [["0qkqRv8hDjQ", "Mulheres na matemática: Maria Laura Mouzinho Leite Lopes", "Monitoria de Matemática da EJA", "5 min"]],
+  cartoes: [["O que é o Projeto Fundão?", "Projeto da UFRJ em que professores da escola e da universidade criam e testam atividades."], ["Que instituto Maria Laura ajudou a criar em 1952?", "O IMPA."], ["Por que o triângulo do geoplano mantém a área?", "Porque a base e a altura não mudam."]],
+  quiz: [["Um triângulo tem base 6 e altura 4. Qual é a área?", ["10", "12", "24", "48"], 1, "6 × 4 ÷ 2 = 12."],
+    ["Por que ela deixou o Brasil em 1969?", ["Por um prêmio", "Foi afastada pela ditadura", "Para estudar física", "Por saúde"], 1, "Atingida pelo AI-5."],
+    ["O que é o geoplano?", ["Um mapa", "Uma tábua com pregos e elásticos", "Um programa", "Um tipo de régua"], 1, "Serve para explorar figuras e áreas."]],
+  fontes: [{ t: "Universidade Federal do Pará, no eduCAPES: Maria Laura, mulher na matemática", u: "https://educapes.capes.gov.br/bitstream/capes/917967/3/Maria%20Laura%20Mouzinho%20Leite%20Lopes.pdf" }, { t: "SBM: a história de Hipátia e de muitas outras matemáticas", u: "https://sbm.org.br/wp-content/uploads/2022/04/Livro-A-historia-de-Hipatia-e-de-muitas-outras-matematicas.pdf" }]
+},
+{
+  id: "marilia", nome: "Marília Chaves Peixoto", chamada: "Estudou o que resiste à mudança", quem: "Matemática e engenheira", povo: "Brasil",
+  nasc: "1921", morte: "1961", local: "Sant’Ana do Livramento", hoje: "Rio Grande do Sul, Brasil", mapa: [-30.8908, -55.5328],
+  capa: "marilia1", retrato: "Fotografia do acervo da família.",
+  resumo: "Primeira brasileira eleita para a Academia Brasileira de Ciências. Com o marido, Maurício Peixoto, ajudou a construir uma teoria que colocou o Brasil no mapa da matemática. Morreu cedo, antes de ver a obra pronta.",
+  historia: [
+    ["Provas junto com os meninos", "Em sua cidade, o ginásio não aceitava moças. Com a boa vontade dos padres, estudou como aluna particular e fez as provas com os rapazes. Aos 18 anos, entrou em terceiro lugar na Escola Nacional de Engenharia, no Rio."],
+    ["Três amigos", "Na faculdade, estudava matemática por fora com dois colegas: Maurício Peixoto, com quem se casou em 1946, e Leopoldo Nachbin. Maurício contou que ela foi decisiva para ele se tornar matemático."],
+    ["Princeton e o fim", "Deu aulas de cálculo e escreveu um livro de cálculo vetorial. Em 1957, em Princeton, trabalhou com o marido na estabilidade dos sistemas. O artigo dos dois saiu em 1959. Marília morreu em janeiro de 1961, aos 39 anos."]
+  ],
+  conceitos: [
+    ["Mudou um pouquinho. E agora?", "As curvas mostram um movimento que se repete para sempre. Acrescente um nadinha de atrito e o desenho inteiro muda: ele não era estável. Teste o controle.", "estavel"],
+    ["Estabilidade estrutural", "Um modelo nunca é exato. Se uma mudança minúscula altera todo o comportamento, não dá para confiar no desenho. Os sistemas estáveis são os que mantêm o mesmo retrato."],
+    ["O teorema de Peixoto", "Diz quais movimentos sobre uma superfície são estáveis, e mostra que quase todos são. É de Maurício, que sempre destacou a parte de Marília nesse trabalho."]
+  ],
+  fatos: [
+    ["fato", "Entrou para a Academia Brasileira de Ciências em 1951, como membro associado."],
+    ["fato", "Foi ao Congresso Internacional de 1950, nos Estados Unidos, mas apareceu na lista só como acompanhante do marido."],
+    ["fato", "Sua tese de 1949 valeu o doutorado. A biografia de St Andrews a chama de primeira doutora em matemática do Brasil. Outras fontes dão o título a Maria Laura, do mesmo ano."],
+    ["fato", "Ensinou conjuntos a uma vizinha em Princeton, Renate Watanabe, que depois ajudou a renovar o ensino em São Paulo."]
+  ],
+  filosofia: ["Quem fica fora da assinatura?", "Muitas ideias nascem em conversa, em casa ou no corredor, e nem todos os nomes entram no papel. Como dar o crédito justo a quem pensou junto?"],
+  galeria: [],
+  videos: [["Pl_2DIjXjwU", "Mulheres na matemática: Marília Chaves", "Professor Max Branco", "2 min"]],
+  cartoes: [["O que é um sistema estruturalmente estável?", "Aquele que mantém o mesmo comportamento quando sofre uma mudança bem pequena."], ["Em que instituição Marília foi a primeira brasileira eleita?", "Na Academia Brasileira de Ciências, em 1951."], ["Com quem ela publicou sobre estabilidade em 1959?", "Com o marido, Maurício Peixoto."]],
+  quiz: [["Um pêndulo sem nenhum atrito é estruturalmente estável?", ["Sim", "Não: qualquer atrito muda o desenho", "Só à noite", "Só se for pesado"], 1, "As órbitas fechadas viram espirais."],
+    ["Quem era o terceiro amigo do grupo de estudos?", ["Leopoldo Nachbin", "Malba Tahan", "Artur Avila", "Elon Lages Lima"], 0, "Os três entraram na faculdade em 1939."],
+    ["Como ela fez o ginásio?", ["Num internato", "Como aluna particular", "No exterior", "Por correspondência"], 1, "A escola não aceitava moças."]],
+  fontes: [MT("Peixoto_Marilia"), MT2("Peixoto", "Maurício Peixoto")]
+},
+{
+  id: "nachbin", nome: "Leopoldo Nachbin", chamada: "Levou o Brasil para o mundo", quem: "Matemático", povo: "Brasil",
+  nasc: "1922", morte: "1993", local: "Recife", hoje: "Pernambuco, Brasil", mapa: [-8.0476, -34.877],
+  capa: "nachbin1", medalha: true, retrato: "Foto da formatura em Engenharia, em 1943, com sua assinatura.",
+  resumo: "Menino pobre do Recife, amigo de infância de Clarice Lispector, tornou-se um dos primeiros matemáticos brasileiros de renome internacional. Estudou como trocar funções difíceis por outras bem simples.",
+  historia: [
+    ["Os dois impossíveis da turma", "O pai sumiu cedo, e a mãe o criou com muito trabalho. Na escola do Recife, ele e Clarice Lispector conversavam tanto que a professora os separou. Continuaram a conversa aos gritos, contou ela."],
+    ["Pesquisa aos 19 anos", "O professor Luiz Freire viu seu talento e o mandou para o Rio. Publicou o primeiro artigo em 1941, no começo da faculdade de Engenharia. Em 1948, foi para Chicago com bolsa."],
+    ["Uma cadeira negada", "Recusou um emprego em Chicago para ajudar o Brasil. Aqui, tentou o concurso para a cadeira de Análise, e uma campanha interna o barrou. Foi pesquisador do IMPA e, por anos, dividiu o tempo entre o Rio e a Universidade de Rochester."]
+  ],
+  conceitos: [
+    ["Trocar o difícil pelo simples", "A curva dourada tem um bico, que nenhum polinômio tem. Mesmo assim, um polinômio chega tão perto quanto se quiser. Aumente o grau.", "aproxima"],
+    ["Teoria da aproximação", "Calculadoras não sabem senos: usam contas de somar e multiplicar que chegam bem perto. Nachbin estudou quando isso é possível, em situações muito gerais."],
+    ["Ordem e proximidade", "Em Topologia e Ordem, uniu duas ideias: estar perto e ser maior. Um exemplo é a reta: 2 está perto de 2,1 e também é menor que ele."]
+  ],
+  fatos: [
+    ["fato", "Em 1962, foi o primeiro a receber o prêmio Moinho Santista de matemática."],
+    ["fato", "No mesmo ano, foi conferencista convidado do Congresso Internacional de Matemáticos, em Estocolmo."],
+    ["fato", "Editou uma coleção de livros avançados lida no mundo todo."],
+    ["fato", "A Universidade de Rochester criou uma cadeira especial para ele, em 1967."]
+  ],
+  filosofia: ["Quase igual é suficiente?", "Uma ponte não precisa do valor exato do π. Mas quem decide que “perto” é perto o bastante? Em que situações da vida o quase não serve?"],
+  galeria: [],
+  videos: [["ZJAsi0Nc8OE", "Leopoldo Nachbin", "Programa de Matemática Carloman Carlos Borges", "2 min"]],
+  cartoes: [["O que estuda a teoria da aproximação?", "Como trocar funções complicadas por outras simples, com erro tão pequeno quanto se queira."], ["Que escritora foi amiga de infância de Nachbin?", "Clarice Lispector."], ["Que escola de matemática do Rio teve Nachbin entre os primeiros pesquisadores?", "O IMPA."]],
+  quiz: [["Quando o grau do polinômio aumenta, na figura, o erro…", ["cresce", "diminui", "fica igual", "vira zero de repente"], 1, "Chega perto, sem coincidir no bico."],
+    ["Em que cidade Nachbin nasceu?", ["Recife", "Rio de Janeiro", "Maceió", "Curitiba"], 0, "Como tantos matemáticos nordestinos desta lista."],
+    ["Qual número fica mais perto de {1/3}?", ["0,3", "0,33", "0,333", "0,4"], 2, "Cada casa a mais reduz o erro dez vezes."]],
+  fontes: [MT("Nachbin")]
+},
+{
+  id: "elon", nome: "Elon Lages Lima", chamada: "O professor dos professores", quem: "Matemático e autor", povo: "Brasil",
+  nasc: "1929", morte: "2017", local: "Maceió", hoje: "Alagoas, Brasil", mapa: [-9.6498, -35.7089],
+  capa: "elon1", medalha: true, retrato: "Foto do IMPA.",
+  resumo: "Queria ser poeta. Tornou-se o maior autor de livros de matemática em língua portuguesa. Gerações de professores aprenderam com seu texto claro, sem uma palavra sobrando.",
+  historia: [
+    ["Filho do dono da venda", "O pai tinha uma mercearia em Maceió. A irmã mais velha dava aulas aos colegas em casa, e ele ouvia. Era amigo de Manfredo do Carmo, que também seria um grande matemático."],
+    ["Professor sem diploma", "Entrou para a escola de cadetes em Fortaleza, corrigiu os erros do professor de Física e acabou saindo. Virou professor antes de terminar o colégio. Aos 19 anos, ficou em primeiro lugar no concurso do Colégio Estadual do Ceará."],
+    ["De Chicago ao IMPA", "Doutorou-se em Chicago em 1958, com uma ideia importante em topologia, os espectros. Teve propostas para ficar nos Estados Unidos e voltou. Dirigiu o IMPA três vezes."]
+  ],
+  conceitos: [
+    ["A faixa de Möbius", "É o símbolo do IMPA. Leve a formiga para passear. Depois de uma volta ela está do outro lado, sem ter cruzado a borda. A faixa tem uma face só!", "mobius"],
+    ["Topologia", "É a geometria que permite esticar e entortar, mas não rasgar. Para ela, uma xícara e uma rosquinha são iguais: as duas têm um só furo. Era a área de pesquisa de Elon."],
+    ["Escrever com clareza", "Conceituar, manipular, aplicar: para Elon, o ensino precisa dos três. Só conta vira receita. Só teoria fica distante. Só aplicação perde a base."]
+  ],
+  fatos: [
+    ["fato", "Ganhou duas vezes o Prêmio Jabuti, com Espaços Métricos e Álgebra Linear."],
+    ["fato", "É um dos autores de A Matemática do Ensino Médio, coleção da SBM conhecida por quem estuda para o PROFMAT."],
+    ["fato", "Artur Avila foi seu orientando no início do mestrado."],
+    ["fato", "Releu os poemas e contos da juventude, achou tudo fraco e rasgou. Decidiu então escrever sobre matemática."]
+  ],
+  filosofia: ["Explicar é uma arte?", "Descobrir algo novo é admirado. Tornar claro o que já se sabe, nem sempre. Quem fez mais por você: quem descobriu ou quem explicou?"],
+  galeria: ["elon2", "elon3"],
+  videos: [["b_rASAx7C0k", "Entrevista com o professor Elon Lages Lima, parte 1", "Armando Cavero", "15 min"]],
+  cartoes: [["O que a faixa de Möbius tem de especial?", "Tem uma face e uma borda só."], ["Quais são os três componentes do ensino, para Elon?", "Conceituação, manipulação e aplicação."], ["Para a topologia, o que xícara e rosquinha têm em comum?", "Um único furo."]],
+  quiz: [["Quantas faces tem a faixa de Möbius?", ["1", "2", "3", "4"], 0, "Pinte sem tirar o pincel: a faixa toda fica pintada."],
+    ["Que prêmio de livros Elon ganhou duas vezes?", ["Nobel", "Jabuti", "Fields", "Camões"], 1, "Prêmio da Câmara Brasileira do Livro."],
+    ["Quantas voltas a formiga dá para voltar ao mesmo ponto, do mesmo lado?", ["Meia", "Uma", "Duas", "Nunca volta"], 2, "Na primeira volta, ela chega ao lado de trás."]],
+  fontes: [MT("Lima")]
+},
+{
+  id: "newtondacosta", nome: "Newton da Costa", chamada: "Domou a contradição", quem: "Lógico, matemático e filósofo", povo: "Brasil",
+  nasc: "1929", morte: "2024", local: "Curitiba", hoje: "Paraná, Brasil", mapa: [-25.4284, -49.2733],
+  capa: "newtondacosta1", retrato: "Newton da Costa em Berkeley, em 1973.",
+  resumo: "Desde Aristóteles, uma contradição derrubava qualquer raciocínio. Newton da Costa criou uma lógica em que ela pode aparecer sem estragar tudo o mais. É uma das ideias brasileiras mais conhecidas no mundo.",
+  frase: ["Jogar a serpente no paraíso dos estudantes.", "Como ele definia o papel do educador, segundo um colega"],
+  historia: [
+    ["Newton, por causa de Newton", "Recebeu o nome em homenagem ao físico inglês. A mãe era professora de francês. Formou-se em Engenharia e em Matemática, em Curitiba, mas a pergunta que o movia era outra: o que é conhecer?"],
+    ["Uma ideia estranha", "No fim dos anos 1950 começou a estudar sistemas com contradições. Em 1963, apresentou a tese Sistemas Formais Inconsistentes. No Brasil, muitos acharam excêntrico. O reconhecimento veio primeiro da França."],
+    ["Três escolas", "Ensinou na USP e na Unicamp e, já aposentado, em Florianópolis, onde deu aulas até 2022. Em cada lugar formou um grupo de lógicos. Morreu aos 94 anos, depois de uma queda em casa."]
+  ],
+  conceitos: [
+    ["Quando tudo explode", "Dois exames dizem o contrário um do outro. Na lógica clássica, de uma contradição se conclui qualquer coisa. Compare as duas lógicas.", "explosao"],
+    ["Lógica paraconsistente", "“Para” quer dizer “ao lado”. Ela não apaga a lógica clássica: fica ao lado, para os casos em que há informações em conflito. O raciocínio continua, com cuidado."],
+    ["Quase-verdade", "A física de Newton não é exata, mas constrói prédios. Para Da Costa, uma teoria assim é quase verdadeira: funciona dentro de certo campo."]
+  ],
+  fatos: [
+    ["fato", "O nome “paraconsistente” foi sugerido pelo filósofo peruano Francisco Miró Quesada e apresentado em 1976, na Unicamp."],
+    ["fato", "A lógica paraconsistente já foi aplicada em robótica e em sistemas de diagnóstico."],
+    ["fato", "O polonês Jaśkowski teve uma ideia próxima, em 1948. Da Costa desenvolveu a teoria por outro caminho."],
+    ["lenda", "Que a lógica paraconsistente diga que tudo pode ser verdadeiro e falso. É o contrário: ela impede que uma contradição torne tudo verdadeiro."]
+  ],
+  filosofia: ["Você vive sem contradições?", "Gostamos e não gostamos da mesma pessoa. Dois relatos honestos se chocam. Mesmo assim continuamos pensando. A lógica deve descrever um mundo perfeito ou nos ajudar neste?"],
+  galeria: [],
+  videos: [["Aum7goZUg78", "A lógica paraconsistente de Newton da Costa", "Victor Victorelli", "9 min"]],
+  cartoes: [["O que acontece com uma contradição na lógica clássica?", "Dela se pode concluir qualquer coisa. É o princípio da explosão."], ["O que faz a lógica paraconsistente?", "Aceita contradições sem que tudo se torne verdadeiro."], ["O que é uma teoria quase verdadeira?", "A que funciona bem dentro de certo campo, mesmo sem ser exata."]],
+  quiz: [["“Chove” e “não chove”, juntas, são…", ["uma contradição", "um teorema", "uma soma", "uma definição"], 0, "Uma nega a outra."],
+    ["“Para”, em paraconsistente, quer dizer…", ["contra", "ao lado", "sem", "depois"], 1, "Ela fica ao lado da lógica clássica."],
+    ["Por que a física de Newton é “quase verdadeira”?", ["É falsa em tudo", "Funciona muito bem dentro de certos limites", "Ninguém a usa", "É secreta"], 1, "Serve para prédios e pontes."]],
+  fontes: [{ t: "Revista Pesquisa FAPESP: Newton da Costa (2024)", u: "https://revistapesquisa.fapesp.br/newton-da-costa-criou-sistemas-revolucionarios-no-campo-da-logica/" }, SEP("logic-paraconsistent", "lógica paraconsistente")]
+},
+{
+  id: "ubiratan", nome: "Ubiratan D’Ambrosio", chamada: "Todo povo tem sua matemática", quem: "Matemático e educador", povo: "Brasil",
+  nasc: "1932", morte: "2021", local: "São Paulo", hoje: "São Paulo, Brasil", mapa: [-23.5505, -46.6333],
+  capa: "ubiratan3", medalha: true, retrato: "Ubiratan, à esquerda, recebe a medalha Kenneth O. May, de história da matemática.",
+  resumo: "Mostrou que contar, medir e comparar não pertencem a um só povo. Pedreiros, pescadores, indígenas e rendeiras também fazem matemática. Deu a isso o nome de etnomatemática.",
+  frase: ["Diferentes formas de matemática que são próprias de grupos culturais.", "Ubiratan D’Ambrosio, ao definir a etnomatemática"],
+  historia: [
+    ["Da matemática pura à África", "Formou-se na USP em 1955 e doutorou-se em 1963. Foi para os Estados Unidos por pouco tempo, mas o golpe de 1964 o fez ficar até 1971. Num programa da Unesco, deu aulas no Mali e viu outras maneiras de pensar com números."],
+    ["Unicamp", "De volta, dirigiu o Instituto de Matemática da Unicamp por quase dez anos. Criou até um estúdio de televisão para ajudar os alunos que mais reprovavam."],
+    ["Um movimento mundial", "Lançou a etnomatemática nos anos 1970 e a apresentou num grande congresso na Austrália, nos anos 1980. O grupo internacional de estudos nasceu em 1985. Morreu aos 88 anos, admirado como mestre generoso."]
+  ],
+  conceitos: [
+    ["Contar como os maias", "Ponto vale 1, barra vale 5, concha vale zero. E em vez de dez, eles agrupavam de vinte em vinte. Mude o número e aprenda a ler.", "maia"],
+    ["A palavra", "Etno é o ambiente e a cultura. Matema é explicar e entender. Tica vem de techné, o modo de fazer. Etnomatemática: os modos de entender o mundo em cada cultura."],
+    ["Na sala de aula", "Perguntar como o avô mede o terreno, como a costureira calcula o tecido, como o feirante dá o troco. O saber da casa entra na escola e conversa com o do livro."]
+  ],
+  fatos: [
+    ["fato", "Recebeu o prêmio Kenneth O. May, de história da matemática, em 2001, e a medalha Felix Klein, de educação matemática, em 2005."],
+    ["fato", "Foi o primeiro presidente da Sociedade Brasileira de História da Matemática."],
+    ["fato", "O zero maia foi criado sem contato com o da Índia."],
+    ["lenda", "Que a etnomatemática queira trocar a matemática da escola por outra. Ela propõe o diálogo entre as duas."]
+  ],
+  filosofia: ["A matemática é uma só?", "Dois mais dois são quatro em qualquer aldeia. Mas o que vale a pena contar, e como, muda de povo para povo. A matemática é universal, cultural ou as duas coisas?"],
+  galeria: ["ubiratan2"],
+  videos: [["9SNbt5KFq9o", "Como surgiu a etnomatemática", "Coordenação matemática", "5 min"]],
+  cartoes: [["O que é etnomatemática?", "O estudo das matemáticas próprias de cada grupo cultural."], ["Que medalha de educação matemática Ubiratan recebeu em 2005?", "A Felix Klein."], ["Quanto valem o ponto e a barra dos maias?", "O ponto vale 1 e a barra vale 5."]],
+  quiz: [["Em maia, duas barras e três pontos são…", ["5", "8", "13", "23"], 2, "5 + 5 + 3 = 13."],
+    ["De quantos em quantos os maias agrupavam?", ["5", "10", "12", "20"], 3, "Vinte: os dedos das mãos e dos pés."],
+    ["O que a etnomatemática propõe à escola?", ["Abandonar os livros", "Dialogar com os saberes da comunidade", "Proibir calculadora", "Ensinar só em inglês"], 1, "O saber de casa também conta."]],
+  fontes: [{ t: "Revista Pesquisa FAPESP: Ubiratan D’Ambrosio (2021)", u: "https://revistapesquisa.fapesp.br/historiador-dos-numeros/" }, { t: "Rosa e Orey, no arXiv: em memória de Ubiratan D’Ambrosio", u: "https://arxiv.org/abs/2109.02560" }]
+},
+{
+  id: "palis", nome: "Jacob Palis", chamada: "Procurou ordem no caos", quem: "Matemático", povo: "Brasil",
+  nasc: "1940", morte: "2025", local: "Uberaba", hoje: "Minas Gerais, Brasil", mapa: [-19.7472, -47.9381],
+  capa: "palis1", retrato: "Jacob Palis em 1973.",
+  resumo: "Caçula de oito irmãos, filho de imigrantes do Líbano e da Síria, fez do Rio de Janeiro um dos grandes centros mundiais do estudo do caos. Formou dezenas de doutores, que formaram outros.",
+  historia: [
+    ["Primeiro lugar, novo demais", "O pai tinha uma loja em Uberaba e uma obsessão: todos os filhos na universidade. Jacob passou em primeiro lugar no vestibular de Engenharia, mas não tinha idade para entrar. Esperou um ano e ficou em primeiro de novo."],
+    ["Berkeley", "Orientado por Maurício Peixoto e Elon Lages Lima, foi estudar com Stephen Smale. O golpe de 1964 ameaçou sua bolsa, e ele conseguiu outra. Doutorou-se em Berkeley e voltou em 1968."],
+    ["Construir uma escola", "Um dia desceu do ônibus no ponto errado e encontrou na rua um dirigente do Ministério do Planejamento. Da conversa saiu o dinheiro para o primeiro grande simpósio internacional da área no Brasil, em 1971. Dirigiu o IMPA e presidiu a União Matemática Internacional."]
+  ],
+  conceitos: [
+    ["Dois vizinhos que se separam", "Dois pontos começam quase juntos e seguem a mesma regra. Avance no tempo. Em poucos passos, um não tem mais nada a ver com o outro. Isso é o caos.", "vizinhos"],
+    ["Sistemas dinâmicos", "Estudam tudo o que muda com o tempo segundo uma regra: planetas, clima, populações. A pergunta não é só “onde estará amanhã?”, mas “como se comporta a longo prazo?”."],
+    ["Ordem dentro do caos", "Prever cada passo pode ser impossível, mas prever as médias, não. As conjecturas de Palis dizem que, em quase todo sistema, os destinos possíveis são poucos e bem comportados na média."]
+  ],
+  fatos: [
+    ["fato", "Recebeu em 2010 o Prêmio Balzan, um dos mais importantes da ciência."],
+    ["fato", "Com Smale, formulou a conjectura da estabilidade. Parte dela foi provada por um aluno seu, Ricardo Mañé."],
+    ["fato", "Presidiu a Academia Brasileira de Ciências de 2007 a 2016."],
+    ["fato", "Welington de Melo, seu aluno, foi o orientador de Artur Avila."]
+  ],
+  filosofia: ["O caos é falta de regra?", "Na figura, a regra é simples e não há sorteio. Ainda assim, não conseguimos prever. Se o mundo segue leis, por que o futuro nos escapa?"],
+  galeria: ["palis2"],
+  videos: [["Vq-brfqLD6I", "Jacob Palis no Programa do Jô (2011)", "maxprimenumberarp", "13 min"]],
+  cartoes: [["O que é o caos, em matemática?", "Uma regra fixa em que diferenças minúsculas no começo crescem depressa."], ["O que estudam os sistemas dinâmicos?", "O que muda com o tempo segundo uma regra."], ["Que instituto Palis dirigiu?", "O IMPA, no Rio de Janeiro."]],
+  quiz: [["No caos matemático, há sorteio?", ["Sim, sempre", "Não: a regra é fixa", "Só no início", "Depende do dia"], 1, "O que falta é precisão, não regra."],
+    ["Uma regra manda dobrar. Começando em 3, quanto dá depois de 4 passos?", ["12", "24", "48", "81"], 2, "3, 6, 12, 24, 48."],
+    ["Quem orientou Palis no doutorado?", ["Einstein", "Stephen Smale", "Hilbert", "Nachbin"], 1, "Na Universidade da Califórnia."]],
+  fontes: [MT("Palis")]
+},
+{
+  id: "avila", nome: "Artur Avila", chamada: "A primeira Medalha Fields do Brasil", quem: "Matemático", povo: "Brasil",
+  nasc: "1979", morte: "", local: "Rio de Janeiro", hoje: "Rio de Janeiro, Brasil", mapa: [-22.9068, -43.1729],
+  capa: "avila1", retrato: "Artur Avila em Oberwolfach, na Alemanha.",
+  resumo: "Fez o mestrado no IMPA enquanto ainda terminava o colégio. Em 2014, tornou-se o primeiro latino-americano a receber a Medalha Fields, o prêmio mais famoso da matemática.",
+  historia: [
+    ["Um problema que não saía", "O pai, que cresceu na roça no Amazonas, lhe ensinou a ler e a contar aos 3 anos. Aos 13, foi a uma olimpíada de matemática e sentiu que não sabia nada. Em vez de desistir, apaixonou-se. Aos 16, ganhou o ouro na olimpíada mundial."],
+    ["IMPA", "No exame de um curso avançado, os alunos podiam consultar livros. Ele levou só a caneta e tirou nota máxima. Doutorou-se em 2001, aos 21 anos, orientado por Welington de Melo."],
+    ["Rio, Paris, Zurique", "Trabalhou na França, onde se naturalizou, dividiu anos entre Paris e o Rio e hoje é professor em Zurique. Gosta de pensar em conversa, muitas vezes caminhando."]
+  ],
+  conceitos: [
+    ["Uma conta que vira caos", "Multiplique, desconte, repita. Conforme o valor de r, o resultado sossega, fica oscilando ou enlouquece. Mude o r e procure a fronteira.", "logistica"],
+    ["Regular ou caótico", "Com Lyubich e Welington de Melo, Avila provou que, numa grande família de regras assim, quase sempre só há dois destinos: ou tudo se repete, ou o caos obedece à estatística."],
+    ["Os dez martínis", "Um físico-matemático prometeu dez martínis a quem resolvesse uma questão sobre elétrons num campo magnético. O desenho das energias possíveis é cheio de buracos, em todas as escalas. Avila e Svetlana Jitomirskaya provaram isso."]
+  ],
+  fatos: [
+    ["fato", "Recebeu a Medalha Fields em 2014, em Seul, aos 35 anos. Ela só é dada a quem tem até 40."],
+    ["fato", "No mesmo dia, Maryam Mirzakhani foi a primeira mulher a receber a medalha."],
+    ["fato", "Foi o primeiro premiado a ter feito o doutorado na América Latina."],
+    ["lenda", "Que gênio não precise estudar. Ele mesmo conta que passa meses, às vezes anos, com um problema na cabeça."]
+  ],
+  filosofia: ["Sentir que não sabe é ruim?", "Aos 13 anos, diante de problemas impossíveis, Avila descobriu o que queria da vida. E você? Qual foi a última vez que uma dificuldade lhe deu alegria?"],
+  galeria: [],
+  videos: [["sYBTgNcn9DY", "Qual o papel da genialidade, do esforço e da sorte?", "Na Prática", "4 min"]],
+  cartoes: [["Que prêmio Artur Avila recebeu em 2014?", "A Medalha Fields, a primeira de um latino-americano."], ["Onde ele fez o doutorado?", "No IMPA, no Rio de Janeiro."], ["O que pode acontecer ao repetir uma conta simples muitas vezes?", "Ela pode sossegar, oscilar ou virar caos."]],
+  quiz: [["Até que idade se pode receber a Medalha Fields?", ["30", "40", "50", "Não há limite"], 1, "É dada a cada quatro anos."],
+    ["Comece em 100 e tire sempre a metade. Depois de 3 passos, quanto sobra?", ["50", "25", "12,5", "0"], 2, "50, 25, 12,5: esta regra sossega perto do zero."],
+    ["Quem foi o orientador de doutorado de Avila?", ["Welington de Melo", "Malba Tahan", "Ubiratan D’Ambrosio", "Newton da Costa"], 0, "Aluno de Jacob Palis: uma família de matemáticos."]],
+  fontes: [MT("Avila"), { t: "União Matemática Internacional: Medalha Fields de 2014", u: "https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2014" }]
 }
 ];
 window.EPOCAS = [
@@ -1572,7 +1874,8 @@ window.EPOCAS = [
   { nome: "Século XVII", texto: "Coordenadas, acaso, movimento: nasce o cálculo.", ids: ["descartes", "fermat", "pascal", "newton", "leibniz"] },
   { nome: "Século das Luzes", texto: "Escrever tudo com clareza e ensinar a todos.", ids: ["euler", "agnesi"] },
   { nome: "Século XIX", texto: "Provar o impossível, curvar o espaço, contar o infinito.", ids: ["germain", "gauss", "lobachevsky", "abel", "galois", "lovelace", "riemann", "cantor", "kovalevskaya"] },
-  { nome: "Século XX", texto: "Simetria, limites da razão e a máquina que calcula.", ids: ["hilbert", "noether", "ramanujan", "godel", "turing"] }
+  { nome: "Século XX", texto: "Simetria, limites da razão e a máquina que calcula.", ids: ["hilbert", "noether", "ramanujan", "godel", "turing"] },
+  { nome: "Brasil", texto: "De Souzinha, no tempo do Império, à Medalha Fields.", ids: ["gomesdesouza", "malbatahan", "marialaura", "marilia", "nachbin", "elon", "newtondacosta", "ubiratan", "palis", "avila"] }
 ];
 // a ordem das páginas segue a ordem das épocas
 { const ordem = window.EPOCAS.flatMap(e => e.ids); window.PESSOAS.sort((a, b) => ordem.indexOf(a.id) - ordem.indexOf(b.id)); }
@@ -1691,5 +1994,22 @@ window.LEGENDAS = {
   godel2: "O túmulo de Kurt e Adele Gödel, em Princeton.",
   turing1: "Alan Turing.",
   turing2: "Reconstrução da Bombe, em Bletchley Park.",
-  turing3: "Estátua de Turing em Bletchley Park, de Stephen Kettle, feita de lâminas de ardósia."
+  turing3: "Estátua de Turing em Bletchley Park, de Stephen Kettle, feita de lâminas de ardósia.",
+  gomesdesouza1: "Joaquim Gomes de Souza, o Souzinha.",
+  malbatahan1: "Júlio César de Mello e Souza, o Malba Tahan.",
+  malbatahan2: "Em 1953, ele recebe a nova carteira de identidade, já com o nome Malba Tahan.",
+  malbatahan3: "Monteiro Lobato e Malba Tahan, em 1943.",
+  malbatahan4: "Malba Tahan em 1970.",
+  marialaura1: "Maria Laura Mouzinho Leite Lopes.",
+  marilia1: "Marília Chaves Peixoto.",
+  nachbin1: "Leopoldo Nachbin em 1943.",
+  elon1: "Elon Lages Lima.",
+  elon2: "A entrada do IMPA, no Rio de Janeiro, com a faixa de Möbius.",
+  elon3: "Selo brasileiro de 1967, com a faixa de Möbius, para o 6º Colóquio Brasileiro de Matemática.",
+  newtondacosta1: "Newton da Costa em Berkeley, em 1973.",
+  ubiratan3: "Ubiratan D’Ambrosio, à esquerda, ao receber a medalha Kenneth O. May.",
+  ubiratan2: "Caricatura de Ubiratan com o tijolo, a rede e outros saberes da etnomatemática.",
+  palis1: "Jacob Palis em 1973.",
+  palis2: "Jacob Palis em 2006.",
+  avila1: "Artur Avila em Oberwolfach."
 };
