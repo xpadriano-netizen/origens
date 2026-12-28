@@ -1374,5 +1374,349 @@ window.CREDITOS={
   "licenca": "CC BY-SA 3.0",
   "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Khmer_Numerals_-_605_from_the_Sambor_inscriptions.jpg"
+ },
+ "herao1": {
+  "arquivo": "img/herao1.jpg",
+  "titulo": "Heron Alexandrie.jpg",
+  "autor": "Autor desconhecido",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Heron_Alexandrie.jpg"
+ },
+ "herao2": {
+  "arquivo": "img/herao2.jpg",
+  "titulo": "Aeolipile illustration.png",
+  "autor": "Autor desconhecido",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Aeolipile_illustration.png"
+ },
+ "herao3": {
+  "arquivo": "img/herao3.jpg",
+  "titulo": "Hero - De automatis, 1589 - 116959.jpg",
+  "autor": "Herão de Alexandria",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Hero_-_De_automatis,_1589_-_116959.jpg"
+ },
+ "papo1": {
+  "arquivo": "img/papo1.jpg",
+  "titulo": "Pappi Alexandrini. Mathematicae collectiones. 1588.jpg",
+  "autor": "Papo de Alexandria",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pappi_Alexandrini._Mathematicae_collectiones._1588.jpg"
+ },
+ "papo2": {
+  "arquivo": "img/papo2.jpg",
+  "titulo": "Pappus - Mathematicae collectiones, 1660.jpg",
+  "autor": "Papo de Alexandria",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pappus_-_Mathematicae_collectiones,_1660.jpg"
+ },
+ "papo3": {
+  "arquivo": "img/papo3.jpg",
+  "titulo": "Pappi Alexandrini, Mathematicae Collectiones, 1589 02.jpg",
+  "autor": "Papo de Alexandria",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pappi_Alexandrini,_Mathematicae_Collectiones,_1589_02.jpg"
+ },
+ "zu1": {
+  "arquivo": "img/zu1.jpg",
+  "titulo": "祖冲之铜像.jpg",
+  "autor": "三猎",
+  "licenca": "CC BY-SA 4.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:%E7%A5%96%E5%86%B2%E4%B9%8B%E9%93%9C%E5%83%8F.jpg"
+ },
+ "zu2": {
+  "arquivo": "img/zu2.jpg",
+  "titulo": "Beijing Ancient Observatory 20090715-23.jpg",
+  "autor": "Hans A. Rosbach",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Beijing_Ancient_Observatory_20090715-23.jpg"
+ },
+ "qin1": {
+  "arquivo": "img/qin1.jpg",
+  "titulo": "Shu Shu Jiu Zhang 18 volumes.jpg",
+  "autor": "Qin Jiushao 秦九韶",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Shu_Shu_Jiu_Zhang_18_volumes.jpg"
+ },
+ "qin2": {
+  "arquivo": "img/qin2.jpg",
+  "titulo": "Measuring round town from afar-SSJZ.jpg",
+  "autor": "Qin Jiushao",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Measuring_round_town_from_afar-SSJZ.jpg"
+ },
+ "qin3": {
+  "arquivo": "img/qin3.jpg",
+  "titulo": "Third order equation-Shu-shu-jiu-zhang.jpg",
+  "autor": "Qin Jiushao 秦九韶",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Third_order_equation-Shu-shu-jiu-zhang.jpg"
+ },
+ "seki1": {
+  "arquivo": "img/seki1.jpg",
+  "titulo": "Seki.jpeg",
+  "autor": "Autor desconhecido",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Seki.jpeg"
+ },
+ "seki2": {
+  "arquivo": "img/seki2.jpg",
+  "titulo": "Seki Kowa Katsuyo Sampo Bernoulli numbers.png",
+  "autor": "Seki Kowa",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Seki_Kowa_Katsuyo_Sampo_Bernoulli_numbers.png"
+ },
+ "seki4": {
+  "arquivo": "img/seki4.jpg",
+  "titulo": "Hatsubi Sanpou.jpg",
+  "autor": "Momotarou2012",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Hatsubi_Sanpou.jpg"
+ },
+ "thabit1": {
+  "arquivo": "img/thabit1.jpg",
+  "titulo": "Conica of Apollonius of Perga fol. 162b and 164a.jpg",
+  "autor": "Apolônio de Perga (manuscrito)",
+  "licenca": "CC BY 4.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Conica_of_Apollonius_of_Perga_fol._162b_and_164a.jpg"
+ },
+ "thabit2": {
+  "arquivo": "img/thabit2.jpg",
+  "titulo": "Thebit crater 4108 h1.jpg",
+  "autor": "James Stuby, com imagem da NASA",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Thebit_crater_4108_h1.jpg"
+ },
+ "kashi1": {
+  "arquivo": "img/kashi1.jpg",
+  "titulo": "Jamshid bin Mas'ud bin Mahmud al-Tabib al-Kashi, known as Ghiyath (d. 1429); Miftah al-Hisab signed ibn Muhammad Mu'min Taj al-Din al-Shirazi, Iran, dated 31 May 1656.jpg",
+  "autor": "Christies.com",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Jamshid_bin_Mas%27ud_bin_Mahmud_al-Tabib_al-Kashi,_known_as_Ghiyath_(d._1429);_Miftah_al-Hisab_signed_ibn_Muhammad_Mu%27min_Taj_al-Din_al-Shirazi,_Iran,_dated_31_May_1656.jpg"
+ },
+ "kashi2": {
+  "arquivo": "img/kashi2.jpg",
+  "titulo": "Resaleye mohitiye end.jpg",
+  "autor": "Jamshīd al-Kāshī",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Resaleye_mohitiye_end.jpg"
+ },
+ "kashi3": {
+  "arquivo": "img/kashi3.jpg",
+  "titulo": "Jamshid bin Mas'ud bin Mahmud known as Ghiyath (d. 1429); al-Risala al-Kamaliya, Safavid Iran, dated 26 June 1520.jpg",
+  "autor": "Christies.com",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Jamshid_bin_Mas%27ud_bin_Mahmud_known_as_Ghiyath_(d._1429);_al-Risala_al-Kamaliya,_Safavid_Iran,_dated_26_June_1520.jpg"
+ },
+ "pacioli1": {
+  "arquivo": "img/pacioli1.jpg",
+  "titulo": "Pacioli.jpg",
+  "autor": "Atribuído a Jacopo de’ Barbari",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pacioli.jpg"
+ },
+ "pacioli2": {
+  "arquivo": "img/pacioli2.jpg",
+  "titulo": "De divina proportione - Vigintisex Basium Planum Vacuum.jpg",
+  "autor": "Leonardo da Vinci",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:De_divina_proportione_-_Vigintisex_Basium_Planum_Vacuum.jpg"
+ },
+ "pacioli3": {
+  "arquivo": "img/pacioli3.jpg",
+  "titulo": "Luca Pacioli in the Summa.jpg",
+  "autor": "Luca Pacioli",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Luca_Pacioli_in_the_Summa.jpg"
+ },
+ "tartaglia1": {
+  "arquivo": "img/tartaglia1.jpg",
+  "titulo": "Niccolò Tartaglia.jpg",
+  "autor": "Autor não informado",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Niccol%C3%B2_Tartaglia.jpg"
+ },
+ "tartaglia3": {
+  "arquivo": "img/tartaglia3.jpg",
+  "titulo": "Tartaglia - General trattato de' numeri et misure, 1556 - 146704.jpg",
+  "autor": "Tartaglia, Niccolò",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Tartaglia_-_General_trattato_de%27_numeri_et_misure,_1556_-_146704.jpg"
+ },
+ "tartaglia4": {
+  "arquivo": "img/tartaglia4.jpg",
+  "titulo": "Monumento a Niccolò Tartaglia Via Trieste Brescia.JPG",
+  "autor": "Wolfgang Moroder",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Monumento_a_Niccol%C3%B2_Tartaglia_Via_Trieste_Brescia.JPG"
+ },
+ "nunes1": {
+  "arquivo": "img/nunes1.jpg",
+  "titulo": "Pedro Nunes.png",
+  "autor": "Autor desconhecido",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pedro_Nunes.png"
+ },
+ "nunes2": {
+  "arquivo": "img/nunes2.jpg",
+  "titulo": "Nonio originale.jpg",
+  "autor": "Henrique Leitão",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Nonio_originale.jpg"
+ },
+ "nunes3": {
+  "arquivo": "img/nunes3.jpg",
+  "titulo": "Pedro Nunes - Padrão dos Descobrimentos.png",
+  "autor": "Harvey Barrison",
+  "licenca": "CC BY-SA 2.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Pedro_Nunes_-_Padr%C3%A3o_dos_Descobrimentos.png"
+ },
+ "nunes4": {
+  "arquivo": "img/nunes4.jpg",
+  "titulo": "Nunes, Pedro – De arte atque ratione navigandi, 1573 – BEIC 13151799.jpg",
+  "autor": "Pedro Nunes",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Nunes,_Pedro_%E2%80%93_De_arte_atque_ratione_navigandi,_1573_%E2%80%93_BEIC_13151799.jpg"
+ },
+ "galileu1": {
+  "arquivo": "img/galileu1.jpg",
+  "titulo": "Justus Sustermans - Portrait of Galileo Galilei (Uffizi).jpg",
+  "autor": "Justus Sustermans",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei_(Uffizi).jpg"
+ },
+ "galileu2": {
+  "arquivo": "img/galileu2.jpg",
+  "titulo": "Galileo galilei, telescopi del 1609-10 ca..JPG",
+  "autor": "Sailko",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Galileo_galilei,_telescopi_del_1609-10_ca..JPG"
+ },
+ "galileu3": {
+  "arquivo": "img/galileu3.jpg",
+  "titulo": "Galileo's geometrical and military compass in Putnam Gallery, 2009-11-24.jpg",
+  "autor": "Sage Ross",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Galileo%27s_geometrical_and_military_compass_in_Putnam_Gallery,_2009-11-24.jpg"
+ },
+ "galileu4": {
+  "arquivo": "img/galileu4.jpg",
+  "titulo": "Tomb of Galileo Galilei.JPG",
+  "autor": "stanthejeep at en.wikipedia",
+  "licenca": "CC BY-SA 2.5",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Tomb_of_Galileo_Galilei.JPG"
+ },
+ "huygens1": {
+  "arquivo": "img/huygens1.jpg",
+  "titulo": "Caspar Netscher - Christiaan Huygens, the astronomer, 1671.jpg",
+  "autor": "Caspar Netscher",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Caspar_Netscher_-_Christiaan_Huygens,_the_astronomer,_1671.jpg"
+ },
+ "huygens2": {
+  "arquivo": "img/huygens2.jpg",
+  "titulo": "Christiaan Huygens Clock and Horologii Oscillatorii.jpg",
+  "autor": "Rob Koopman (Flickr profile)",
+  "licenca": "CC BY-SA 1.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/1.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Christiaan_Huygens_Clock_and_Horologii_Oscillatorii.jpg"
+ },
+ "huygens3": {
+  "arquivo": "img/huygens3.jpg",
+  "titulo": "Huygens Systema Saturnium.jpg",
+  "autor": "Christiaan Huygens",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Huygens_Systema_Saturnium.jpg"
+ },
+ "huygens4": {
+  "arquivo": "img/huygens4.jpg",
+  "titulo": "Huygens Aerial telescope, 1684.jpg",
+  "autor": "Christiaan Huygens",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Huygens_Aerial_telescope,_1684.jpg"
+ },
+ "bernoulli1": {
+  "arquivo": "img/bernoulli1.jpg",
+  "titulo": "Jakob Bernoulli.jpg",
+  "autor": "Niklaus Bernoulli (1662-1716)",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Jakob_Bernoulli.jpg"
+ },
+ "bernoulli3": {
+  "arquivo": "img/bernoulli3.jpg",
+  "titulo": "Bernoulli, Jakob – Opera, vol 1, 1744 – BEIC 12199963.jpg",
+  "autor": "Jakob Bernoulli",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Bernoulli,_Jakob_%E2%80%93_Opera,_vol_1,_1744_%E2%80%93_BEIC_12199963.jpg"
+ },
+ "chatelet1": {
+  "arquivo": "img/chatelet1.jpg",
+  "titulo": "Emilie Chatelet portrait by Latour.jpg",
+  "autor": "Maurice Quentin de La Tour",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Emilie_Chatelet_portrait_by_Latour.jpg"
+ },
+ "chatelet2": {
+  "arquivo": "img/chatelet2.jpg",
+  "titulo": "Cirey-1.jpg",
+  "autor": "François-Edme Ricois / Isidore Laurent Deroy",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cirey-1.jpg"
+ },
+ "chatelet3": {
+  "arquivo": "img/chatelet3.jpg",
+  "titulo": "Voltaire Philosophy of Newton frontispiece.jpg",
+  "autor": "Voltaire (livro)",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Voltaire_Philosophy_of_Newton_frontispiece.jpg"
+ },
+ "chatelet4": {
+  "arquivo": "img/chatelet4.jpg",
+  "titulo": "Institutions de physique Du Châtelet couverture.jpg",
+  "autor": "Émilie du Châtelet",
+  "licenca": "Public domain",
+  "licencaUrl": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Institutions_de_physique_Du_Ch%C3%A2telet_couverture.jpg"
  }
 };

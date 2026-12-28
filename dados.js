@@ -2225,19 +2225,442 @@ window.PESSOAS = [
     ["Se os aros se afastam demais, a película…", ["engrossa", "arrebenta", "endurece", "cresce"], 1, "Deixa de existir a forma que liga os dois."],
     ["Antes da matemática, ele se formou em…", ["Medicina", "Engenharia civil", "Direito", "Música"], 1, "Em Recife, em 1951."]],
   fontes: [{ t: "IMPA: obituário de Manfredo do Carmo", u: "https://impa.br/notices/corpo-do-matematico-manfredo-do-carmo-e-enterrado-no-rio/" }, { t: "Departamento de Matemática da UnB: nota sobre Manfredo do Carmo", u: "https://mat.unb.br/index.php/outras-noticias/266-nota-do-mat-unb-falecimento-do-professor-manfredo-perdigao-do-carmo" }]
+},
+{
+  id: "herao", nome: "Herão de Alexandria", chamada: "Ensinava com brinquedos a vapor", quem: "Engenheiro e geômetra", povo: "Mundo grego",
+  nasc: "c. 10 d.C.", morte: "c. 75 d.C.", local: "Alexandria", hoje: "Egito", mapa: [31.2001, 29.9187],
+  capa: "herao1", retrato: "Pintura feita séculos depois: não há retrato em vida.",
+  resumo: "Mediu triângulos só pelos lados, tirou raízes com a média e descreveu mais de cem máquinas. Seus brinquedos a água, ar e vapor eram, talvez, o jeito dele de dar aula.",
+  historia: [
+    ["Uma data no céu", "Durante muito tempo, ninguém sabia em que século ele viveu. Em 1938, um historiador notou que Herão descrevia um eclipse da Lua. Era o de 13 de março do ano 62."],
+    ["Aulas no Museu", "Seus livros parecem anotações de curso. Por isso se acredita que ensinava no Museu de Alexandria: matemática, física, máquinas e construção."],
+    ["Pássaros que cantam", "Na Pneumática, há passarinhos que cantam, bonecos que se mexem com fogo e uma máquina que serve água quando recebe uma moeda. Há também uma esfera que gira com a força do vapor."]
+  ],
+  conceitos: [
+    ["A raiz pela média", "Quer a raiz de 20? Comece com um retângulo de área 20. Troque um lado pela média dos dois e repita. Ele vira quase um quadrado, e o lado do quadrado é a raiz.", "raizq"],
+    ["Área só com os lados", "Num triângulo de lados 13, 14 e 15, a metade do perímetro é 21. Multiplique 21 por 21 − 13, 21 − 14 e 21 − 15. Dá 7.056. A raiz disso, 84, é a área. Não foi preciso medir a altura."],
+    ["Medir de longe", "Ele explicou como achar a distância entre Roma e Alexandria com um eclipse da Lua, comparando a hora local nas duas cidades."]
+  ],
+  fatos: [
+    ["fato", "Sua esfera giratória é o primeiro aparelho conhecido que transforma vapor em rotação."],
+    ["fato", "A regra da média já era usada na Babilônia, muitos séculos antes."],
+    ["tradicao", "O ano em que nasceu e o ano em que morreu são estimativas."],
+    ["lenda", "Que ele quase fez a Revolução Industrial. A esfera a vapor não tinha força para trabalhar: era uma demonstração."]
+  ],
+  filosofia: ["Brincar é coisa séria?", "Herão usava brinquedos para mostrar leis da natureza. O que você aprendeu brincando e nunca mais esqueceu?"],
+  galeria: ["herao2", "herao3"],
+  videos: [["SkaVxbzEQdQ", "O motor a vapor da Antiguidade: a eolípila", "Gotwo", "5 min"]],
+  cartoes: [["Como Herão aproximava uma raiz quadrada?", "Dividia o número por um palpite e tirava a média entre o palpite e o resultado."], ["O que a fórmula de Herão calcula?", "A área do triângulo a partir dos três lados."], ["O que era a eolípila?", "Uma esfera que gira com a saída do vapor."]],
+  quiz: [["Num triângulo de lados 13, 14 e 15, a metade do perímetro é…", ["42", "21", "84", "15"], 1, "(13 + 14 + 15) ÷ 2 = 21."],
+    ["O que permitiu descobrir a época em que ele viveu?", ["Uma moeda", "Uma carta", "Um eclipse", "Um túmulo"], 2, "O eclipse da Lua do ano 62."],
+    ["Uma das máquinas que descreveu funcionava com…", ["moeda", "carvão", "eletricidade", "ímã"], 0, "Ela servia água em troca de uma moeda."]],
+  fontes: [MT("Heron")]
+},
+{
+  id: "papo", nome: "Papo de Alexandria", chamada: "O último grande geômetra grego", quem: "Geômetra e professor", povo: "Mundo grego",
+  nasc: "c. 290", morte: "c. 350", local: "Alexandria", hoje: "Egito", mapa: [31.2001, 29.9187],
+  capa: "papo1", medalha: true, retrato: "Capa de sua Coleção, impressa em 1588. Não há retrato conhecido.",
+  resumo: "Quando a geometria grega já se apagava, ele reuniu, explicou e corrigiu tudo o que pôde. Muito do que sabemos dos antigos só chegou até nós porque Papo escreveu.",
+  historia: [
+    ["Um eclipse e um filho", "Sabe-se quase nada de sua vida. Observou um eclipse do Sol em 18 de outubro de 320, teve um filho chamado Hermodoro, a quem dedicou livros, e dirigiu uma escola em Alexandria."],
+    ["A Coleção Matemática", "Em oito livros, escritos por volta de 340, ele resume e comenta séculos de geometria. É um guia para quem ia ler os clássicos. Algumas obras que ele cita se perderam, e só as conhecemos por ele."],
+    ["Séculos depois", "Um problema deixado por Papo desafiou Descartes, que o usou para mostrar a força da sua geometria com coordenadas. Outro teorema dele virou base da geometria projetiva."]
+  ],
+  conceitos: [
+    ["A sabedoria das abelhas", "Com o mesmo tanto de cera, qual favo guarda mais mel? Quanto mais lados, maior a área. Aumente os lados e veja quem vence no fim.", "abelhas"],
+    ["Por que o hexágono?", "O círculo guarda mais, mas deixa buracos entre um e outro. Só três polígonos regulares cobrem o chão sozinhos: triângulo, quadrado e hexágono. Dos três, o hexágono guarda mais."],
+    ["Do fim para o começo", "Papo explicou dois caminhos do pensamento. Na análise, você supõe o problema resolvido e volta até algo conhecido. Na síntese, refaz o caminho para a frente e prova."]
+  ],
+  fatos: [
+    ["fato", "O teorema do volume dos sólidos de revolução, que leva o nome de Guldin, já estava em Papo, cerca de 1.300 anos antes."],
+    ["fato", "Generalizou o teorema de Pitágoras para triângulos quaisquer."],
+    ["tradicao", "Um dicionário do século X dizia que ele viveu no tempo de Teão, o pai de Hipátia. O eclipse de 320 mostrou que foi antes."],
+    ["lenda", "Que as abelhas sabem geometria. O próprio Papo brinca que a sabedoria delas basta para o que precisam."]
+  ],
+  filosofia: ["Guardar também é criar?", "Papo inventou pouco e salvou muito. Quem preserva o conhecimento dos outros merece o mesmo respeito de quem descobre?"],
+  galeria: ["papo2", "papo3"],
+  videos: [["_QLB4uC0vpw", "Teorema de Pappus-Guldin, com exemplos", "Equaciona Com Paulo Pereira", "13 min"]],
+  cartoes: [["Com o mesmo perímetro, qual figura tem a maior área?", "O círculo."], ["Quais polígonos regulares cobrem o plano sozinhos?", "Triângulo, quadrado e hexágono."], ["O que é análise, para Papo?", "Supor o problema resolvido e voltar até algo já conhecido."]],
+  quiz: [["Com o mesmo perímetro, qual tem a maior área?", ["Triângulo", "Quadrado", "Pentágono", "Hexágono"], 3, "Entre polígonos regulares de mesmo perímetro, ganha o que tem mais lados."],
+    ["A grande obra de Papo se chama…", ["Coleção Matemática", "Elementos", "Almagesto", "Aritmética"], 0, "São oito livros. O primeiro se perdeu."],
+    ["Quem usou um problema de Papo para mostrar seu método novo?", ["Newton", "Euler", "Descartes", "Gauss"], 2, "Foi na Geometria, de 1637."]],
+  fontes: [MT("Pappus")]
+},
+{
+  id: "zu", nome: "Zu Chongzhi", chamada: "Recordista do π por quase mil anos", quem: "Matemático, astrônomo e engenheiro", povo: "China",
+  nasc: "429", morte: "501", local: "Jiankang, atual Nanquim", hoje: "China", mapa: [32.0603, 118.7969],
+  capa: "zu1", retrato: "Escultura moderna: não há retrato feito em vida.",
+  frase: ["Não vieram de espíritos nem de fantasmas, mas de observações cuidadosas e contas exatas.", "Zu Chongzhi, em defesa do seu calendário"],
+  resumo: "Achou o π com seis casas certas no século V e uma fração fácil de guardar: 355 sobre 113. Defendeu um calendário melhor contra um ministro que o acusava de ofender o céu.",
+  historia: [
+    ["Família de astrônomos", "O avô e o pai serviam ao imperador, e o saber passava de pai para filho. Zu estudou o comentário de Liu Hui aos Nove Capítulos e também escreveu dez romances."],
+    ["O calendário recusado", "Em 462, propôs um calendário baseado em ciclos de 391 anos. O ministro Tai Faxin foi contra. Zu respondeu que as pessoas deviam olhar as provas. O imperador aprovou, mas morreu em 464, e a mudança foi cancelada."],
+    ["Pai e filho", "Deixou o serviço público e dedicou-se ao estudo, ao lado do filho, Zu Geng. O filho explicou o volume da esfera, que Liu Hui confessara não saber calcular."]
+  ],
+  conceitos: [
+    ["A melhor fração para o π", "Cada barra é um denominador. Quanto mais alta, mais perto do π chega a fração. Passe por todos e veja quais se destacam.", "fracpi"],
+    ["Entre dois vizinhos", "Num círculo de diâmetro 10.000.000, ele disse que a volta fica entre 31.415.926 e 31.415.927. Isso prende o π entre 3,1415926 e 3,1415927."],
+    ["O ano medido", "Calculou o ano em 365,24281 dias. O erro é de cerca de 50 segundos."]
+  ],
+  fatos: [
+    ["fato", "O livro dele virou matéria de exame imperial e depois foi retirado por ser difícil demais. Acabou se perdendo."],
+    ["fato", "Só por volta de 1400, com Madhava, na Índia, e logo depois com Al-Kashi, alguém calculou o π com mais casas."],
+    ["tradicao", "Que usou um polígono de 24.576 lados. É o que os historiadores calculam que seria preciso, mas o livro sumiu e ninguém pode confirmar."],
+    ["lenda", "Que 355/113 é o valor exato. Ela acerta seis casas e erra na sétima."]
+  ],
+  filosofia: ["O que fazer quando a prova incomoda?", "O ministro disse que Zu distorcia a verdade sobre o céu. Zu pediu que olhassem as provas. Você já mudou de ideia por causa de uma evidência?"],
+  galeria: ["zu2"],
+  videos: [["gTIU8kIZZkA", "Zu Chongzhi: o gênio esquecido do Pi", "Know The Genius", "3 min"]],
+  cartoes: [["Que fração famosa Zu Chongzhi deu para o π?", "355/113, com seis casas certas."], ["Como guardar 355/113 de memória?", "Escreva 113355 e parta ao meio: os três primeiros algarismos vão embaixo."], ["Quem explicou o volume da esfera na China?", "Zu Geng, filho de Zu Chongzhi."]],
+  quiz: [["Qual fração chega mais perto do π?", ["22/7", "355/113", "3/1", "31/10"], 1, "355/113 = 3,1415929…"],
+    ["Por que o livro dele se perdeu?", ["Foi queimado", "Era considerado difícil demais", "Nunca foi escrito", "Caiu no mar"], 1, "Saiu do programa de estudos e deixou de ser copiado."],
+    ["Ele estudou o comentário de qual matemático?", ["Euclides", "Aryabhata", "Al-Khwarizmi", "Liu Hui"], 3, "Liu Hui comentou Os Nove Capítulos em 263."]],
+  fontes: [MT("Zu_Chongzhi"), MT2("Zu_Geng", "Zu Geng, o filho")]
+},
+{
+  id: "qin", nome: "Qin Jiushao", chamada: "Gênio dos restos, homem sem escrúpulos", quem: "Matemático e funcionário do império", povo: "China",
+  nasc: "1202", morte: "1261", local: "Puzhou, atual Anyue", hoje: "China", mapa: [30.0972, 105.3357],
+  capa: "qin1", medalha: true, retrato: "Página de uma edição do Tratado em Nove Seções. Não há retrato conhecido.",
+  resumo: "Resolveu de uma vez o antigo enigma dos restos e equações de grau dez. Era também poeta, esgrimista, arqueiro e um governante corrupto. A história da matemática não é feita só de santos.",
+  historia: [
+    ["Jovem rebelde", "Aos 17 anos, alistou-se para combater uma revolta. Na capital, estudou astronomia e aprendeu matemática com um sábio que vivia recluso. Nunca soubemos o nome desse mestre."],
+    ["Anos de guerra", "Os mongóis invadiram sua província em 1234. Ele conta que passou dez anos entre flechas e pedras, em perigo e tristeza."],
+    ["O livro no luto", "A mãe morreu em 1244, e ele se afastou do cargo para o luto. Nesse tempo escreveu o Tratado Matemático em Nove Seções, de 1247. Mais tarde, foi demitido de um governo por corrupção, depois de cem dias."]
+  ],
+  conceitos: [
+    ["Adivinhar pelos restos", "Conte os soldados de 3 em 3, de 5 em 5 e de 7 em 7, e olhe só o que sobra. Procure o número que deixa sobras 2, 3 e 2.", "restos"],
+    ["Um método para todos os casos", "O enigma dos restos tinha uns 800 anos na China. Qin deu um caminho geral, que funciona até quando os divisores têm fatores em comum."],
+    ["A cidade e a árvore", "Há uma árvore 3 li ao norte de uma cidade redonda. Saindo pelo sul e andando 9 li para o leste, dá para vê-la. Qual o diâmetro? Ele armou uma equação de grau dez. A resposta é 9 li."]
+  ],
+  fatos: [
+    ["fato", "Escrevia o zero como um pequeno círculo."],
+    ["fato", "Chegou, por conta própria, a uma regra equivalente à de Herão para a área do triângulo."],
+    ["fato", "Um contemporâneo escreveu ao imperador que ele era violento como um tigre e venenoso como um escorpião."],
+    ["tradicao", "Alguns desconfiam que copiou o método de outra pessoa. Não há nenhum indício de quem teria sido."]
+  ],
+  filosofia: ["Dá para separar a obra do autor?", "Qin enganou amigos e enriqueceu com dinheiro sujo. Seu método ainda protege mensagens hoje. O que fazemos com uma boa ideia de uma pessoa má?"],
+  galeria: ["qin2", "qin3"],
+  videos: [["ZJcd8t2z8dQ", "Apresentação do algoritmo chinês do resto", "Programa de Iniciação Científica da OBMEP", "12 min"]],
+  cartoes: [["O que é o teorema chinês dos restos?", "Um modo de achar um número sabendo os restos de várias divisões."], ["Que número deixa resto 2 por 3, 3 por 5 e 2 por 7?", "23 é o menor. Os outros vêm de 105 em 105."], ["Em que situação Qin escreveu sua grande obra?", "No luto pela mãe."]],
+  quiz: [["23 dividido por 7 deixa resto…", ["1", "2", "3", "5"], 1, "7 × 3 = 21, e sobram 2."],
+    ["Depois de 23, qual o próximo número com os mesmos restos por 3, 5 e 7?", ["46", "58", "105", "128"], 3, "23 + 105 = 128, porque 3 × 5 × 7 = 105."],
+    ["Como Qin escrevia o zero?", ["Com um círculo", "Com um ponto", "Não usava", "Com uma cruz"], 0, "Um pequeno círculo, parecido com o nosso."]],
+  fontes: [MT("Qin_Jiushao")]
+},
+{
+  id: "seki", nome: "Seki Takakazu", chamada: "O samurai dos números", quem: "Matemático e samurai", povo: "Japão",
+  nasc: "c. 1642", morte: "1708", local: "Fujioka", hoje: "Japão", mapa: [36.2587, 139.0744],
+  capa: "seki1", retrato: "Pintura japonesa antiga.",
+  resumo: "Num Japão quase fechado ao mundo, chegou sozinho a ideias que a Europa descobria na mesma época. Foi o primeiro a estudar determinantes e encontrou os números de Bernoulli sem conhecer Bernoulli.",
+  historia: [
+    ["O menino e o criado", "Nasceu numa família de samurais e foi adotado por outra, a Seki. Aos nove anos, um criado da casa percebeu seu talento e lhe apresentou a matemática. O resto ele aprendeu sozinho, com livros chineses e japoneses."],
+    ["Quinze desafios", "Era costume publicar problemas sem resposta para os leitores resolverem. Em 1674, Seki publicou a solução de quinze deles e ficou famoso."],
+    ["Contas do senhor feudal", "Trabalhou conferindo as contas do senhor de Koshu. Quando este se tornou herdeiro do xogum, Seki foi junto para a corte. Na lápide, chamam-no de sábio da aritmética."]
+  ],
+  conceitos: [
+    ["O número que resume a tabela", "Quatro números numa tabela viram dois segmentos no papel quadriculado. O determinante é a área que eles cercam. Mude um dos números e descubra quando ela some.", "deter"],
+    ["Para que serve?", "Num sistema de duas equações, se o determinante é zero, as retas não se cruzam num ponto só. Se não é zero, há exatamente uma solução."],
+    ["Dois livros, um ano de diferença", "Uma tabela dos chamados números de Bernoulli saiu no livro de Seki em 1712. No livro do suíço Bernoulli, saiu em 1713. Os dois já tinham morrido."]
+  ],
+  fatos: [
+    ["fato", "Estudou determinantes em 1683, dez anos antes de Leibniz."],
+    ["fato", "Escreveu sobre quadrados mágicos e resolveu equações por aproximações."],
+    ["fato", "No Japão daquele tempo, gente de toda classe pendurava problemas de geometria em templos, pintados em madeira. São os sangaku."],
+    ["tradicao", "Que ele inventou um cálculo próprio. As escolas guardavam segredo, e é difícil saber o que é dele e o que é dos alunos."]
+  ],
+  filosofia: ["As ideias esperam para nascer?", "Duas pessoas, em lados opostos do mundo, acharam a mesma coisa sem se falar. A matemática foi inventada ou já estava lá?"],
+  galeria: ["seki2", "seki4"],
+  videos: [["vsMmPFdkvgc", "Seki Takakazu e a matemática japonesa (em inglês)", "Math Mystique", "5 min"]],
+  cartoes: [["O que Seki foi o primeiro a estudar, em 1683?", "Os determinantes."], ["O que significa determinante zero num sistema 2 por 2?", "Que não há uma solução única."], ["O que são os sangaku?", "Problemas de geometria pintados em madeira e pendurados em templos japoneses."]],
+  quiz: [["Quanto vale o determinante de 3, 1, 1, 2?", ["7", "6", "5", "1"], 2, "3 × 2 − 1 × 1 = 5."],
+    ["Quem percebeu o talento dele, aos nove anos?", ["Um criado", "O xogum", "Um monge", "A mãe"], 0, "Um criado da casa lhe apresentou a matemática."],
+    ["Que europeu estudou determinantes dez anos depois?", ["Newton", "Pascal", "Euler", "Leibniz"], 3, "Leibniz, em 1693, sem saber de Seki."]],
+  fontes: [MT("Seki")]
+},
+{
+  id: "thabit", nome: "Thabit ibn Qurra", chamada: "Descobriu a regra dos números amigos", quem: "Matemático, médico e tradutor", povo: "Mundo islâmico",
+  nasc: "836", morte: "901", local: "Harran", hoje: "Turquia", mapa: [36.8647, 39.0313],
+  capa: "thabit1", retrato: "Manuscrito das Cônicas de Apolônio, em árabe. Não há retrato conhecido.",
+  resumo: "Falava siríaco, grego e árabe, e com isso salvou livros inteiros da Grécia. Também criou: achou uma regra para os números amigos e somou áreas como quem se aproxima do cálculo.",
+  historia: [
+    ["O jovem das três línguas", "Vinha de Harran, de uma comunidade que venerava os astros. Muhammad ibn Musa, um dos irmãos Banu Musa, passou pela cidade, impressionou-se com ele e o levou para estudar em Bagdá."],
+    ["Ideias perigosas", "De volta à sua terra, suas opiniões o levaram a um tribunal religioso, e ele teve de renegá-las. Partiu de novo e se tornou astrônomo do califa."],
+    ["Tradutor e revisor", "Revisou a tradução dos Elementos de Euclides que serviu de base às versões árabes seguintes. Vários textos gregos só existem hoje graças a esse trabalho."]
+  ],
+  conceitos: [
+    ["Números amigos", "Some os divisores de 220, menos ele mesmo: dá 284. Faça o mesmo com 284: dá 220. Escolha um número e veja para onde ele manda.", "amigos"],
+    ["Uma regra com prova", "Ele não quis publicar a regra sem demonstrá-la. Ela transforma três primos especiais num par de amigos. Com ela chega-se também ao par 17.296 e 18.416."],
+    ["Pitágoras para todos", "Estendeu o teorema de Pitágoras a triângulos que não têm ângulo reto, como Papo também tinha feito."]
+  ],
+  fatos: [
+    ["fato", "Há uma cratera na Lua com seu nome: Thebit."],
+    ["fato", "O filho Sinan e o neto Ibrahim também foram estudiosos importantes."],
+    ["tradicao", "Que foi cambista na juventude. É possível, mas os historiadores não concordam."],
+    ["tradicao", "Que Pitágoras já conhecia os números amigos. O próprio Thabit acreditava nisso, mas a história é bem posterior."]
+  ],
+  filosofia: ["Os números existem sem nós?", "Para Thabit, os números existem mesmo que ninguém os conheça. 220 e 284 já eram amigos antes de alguém contar?"],
+  galeria: ["thabit2"],
+  videos: [["p2R_X11CTFg", "Números amigos", "Creuzo Matemago", "1 min"]],
+  cartoes: [["O que são números amigos?", "Dois números em que a soma dos divisores próprios de um dá o outro."], ["Qual o par mais famoso?", "220 e 284."], ["Que línguas Thabit dominava?", "Siríaco, grego e árabe."]],
+  quiz: [["Os divisores próprios de 6 somam…", ["5", "6", "11", "12"], 1, "1 + 2 + 3 = 6. Por isso o 6 é chamado de perfeito."],
+    ["O amigo de 284 é…", ["142", "248", "284", "220"], 3, "1 + 2 + 4 + 71 + 142 = 220."],
+    ["O que leva o nome dele na Lua?", ["Uma cratera", "Um mar", "Um vale", "Uma montanha"], 0, "A cratera Thebit."]],
+  fontes: [MT("Thabit")]
+},
+{
+  id: "kashi", nome: "Al-Kashi", chamada: "O π com dezesseis casas", quem: "Matemático e astrônomo", povo: "Mundo islâmico",
+  nasc: "c. 1380", morte: "1429", local: "Kashan", hoje: "Irã", mapa: [33.985, 51.41],
+  capa: "kashi1", retrato: "Cópia de 1656 de A Chave da Aritmética. Não há retrato feito em vida.",
+  resumo: "Estudou na pobreza, de cidade em cidade, e virou o maior calculador do seu tempo. Em 1424, achou o π com dezesseis casas. Também explicou os números com vírgula em um livro feito para ensinar.",
+  historia: [
+    ["Pobreza e estrelas", "Cresceu durante as conquistas de Tamerlão, em tempos de miséria. Mudava de cidade em cidade, estudando. A primeira data certa de sua vida é um eclipse da Lua que observou em 2 de junho de 1406."],
+    ["Samarcanda", "O príncipe Ulugh Beg, ele mesmo astrônomo, criou uma escola e um observatório e chamou uns sessenta sábios. Al-Kashi era o melhor deles e trabalhava ao lado do príncipe."],
+    ["Cartas ao pai", "Escrevia ao pai contando as reuniões, os problemas que só ele resolvia e a obra do observatório. Não sabia os modos da corte, e o príncipe não se importava."]
+  ],
+  conceitos: [
+    ["Dobrar até acertar", "Um polígono dentro do círculo quase dá a volta. Dobre os lados e ele cola mais. Al-Kashi parou em 805.306.368 lados. Dobre e conte as casas certas.", "casas"],
+    ["Quanta precisão é bastante?", "Ele queria que, num círculo 600 mil vezes maior que a Terra, o erro fosse menor que a grossura de um fio de crina de cavalo."],
+    ["A vírgula ganha explicação", "A Chave da Aritmética, de 1427, mostra como contar com décimos, centésimos e milésimos. O livro ensinava astrônomos, construtores, contadores e comerciantes."]
+  ],
+  fatos: [
+    ["fato", "Na França, a lei dos cossenos é chamada às vezes de teorema de Al-Kashi."],
+    ["fato", "Seu recorde do π durou quase 200 anos."],
+    ["fato", "Calculou a área das cúpulas e dos enfeites em forma de colmeia das mesquitas."],
+    ["tradicao", "Que inventou as frações decimais. Ele as explicou muito bem, mas Al-Samawal e outros já as usavam."]
+  ],
+  filosofia: ["Para que tanta precisão?", "Ninguém precisa de dezesseis casas para fazer uma roda. O que nos leva a ir além do que é útil?"],
+  galeria: ["kashi2", "kashi3"],
+  videos: [["1vctcU6MOug", "Como este matemático calculou Pi com precisão impressionante em 1424", "Hikmah Archive Português", "7 min"]],
+  cartoes: [["Quantas casas do π Al-Kashi calculou?", "Dezesseis, em 1424."], ["O que ensina A Chave da Aritmética?", "Contas para o trabalho, inclusive com frações decimais."], ["Quem era Ulugh Beg?", "O príncipe astrônomo de Samarcanda que o convidou."]],
+  quiz: [["Ao dobrar os lados do polígono, o erro do π…", ["dobra", "fica igual", "cai para uns {1/4}", "vira zero"], 2, "Cada duplicação divide o erro por quatro, aproximadamente."],
+    ["Em que cidade ele fez seu melhor trabalho?", ["Samarcanda", "Bagdá", "Cairo", "Isfahan"], 0, "Na escola de Ulugh Beg."],
+    ["O décimo de hora vale…", ["10 minutos", "1 minuto", "6 minutos", "60 segundos"], 2, "60 ÷ 10 = 6 minutos."]],
+  fontes: [MT("Al-Kashi"), { t: "MacTutor: uma história do π (em inglês)", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Pi_through_the_ages/" }]
+},
+{
+  id: "pacioli", nome: "Luca Pacioli", chamada: "O frade amigo de Leonardo da Vinci", quem: "Frade franciscano e professor", povo: "Itália",
+  nasc: "c. 1445", morte: "1517", local: "Sansepolcro", hoje: "Itália", mapa: [43.5701, 12.1441],
+  capa: "pacioli1", retrato: "Pintura de cerca de 1495, atribuída a Jacopo de’ Barbari.",
+  resumo: "Reuniu em italiano, para todos, a matemática do seu tempo. Espalhou pela Europa o jeito de registrar dinheiro em duas colunas e escreveu um livro sobre proporção com desenhos de Leonardo da Vinci.",
+  historia: [
+    ["Tutor em Veneza", "Ainda jovem, foi morar na casa de um rico comerciante para ensinar seus três filhos. Ali aprendeu também como funcionam os negócios. Depois se tornou frade franciscano."],
+    ["O livro de 600 páginas", "Em 1494, publicou a Suma: aritmética, álgebra, geometria, tabelas de moedas e as contas dos mercadores. Tinha pouco de novo, e ele dizia de quem aprendera cada coisa. Era em italiano, não em latim."],
+    ["Dois amigos em fuga", "Em Milão, conheceu Leonardo da Vinci, que desenhou os sólidos do livro A Divina Proporção. Quando os franceses tomaram a cidade, em 1499, os dois fugiram juntos e dividiram uma casa em Florença."]
+  ],
+  conceitos: [
+    ["Tudo tem dois lados", "Cada negócio aparece duas vezes: no que você tem e em de onde aquilo veio. As duas colunas têm sempre a mesma altura. Acompanhe uma padaria.", "balanco"],
+    ["A divina proporção", "Corte um segmento de modo que o todo esteja para a parte maior como a maior está para a menor. A razão é cerca de 1,618. É o número de ouro."],
+    ["O jogo interrompido", "Dois jogadores param antes do fim. Como dividir o prêmio? Pacioli errou a resposta. Pascal e Fermat acertaram uns 160 anos depois, e daí nasceu a probabilidade."]
+  ],
+  fatos: [
+    ["fato", "Os desenhos dos sólidos em A Divina Proporção são de Leonardo da Vinci."],
+    ["fato", "Escreveu também sobre xadrez e uma coleção de passatempos matemáticos."],
+    ["tradicao", "Ser o pai da contabilidade. Ele a publicou e espalhou, mas os mercadores italianos já usavam as duas colunas."],
+    ["tradicao", "Que roubou o trabalho do pintor Piero della Francesca, como acusou Vasari. Ele usou muito desse trabalho, mas citava suas fontes."]
+  ],
+  filosofia: ["Quem ensina precisa ser original?", "Pacioli dizia de quem havia aprendido cada coisa. Explicar bem o que outros descobriram é uma obra menor?"],
+  galeria: ["pacioli2", "pacioli3"],
+  videos: [["JqBay49SR_8", "Luca Pacioli e a Suma da Aritmética, de 1494", "GCoelho", "2 min"]],
+  cartoes: [["O que são as partidas dobradas?", "Registrar cada negócio em dois lugares, com o mesmo valor."], ["Quem desenhou os sólidos de A Divina Proporção?", "Leonardo da Vinci."], ["Quanto vale, mais ou menos, o número de ouro?", "1,618."]],
+  quiz: [["A padaria compra 60 de farinha em dinheiro. O total do que ela tem…", ["não muda", "sobe 60", "cai 60", "dobra"], 0, "Sai dinheiro, entra farinha do mesmo valor."],
+    ["Em que língua ele escreveu a Suma?", ["Latim", "Grego", "Italiano", "Francês"], 2, "Assim, os comerciantes podiam ler."],
+    ["Que problema ele tentou e errou?", ["O volume da esfera", "A divisão do prêmio num jogo interrompido", "A raiz de 2", "O valor do π"], 1, "Pascal e Fermat resolveram em 1654."]],
+  fontes: [MT("Pacioli")]
+},
+{
+  id: "tartaglia", nome: "Niccolò Tartaglia", chamada: "Guardou uma fórmula em versos", quem: "Professor de matemática", povo: "Itália",
+  nasc: "1500", morte: "1557", local: "Bréscia", hoje: "Itália", mapa: [45.5416, 10.2118],
+  capa: "tartaglia1", retrato: "Gravura antiga.",
+  resumo: "Um menino pobre, ferido na guerra, que aprendeu sozinho e venceu um duelo de equações. Perdeu o segredo e a paz. Também estudou o voo das balas de canhão e pôs Euclides em italiano.",
+  historia: [
+    ["A ferida e o apelido", "O pai, que entregava cartas a cavalo, foi assassinado quando ele tinha seis anos. Aos doze, no saque de Bréscia, um soldado francês cortou-lhe o rosto. A mãe o salvou com seus cuidados. Ficou com dificuldade para falar, e daí veio o apelido: gago."],
+    ["Trinta contra trinta", "Em 1535, ele e Fior trocaram trinta problemas cada um. Os de Fior eram todos de um só tipo de equação. Na madrugada de 13 de fevereiro, Tartaglia achou o método e resolveu tudo em menos de duas horas."],
+    ["O segredo perdido", "Em 1539, contou a fórmula a Cardano, em forma de poema, sob juramento. Cardano publicou em 1545, com crédito. Em 1548, Tartaglia debateu em Milão com Ferrari, aluno de Cardano, e foi embora no primeiro dia. Morreu pobre, em Veneza."]
+  ],
+  conceitos: [
+    ["O melhor ângulo do canhão", "Em 1537, ele afirmou que a bala vai mais longe quando o canhão aponta a 45°. Teste outros ângulos.", "tiro"],
+    ["A equação do duelo", "Equações como x³ + 6x = 20. Aqui a resposta é 2, pois 8 + 12 = 20. O difícil era ter um método que servisse sempre, mesmo quando a resposta não é inteira."],
+    ["Euclides para quem não lê latim", "Em 1543, publicou os Elementos em italiano, a primeira tradução impressa para uma língua moderna. Galileu estudou por textos dele."]
+  ],
+  fatos: [
+    ["fato", "Usava barba para esconder as cicatrizes."],
+    ["fato", "Escreveu as primeiras tabelas de tiro de canhão."],
+    ["fato", "Quem primeiro resolveu a cúbica foi Scipione del Ferro, que guardou segredo até a morte."],
+    ["tradicao", "Que Cardano o traiu. Ele quebrou o que prometera, mas deu crédito e já tinha visto a solução de Del Ferro."]
+  ],
+  filosofia: ["De quem é uma descoberta?", "Tartaglia escondeu, Cardano espalhou. O conhecimento pertence a quem achou primeiro ou a quem o entrega a todos?"],
+  galeria: ["tartaglia3", "tartaglia4"],
+  videos: [["K70MQ6kf7lE", "Existe um “Bhaskara” do 3º grau?", "Principia Matemática", "10 min"]],
+  cartoes: [["O que quer dizer Tartaglia?", "Gago. O nome dele era Niccolò Fontana."], ["Com que ângulo a bala vai mais longe, sem contar o ar?", "45°."], ["Como ele guardou a fórmula da cúbica?", "Num poema."]],
+  quiz: [["Qual a solução de x³ + 6x = 20?", ["1", "2", "3", "4"], 1, "8 + 12 = 20."],
+    ["Quem resolveu a cúbica primeiro?", ["Tartaglia", "Cardano", "Ferrari", "Del Ferro"], 3, "Scipione del Ferro, que só contou a um aluno."],
+    ["Ele foi o primeiro a imprimir em língua moderna…", ["os Elementos de Euclides", "o Almagesto", "a Bíblia", "o Liber abaci"], 0, "Em italiano, em 1543."]],
+  fontes: [MT("Tartaglia"), { t: "MacTutor: Tartaglia contra Cardano (em inglês)", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Tartaglia_v_Cardan/" }]
+},
+{
+  id: "nunes", nome: "Pedro Nunes", chamada: "O matemático das grandes navegações", quem: "Cosmógrafo-mor de Portugal", povo: "Portugal",
+  nasc: "1502", morte: "1578", local: "Alcácer do Sal", hoje: "Portugal", mapa: [38.3725, -8.5144],
+  capa: "nunes1", retrato: "Gravura antiga.",
+  resumo: "Ensinou pilotos, príncipes e o homem que chefiou a primeira expedição de colonização do Brasil. Descobriu que seguir sempre o mesmo rumo da bússola desenha uma espiral no globo.",
+  historia: [
+    ["Da medicina ao mar", "Estudou em Salamanca e tornou-se doutor em medicina. Mas foi a matemática que o levou à corte: em 1529, o rei o nomeou cosmógrafo do reino, com a tarefa de ensinar navegação."],
+    ["O aluno que veio ao Brasil", "A partir de 1527, ensinou navegação a Martim Afonso de Sousa, que em 1530 comandou a primeira expedição enviada para colonizar o Brasil. Um pouco da nossa história passou pela sala dele."],
+    ["Coimbra", "Em 1544, assumiu a cadeira de matemática da Universidade de Coimbra, criada para as necessidades da navegação. Ficou até 1562. Escreveu também um livro de álgebra, em castelhano, e poesia."]
+  ],
+  conceitos: [
+    ["A curva do rumo constante", "Um navio que segue sempre o mesmo ângulo da bússola não anda em linha reta: faz uma espiral em direção ao polo. Mude o rumo e veja.", "rumo"],
+    ["Dois caminhos", "O caminho mais curto entre dois portos é um arco de círculo máximo, e nele o rumo muda o tempo todo. O de rumo fixo é mais longo, mas muito mais fácil de seguir."],
+    ["O nónio", "Para ler frações de grau, ele traçou 45 arcos no instrumento: um dividido em 90 partes, o seguinte em 89, depois 88, até 46. Quase sempre alguma marca coincide."]
+  ],
+  fatos: [
+    ["fato", "Respondeu a um príncipe qual é o dia de crepúsculo mais curto do ano, e daí saiu um livro inteiro."],
+    ["fato", "Mostrou os erros de um francês famoso que dizia ter quadrado o círculo."],
+    ["tradicao", "Que foi professor de Clavius, o homem do nosso calendário. Clavius estudou em Coimbra, e é bem possível."],
+    ["fato", "Vinha provavelmente de família judia. Netos seus foram presos pela Inquisição."]
+  ],
+  filosofia: ["Que caminho seguir?", "O mais curto pede ajustes o tempo todo. O de rumo fixo é mais longo e mais simples. Na vida, qual dos dois você costuma escolher?"],
+  galeria: ["nunes2", "nunes3", "nunes4"],
+  videos: [["SdihHVrvhyk", "Isto é Matemática: o milimétrico Pedro Nunes", "sigma3web", "7 min"]],
+  cartoes: [["O que é a loxodromia, ou linha de rumo?", "A curva de quem segue sempre o mesmo ângulo da bússola."], ["Qual a ligação de Pedro Nunes com o Brasil?", "Ensinou navegação a Martim Afonso de Sousa."], ["Para que servia o nónio?", "Para ler frações de grau nos instrumentos."]],
+  quiz: [["No globo, um rumo fixo entre o norte e o leste desenha…", ["uma reta", "um círculo", "uma espiral", "um quadrado"], 2, "Ela se enrola em direção ao polo."],
+    ["O caminho mais curto entre dois pontos do globo é…", ["um arco de círculo máximo", "a linha de rumo", "um paralelo", "o equador"], 0, "É o que os aviões tentam seguir."],
+    ["Quem aprendeu navegação com ele antes de vir ao Brasil?", ["Cabral", "Martim Afonso de Sousa", "Vasco da Gama", "Anchieta"], 1, "Martim Afonso veio na expedição de 1530."]],
+  fontes: [MT("Nunes")]
+},
+{
+  id: "galileu", nome: "Galileu Galilei", chamada: "Leu o universo em língua matemática", quem: "Matemático, físico e astrônomo", povo: "Itália",
+  nasc: "1564", morte: "1642", local: "Pisa", hoje: "Itália", mapa: [43.7228, 10.4017],
+  capa: "galileu1", retrato: "Pintura de Justus Sustermans.",
+  frase: ["Está escrito em língua matemática, e seus caracteres são triângulos, círculos e outras figuras geométricas.", "Galileu, sobre o universo, em O Ensaiador, 1623"],
+  resumo: "Mediu a queda com bolas rolando em rampas, apontou uma luneta para o céu e viu luas em volta de Júpiter. Por defender que a Terra se move, terminou a vida preso em casa.",
+  historia: [
+    ["O filho que não quis ser médico", "O pai, músico, sonhava com um filho doutor. Galileu largou a medicina sem diploma, depois de assistir a aulas sobre Euclides. O professor delas, Ricci, tinha sido aluno de Tartaglia."],
+    ["Dois meses que mudaram o céu", "Em 1609, ouviu falar de um tubo que aproximava as coisas e construiu os seus, cada vez melhores. Naquele inverno, viu montanhas na Lua, estrelas na Via Láctea e quatro luas em volta de Júpiter."],
+    ["O julgamento", "Em 1633, a Inquisição o condenou por defender o movimento da Terra. Ficou em prisão domiciliar até morrer. Ali escreveu seu melhor livro, que saiu da Itália escondido e foi impresso na Holanda."]
+  ],
+  conceitos: [
+    ["A queda em câmera lenta", "Uma queda é rápida demais para medir. Numa rampa, ela fica lenta. Se no primeiro tempo a bola anda 1, depois anda 3, 5, 7. Avance o tempo.", "rampa"],
+    ["O quadrado do tempo", "Some os ímpares: 1, 4, 9, 16. A distância cresce com o quadrado do tempo. No dobro do tempo, a bola anda quatro vezes mais."],
+    ["Tantos quadrados quanto números", "Cada número tem um quadrado, e cada quadrado vem de um número. Então há tantos quadrados quanto números, embora pareçam menos. Galileu parou aí. Cantor continuou."]
+  ],
+  fatos: [
+    ["fato", "Não inventou a luneta. Ele mesmo dizia que a ideia vinha de fora, mas fez as melhores do seu tempo."],
+    ["fato", "Errou também: achava que as marés provavam o movimento da Terra."],
+    ["tradicao", "Que soltou pesos do alto da Torre de Pisa. Quem conta é um aluno, muitos anos depois. As experiências que ele registrou foram com rampas."],
+    ["lenda", "Que, ao ser condenado, murmurou “e, no entanto, ela se move”. A frase só aparece muito mais tarde."]
+  ],
+  filosofia: ["O que fazer com uma verdade proibida?", "Galileu renegou suas ideias para viver, e continuou escrevendo. Foi fraqueza ou sabedoria?"],
+  galeria: ["galileu2", "galileu3", "galileu4"],
+  videos: [["T_1QCQIBVl8", "Como Galileu conclui a lei da queda livre", "Universo Narrado", "6 min"]],
+  cartoes: [["Como a distância de uma queda cresce com o tempo?", "Com o quadrado do tempo."], ["Por que Galileu usou rampas?", "Para deixar a queda lenta e poder medir."], ["O que ele viu em volta de Júpiter?", "Quatro luas."]],
+  quiz: [["Se em 1 segundo a bola anda 1, em 3 segundos ela terá andado…", ["3", "6", "9", "12"], 2, "1 + 3 + 5 = 9 = 3²."],
+    ["Qual a soma dos quatro primeiros ímpares?", ["16", "12", "10", "20"], 0, "1 + 3 + 5 + 7 = 16 = 4²."],
+    ["Onde Galileu passou os últimos anos?", ["Numa torre", "Em Paris", "Em Pádua", "Preso em casa"], 3, "Em Arcetri, perto de Florença."]],
+  fontes: [MT("Galileo"), SEP("galileo", "Galileu")]
+},
+{
+  id: "huygens", nome: "Christiaan Huygens", chamada: "Pôs o tempo para balançar", quem: "Matemático, físico e astrônomo", povo: "Holanda",
+  nasc: "1629", morte: "1695", local: "Haia", hoje: "Países Baixos", mapa: [52.0705, 4.3007],
+  capa: "huygens1", retrato: "Pintura de Caspar Netscher, de 1671.",
+  resumo: "Criou o relógio de pêndulo, viu a lua Titã e entendeu os anéis de Saturno. Escreveu o primeiro livro impresso de probabilidade e foi mestre de Leibniz.",
+  historia: [
+    ["Visitas de Descartes", "O pai era diplomata e poeta, e Descartes aparecia na casa. O menino teve professores particulares, tocava alaúde e montava máquinas."],
+    ["Lentes e anéis", "Com o irmão, aprendeu a polir lentes melhores. Em 1655, descobriu uma lua de Saturno, hoje chamada Titã. Depois explicou as estranhas “orelhas” do planeta: eram um anel."],
+    ["Paris e a volta para casa", "Viveu anos em Paris, na Academia de Ciências, mesmo quando a França invadiu seu país. Lá ensinou matemática ao jovem Leibniz. Doente, voltou a Haia. Seu último livro imagina vida em outros mundos."]
+  ],
+  conceitos: [
+    ["A curva da chegada igual", "Solte duas bolinhas nesta curva, uma de cima e outra de baixo. Elas chegam ao fundo juntas. A curva se chama cicloide.", "cicloide"],
+    ["Um relógio honesto", "Num pêndulo comum, um balanço grande demora um pouco mais que um pequeno. Se o peso seguir uma cicloide, o tempo é sempre igual. Foi com isso que ele sonhou um relógio para navios."],
+    ["O valor de um jogo", "Em 1657, ele perguntou: quanto vale, em média, entrar neste jogo? Se você ganha 6 quando sai cara e nada quando sai coroa, vale 3. É a ideia de esperança matemática."]
+  ],
+  fatos: [
+    ["fato", "Seu livro sobre jogos, de 1657, é o primeiro impresso sobre probabilidade."],
+    ["fato", "Defendeu que a luz é uma onda, contra a opinião de Newton."],
+    ["fato", "Admirava Newton, mas achava absurda a ideia de atração à distância."],
+    ["tradicao", "Que inventou sozinho o relógio de pêndulo. Galileu já o tinha imaginado, e o filho dele tentou construir. Huygens foi quem conseguiu."]
+  ],
+  filosofia: ["O que é o tempo que o relógio mede?", "Antes do pêndulo, um relógio errava muitos minutos por dia. Medir melhor o tempo nos deu mais tempo ou mais pressa?"],
+  galeria: ["huygens2", "huygens3", "huygens4"],
+  videos: [["lrHF5cY248M", "A história do relógio de pêndulo", "Silly Vintage Watches", "8 min"]],
+  cartoes: [["O que a cicloide tem de especial?", "Bolinhas soltas de alturas diferentes chegam ao fundo ao mesmo tempo."], ["O que é esperança matemática?", "O ganho médio de um jogo repetido muitas vezes."], ["O que eram as “orelhas” de Saturno?", "Um anel em volta do planeta."]],
+  quiz: [["Ganho 10 se sair cara e nada se sair coroa. Em média, o jogo vale…", ["10", "0", "5", "20"], 2, "Metade das vezes 10, metade 0."],
+    ["Na cicloide, a bolinha solta mais do alto chega…", ["antes", "junto com a outra", "depois", "nunca"], 1, "O caminho é maior, mas ela ganha mais velocidade."],
+    ["Que grande matemático aprendeu com ele em Paris?", ["Euler", "Gauss", "Fermat", "Leibniz"], 3, "Os dois se conheceram em 1672."]],
+  fontes: [MT("Huygens")]
+},
+{
+  id: "bernoulli", nome: "Jacob Bernoulli", chamada: "Encontrou a ordem escondida no acaso", quem: "Matemático", povo: "Suíça",
+  nasc: "1655", morte: "1705", local: "Basileia", hoje: "Suíça", mapa: [47.5596, 7.5886],
+  capa: "bernoulli1", retrato: "Pintura do irmão Nicolau Bernoulli.",
+  frase: ["Embora mudada, ressurjo a mesma.", "Frase em latim que ele pediu para o túmulo"],
+  resumo: "Provou que, repetindo muitas vezes, o acaso se acalma. Estudando juros, encontrou o número “e”, e abriu o caminho de uma família inteira de matemáticos, com muita briga entre irmãos.",
+  historia: [
+    ["Contra a vontade do pai", "A família vendia especiarias. O pai o obrigou a estudar filosofia e teologia. Ele obedeceu e se formou, mas, contra a vontade da família, estudou matemática e astronomia. Quando lhe ofereceram um cargo na igreja, recusou."],
+    ["O irmão aluno, o irmão rival", "Ensinou matemática ao irmão mais novo, Johann. Juntos, foram dos primeiros a entender o cálculo de Leibniz. Depois vieram o ciúme e os ataques em público, até romperem de vez em 1697."],
+    ["O livro que ficou na gaveta", "Trabalhou anos em A Arte de Conjecturar, sobre probabilidade, e morreu sem terminar. O livro saiu em 1713, oito anos depois da sua morte."]
+  ],
+  conceitos: [
+    ["A lei dos grandes números", "Poucas moedas enganam. Muitas moedas dizem a verdade: a parte de caras se aproxima da metade. Lance e acompanhe a linha.", "moedas"],
+    ["Juros a cada instante", "Um real rende 100% ao ano e vira 2. Se os juros entram duas vezes, 50% e 50%, vira 2,25. Todo mês, cerca de 2,61. A cada instante, o limite é 2,718… É o número e."],
+    ["A espiral que não muda", "A espiral logarítmica, ampliada ou reduzida, continua igual a si mesma. Ele a achava quase mágica e a quis no próprio túmulo."]
+  ],
+  fatos: [
+    ["fato", "O escultor errou: gravou no túmulo outra espiral, a de Arquimedes."],
+    ["fato", "Usou pela primeira vez, em 1690, a palavra integral com o sentido do cálculo."],
+    ["fato", "O irmão Johann ficou com o cargo dele na universidade e foi depois professor de Euler."],
+    ["lenda", "Que, depois de muitas coroas, a cara “está devendo”. A moeda não tem memória. O que se acalma é a proporção, não a sorte."]
+  ],
+  filosofia: ["O acaso obedece a leis?", "Ninguém prevê a próxima moeda, mas mil moedas são quase previsíveis. Será que com as pessoas também é assim?"],
+  galeria: ["bernoulli3"],
+  videos: [["-wx-ZewYtwk", "A lei dos grandes números", "ProjetoSigma", "12 min"]],
+  cartoes: [["O que diz a lei dos grandes números?", "Repetindo muitas vezes, a frequência se aproxima da probabilidade."], ["De que problema saiu o número e?", "Dos juros compostos calculados a cada instante."], ["Que frase ele quis no túmulo?", "Embora mudada, ressurjo a mesma."]],
+  quiz: [["Saíram cinco coroas seguidas. A chance de cara agora é…", ["maior", "menor", "zero", "a mesma: {1/2}"], 3, "A moeda não lembra o que já saiu."],
+    ["Quem foi aluno e depois rival de Jacob?", ["O irmão Johann", "Leibniz", "Euler", "Newton"], 0, "Romperam em 1697."],
+    ["O número e vale cerca de…", ["1,618", "2,718", "3,141", "1,414"], 1, "É o limite dos juros a cada instante."]],
+  fontes: [MT("Bernoulli_Jacob"), { t: "MacTutor: o número e (em inglês)", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/e/" }]
+},
+{
+  id: "chatelet", nome: "Émilie du Châtelet", chamada: "Deu Newton à França", quem: "Matemática, física e tradutora", povo: "França",
+  nasc: "1706", morte: "1749", local: "Paris", hoje: "França", mapa: [48.8566, 2.3522],
+  capa: "chatelet1", retrato: "Pintura de Maurice Quentin de La Tour.",
+  resumo: "Entrou de roupa de homem num café onde mulheres não podiam discutir ciência. Traduziu e explicou o maior livro de Newton, correndo contra a morte que pressentia.",
+  historia: [
+    ["Latim, esgrima e números", "Os pais lhe deram professores de línguas, esgrima e equitação. Ela gostava mesmo de matemática. Casada aos 18 anos com um militar, que quase sempre estava longe, voltou a estudar depois dos filhos."],
+    ["O café proibido", "Em 1734, foi barrada no Café Gradot, em Paris, onde os matemáticos conversavam. Voltou uma semana depois, vestida de homem. Todos sabiam quem era, e ela foi servida."],
+    ["Uma casa de ciência", "Com o filósofo Voltaire, encheu uma casa de campo de livros e instrumentos. Ela estudou o fogo, escreveu um livro de física e trabalhou até a noite do parto na tradução de Newton. Morreu dias depois, aos 42 anos."]
+  ],
+  conceitos: [
+    ["O dobro da velocidade, quatro vezes o estrago", "Bolas de metal caem no barro mole. Com o dobro da velocidade, o buraco fica quatro vezes mais fundo. Mude a velocidade.", "impacto"],
+    ["A força viva", "Newton media o movimento por massa vezes velocidade. Leibniz defendia a velocidade ao quadrado. Ela tomou o partido de Leibniz nessa questão. Hoje sabemos que as duas medidas são importantes, e a segunda levou à energia."],
+    ["Traduzir é entender", "Ela não só passou os Princípios do latim para o francês: explicou, refez contas na linguagem do cálculo novo e mandou conferir tudo. A obra completa saiu em 1759."]
+  ],
+  fatos: [
+    ["fato", "Foi, por muitos anos, a única tradução completa dos Princípios em francês."],
+    ["fato", "Concorreu em segredo a um prêmio sobre o fogo e só contou a Voltaire depois do resultado. Nenhum dos dois ganhou."],
+    ["fato", "Voltaire disse que o livro dele sobre Newton foi escrito com ela."],
+    ["tradicao", "Que ela mesma repetiu a experiência das bolas no barro. A experiência é do holandês ’s Gravesande. Ela a divulgou e tirou as consequências."]
+  ],
+  filosofia: ["Quantos talentos ficam escondidos?", "Ela escreveu que muitas mulheres não sabem do próprio talento por causa da educação que recebem. Quem, na sua escola, ainda não descobriu o seu?"],
+  galeria: ["chatelet2", "chatelet3", "chatelet4"],
+  videos: [["gIOgO-zTdVs", "Mulheres na Ciência: Émilie du Châtelet", "Núcleo de Pesquisa de Ciências", "13 min"]],
+  cartoes: [["Que obra Émilie du Châtelet traduziu e comentou?", "Os Princípios, de Newton."], ["Se a velocidade dobra, a energia do movimento fica…", "quatro vezes maior."], ["O que ela fez para entrar no Café Gradot?", "Voltou vestida de homem."]],
+  quiz: [["Se a velocidade triplica, a energia do movimento fica…", ["3 vezes maior", "9 vezes maior", "6 vezes maior", "igual"], 1, "3² = 9."],
+    ["De que língua ela traduziu Newton?", ["Do inglês", "Do grego", "Do latim", "Do italiano"], 2, "Os Princípios foram escritos em latim."],
+    ["Quem dividiu com ela a casa de Cirey e os estudos?", ["Voltaire", "Descartes", "Rousseau", "Euler"], 0, "O filósofo Voltaire."]],
+  fontes: [MT("Chatelet"), SEP("emilie-du-chatelet", "Émilie du Châtelet"), { t: "American Physical Society: Émilie du Châtelet (em inglês)", u: "https://aps.org/apsnews/2008/12/emilie-du-chatelet" }]
 }
 ];
 window.EPOCAS = [
   { nome: "Os primeiros", texto: "Escribas e sacerdotes: medir, repartir, construir.", ids: ["ahmes", "baudhayana"] },
   { nome: "Grécia antiga", texto: "Nasce a pergunta “por quê?”, e com ela a demonstração.", ids: ["tales", "pitagoras", "zenao", "hipocrates", "platao", "eudoxo", "aristoteles"] },
   { nome: "O tempo de Alexandria", texto: "A geometria vira ciência organizada e mede a Terra e o céu.", ids: ["euclides", "arquimedes", "eratostenes", "apolonio", "hiparco"] },
-  { nome: "Alexandria romana", texto: "O céu em círculos, os primeiros símbolos, a última mestra.", ids: ["ptolomeu", "diofanto", "hipatia"] },
-  { nome: "China", texto: "Problemas do império e a razão por trás das receitas.", ids: ["liuhui"] },
+  { nome: "Alexandria romana", texto: "O céu em círculos, os primeiros símbolos, a última mestra.", ids: ["herao", "ptolomeu", "diofanto", "papo", "hipatia"] },
+  { nome: "China e Japão", texto: "Problemas do império, o enigma dos restos e um samurai dos números.", ids: ["liuhui", "zu", "qin", "seki"] },
   { nome: "Índia", texto: "O zero, os negativos, o seno e as somas infinitas.", ids: ["aryabhata", "brahmagupta", "bhaskara", "madhava"] },
-  { nome: "Mundo islâmico", texto: "O encontro da Grécia com a Índia: álgebra, luz e poesia.", ids: ["alkhwarizmi", "alhazen", "biruni", "khayyam", "tusi"] },
-  { nome: "Renascimento", texto: "Mercadores, duelos e letras no lugar de números.", ids: ["fibonacci", "cardano", "viete", "napier"] },
-  { nome: "Século XVII", texto: "Coordenadas, acaso, movimento: nasce o cálculo.", ids: ["kepler", "descartes", "fermat", "pascal", "newton", "leibniz"] },
-  { nome: "Século das Luzes", texto: "Escrever tudo com clareza e ensinar a todos.", ids: ["euler", "agnesi", "lagrange"] },
+  { nome: "Mundo islâmico", texto: "O encontro da Grécia com a Índia: álgebra, luz e poesia.", ids: ["alkhwarizmi", "thabit", "alhazen", "biruni", "khayyam", "tusi", "kashi"] },
+  { nome: "Renascimento", texto: "Mercadores, duelos e letras no lugar de números.", ids: ["fibonacci", "pacioli", "tartaglia", "cardano", "nunes", "viete", "napier"] },
+  { nome: "Século XVII", texto: "Coordenadas, acaso, movimento: nasce o cálculo.", ids: ["galileu", "kepler", "descartes", "fermat", "pascal", "huygens", "newton", "leibniz", "bernoulli"] },
+  { nome: "Século das Luzes", texto: "Escrever tudo com clareza e ensinar a todos.", ids: ["chatelet", "euler", "agnesi", "lagrange"] },
   { nome: "Século XIX", texto: "Provar o impossível, curvar o espaço, contar o infinito.", ids: ["fourier", "germain", "gauss", "cauchy", "lobachevsky", "abel", "galois", "boole", "lovelace", "nightingale", "riemann", "cantor", "kovalevskaya", "poincare"] },
   { nome: "Séculos XX e XXI", texto: "Simetria, limites da razão e a máquina que calcula.", ids: ["hilbert", "noether", "ramanujan", "godel", "turing", "mirzakhani"] },
   { nome: "Brasil", texto: "De Souzinha, no tempo do Império, à Medalha Fields.", ids: ["gomesdesouza", "malbatahan", "marialaura", "marilia", "nachbin", "gomide", "manfredo", "elon", "newtondacosta", "ubiratan", "palis", "avila"] }
@@ -2406,7 +2829,50 @@ window.LEGENDAS = {
   manfredo1: "Manfredo do Carmo em 1968.",
   manfredo2: "Manfredo do Carmo em 1979.",
   zero1: "Uma folha do manuscrito de Bakhshali, em casca de bétula. Os pontos marcam o zero.",
-  zero2: "O número 605 na inscrição do Camboja: o ponto do meio é o zero."
+  zero2: "O número 605 na inscrição do Camboja: o ponto do meio é o zero.",
+  herao1: "Herão numa pintura antiga, que o chama de filósofo.",
+  herao2: "A eolípila: o vapor sai pelos bicos e a esfera gira.",
+  herao3: "Livro de Herão sobre autômatos, em italiano, de 1589.",
+  papo1: "A Coleção de Papo em latim, impressa em 1588.",
+  papo2: "A mesma obra, na edição de 1660.",
+  papo3: "Páginas da edição de 1589, com um desenho sobre máquinas.",
+  zu1: "Escultura moderna de Zu Chongzhi.",
+  zu2: "Busto de Zu Chongzhi no antigo observatório de Pequim.",
+  qin1: "O título do Tratado Matemático em Nove Seções, numa edição chinesa.",
+  qin2: "A cidade redonda e a árvore, no livro de Qin.",
+  qin3: "Uma equação de terceiro grau resolvida com varetas de contar.",
+  seki1: "Seki Takakazu, em pintura japonesa.",
+  seki2: "Página do livro de Seki, com os números hoje chamados de Bernoulli.",
+  seki4: "O livro de 1674, com a solução dos quinze problemas.",
+  thabit1: "As Cônicas de Apolônio, em árabe, na tradução de Thabit.",
+  thabit2: "A cratera Thebit, na Lua.",
+  kashi1: "A Chave da Aritmética, em cópia de 1656.",
+  kashi2: "O fim do tratado de Al-Kashi sobre a circunferência.",
+  kashi3: "Outro livro de Al-Kashi, em cópia de 1520.",
+  pacioli1: "Luca Pacioli ensina geometria. À esquerda, um sólido de vidro com água.",
+  pacioli2: "Desenho de Leonardo da Vinci para A Divina Proporção.",
+  pacioli3: "Pacioli numa letra decorada da Suma, de 1494.",
+  tartaglia1: "Niccolò Tartaglia.",
+  tartaglia3: "O Tratado geral de números e medidas, de 1556, com o retrato do autor.",
+  tartaglia4: "Monumento a Tartaglia, em Bréscia.",
+  nunes1: "Pedro Nunes.",
+  nunes2: "Reconstrução moderna do nónio: um quadrante com muitos arcos.",
+  nunes3: "Pedro Nunes no Padrão dos Descobrimentos, em Lisboa.",
+  nunes4: "A arte de navegar, impressa em Coimbra, em 1573.",
+  galileu1: "Galileu Galilei.",
+  galileu2: "Duas lunetas de Galileu, de cerca de 1609 e 1610.",
+  galileu3: "O compasso geométrico e militar de Galileu.",
+  galileu4: "O túmulo de Galileu, em Florença.",
+  huygens1: "Christiaan Huygens.",
+  huygens2: "Um relógio de pêndulo e o livro O Relógio Oscilante.",
+  huygens3: "Saturno e seu anel ao longo da órbita, no livro de 1659.",
+  huygens4: "O telescópio sem tubo de Huygens, em gravura de 1684.",
+  bernoulli1: "Jacob Bernoulli.",
+  bernoulli3: "As obras reunidas de Jacob Bernoulli, de 1744.",
+  chatelet1: "Émilie du Châtelet, com o compasso na mão.",
+  chatelet2: "A casa de Cirey, em gravura antiga.",
+  chatelet3: "No livro de Voltaire, ela é a musa que reflete a luz de Newton.",
+  chatelet4: "O livro de física de Émilie, de 1740."
 };
 
 // Na sala de aula: [ano sugerido, assunto, atividade, resposta]
@@ -2486,6 +2952,22 @@ window.SALA = {
 };
 
 // Histórias de ideias: linha = [quando, texto, pessoa (opcional)]; fig = pessoa de quem se usa a figura
+Object.assign(window.SALA, {
+  herao: ["8º ano", "Raiz quadrada", "Ache √50 sem a tecla de raiz. Comece com o palpite 7, divida 50 por 7 e tire a média entre 7 e o resultado. Eleve a média ao quadrado e confira.", "50 ÷ 7 ≈ 7,143. A média é cerca de 7,071, e 7,071² ≈ 49,999. Um passo já bastou."],
+  papo: ["7º ano", "Ângulos e ladrilhos", "Recorte vários triângulos, quadrados, pentágonos e hexágonos regulares. Quais cobrem a mesa sem deixar buraco? Explique com os ângulos: 60°, 90°, 108° e 120°.", "Triângulo, quadrado e hexágono, porque 60, 90 e 120 dividem 360. O 108 não divide: três pentágonos somam 324° e sobra um vão."],
+  zu: ["7º ano", "Frações e decimais", "Na calculadora, divida 22 por 7 e 355 por 113. Compare com 3,1415927. Quantas casas depois da vírgula cada fração acerta?", "22/7 = 3,142857… acerta duas casas. 355/113 = 3,1415929… acerta seis."],
+  qin: ["6º ano", "Restos e múltiplos", "Tenho menos de 100 balas. De 3 em 3, sobram 2. De 5 em 5, sobram 3. De 7 em 7, sobram 2. Quantas são? Faça listas e cruze.", "23 balas. O próximo número que serve é 128, que já passa de 100."],
+  seki: ["8º ano", "Área do paralelogramo", "No papel quadriculado, marque (0, 0), (3, 1), (4, 3) e (1, 2) e ligue. Ache a área recortando ou contando. Depois calcule 3 × 2 − 1 × 1.", "A área é 5 quadradinhos, igual à conta. É o determinante."],
+  thabit: ["6º ano", "Divisores", "Em duplas, um lista os divisores de 220 e o outro os de 284, sem o próprio número. Somem e comparem os resultados.", "Os de 220 (1, 2, 4, 5, 10, 11, 20, 22, 44, 55, 110) somam 284. Os de 284 (1, 2, 4, 71, 142) somam 220. São amigos."],
+  kashi: ["6º ano", "Decimais e horas", "Um aluno escreveu que 1,5 hora é 1 hora e 50 minutos. Ele acertou? Passe para horas e minutos: 1,5 h; 2,25 h; 0,1 h.", "Não. O 0,5 é meia hora: 1 h 30 min. Depois, 2 h 15 min e 6 min. A vírgula conta décimos, e o relógio conta sessenta avos."],
+  pacioli: ["7º ano", "Inteiros e dinheiro", "A barraca da turma começa com R$ 100. Compra R$ 60 de ingredientes, vende R$ 90 e paga R$ 30 pelas mesas. Faça uma tabela com entradas, saídas e saldo a cada passo.", "Saldos: 100, 40, 130 e 100. As entradas somam 190 e as saídas, 90. A diferença, 100, bate com o saldo final."],
+  tartaglia: ["8º ano", "Equações por tentativa", "Ache o número inteiro: a) x³ + 6x = 20; b) x³ + 2x = 33; c) x³ + 3x = 76. Depois crie um desafio para um colega.", "a) 2, pois 8 + 12 = 20. b) 3, pois 27 + 6 = 33. c) 4, pois 64 + 12 = 76."],
+  nunes: ["7º ano", "Proporção e ângulos", "No nónio, cada arco cobre 90°, mas com um número diferente de partes. Quantos graus indicam a marca 23 do arco de 46 partes e a marca 10 do arco de 75?", "23/46 de 90° = 45°. 10/75 de 90° = 12°."],
+  galileu: ["9º ano", "Função do 2º grau", "Uma bola na rampa anda 30 cm no primeiro segundo, 90 cm no segundo e 150 cm no terceiro. Quanto andou ao todo em 1, 2, 3 e 4 segundos? Ache a fórmula.", "30, 120, 270 e 480 cm. A distância é 30 · t²."],
+  huygens: ["9º ano", "Raiz e proporção", "Faça dois pêndulos com barbante e um peso: um de 25 cm e outro de 1 m. Cronometre 10 idas e voltas de cada um, em balanços pequenos. Compare os comprimentos e os tempos.", "Cerca de 10 s e 20 s. O comprimento é 4 vezes maior e o tempo só dobra: ele cresce com a raiz do comprimento."],
+  bernoulli: ["8º ano", "Probabilidade", "Cada aluno lança uma moeda 20 vezes e anota a porcentagem de caras. Depois somem os resultados da turma toda. Qual número fica mais perto de 50%?", "Quase sempre, o da turma. Com 30 alunos são 600 lançamentos, e a variação costuma ser bem menor que a de cada um."],
+  chatelet: ["9º ano", "Grandezas ao quadrado", "A distância de freada cresce com o quadrado da velocidade. A 40 km/h, um carro freia em 8 m. Quantos metros precisa a 80 km/h? E a 120 km/h?", "A 80 km/h, 4 × 8 = 32 m. A 120 km/h, 9 × 8 = 72 m. Isso sem contar o tempo de reação de quem dirige."]
+});
 window.IDEIAS = [
 {
   id: "zero", sinal: "0", nome: "O zero", chamada: "O nada que virou número",
@@ -2512,8 +2994,10 @@ window.IDEIAS = [
     ["Egito, por volta de 1650 a.C.", "O papiro de Ahmes usa uma regra que equivale a π ≈ 3,16.", "ahmes"],
     ["Siracusa, século III a.C.", "Arquimedes não chuta: prova que o π está entre 3 + {10/71} e 3 + {1/7}.", "arquimedes"],
     ["China, 263", "Liu Hui corta o círculo em polígonos cada vez mais finos e chega a 3,14.", "liuhui"],
-    ["Índia, 499", "Aryabhata dá 3,1416 e avisa que é “aproximadamente”.", "aryabhata"],
+    ["China, século V", "Zu Chongzhi prende o π entre 3,1415926 e 3,1415927 e dá a fração 355/113.", "zu"],
+      ["Índia, 499", "Aryabhata dá 3,1416 e avisa que é “aproximadamente”.", "aryabhata"],
     ["Índia, por volta de 1400", "Madhava descobre uma soma infinita para o π. Não é mais preciso desenhar.", "madhava"],
+      ["Samarcanda, 1424", "Al-Kashi chega a dezesseis casas com um polígono de mais de 805 milhões de lados.", "kashi"],
     ["Londres, 1706", "O galês William Jones usa a letra grega π, inicial de “periferia”. Euler adota o sinal, e ele se espalha.", "euler"],
     ["Berlim, 1761", "Johann Lambert prova que o π não é fração: suas casas não acabam nem se repetem."],
     ["Alemanha, 1882", "Ferdinand von Lindemann prova que ele não é raiz de nenhuma equação com coeficientes inteiros. Resultado: é impossível quadrar o círculo com régua e compasso.", "hipocrates"],
@@ -2550,7 +3034,7 @@ window.IDEIAS = [
     ["Atenas, século IV a.C.", "Aristóteles separa dois infinitos. O potencial, que sempre pode continuar, ele aceita. O pronto e acabado, não.", "aristoteles"],
     ["Alexandria, cerca de 300 a.C.", "Euclides prova que os primos não acabam, com cuidado: há sempre mais do que qualquer quantidade dada.", "euclides"],
     ["Índia, por volta de 1400", "Madhava soma infinitas parcelas e chega a um número finito.", "madhava"],
-    ["Itália, 1638", "Galileu nota que há tantos quadrados perfeitos quanto números, embora pareçam menos. Conclui que “maior” e “menor” não servem para o infinito."],
+    ["Itália, 1638", "Galileu nota que há tantos quadrados perfeitos quanto números, embora pareçam menos. Conclui que “maior” e “menor” não servem para o infinito.", "galileu"],
     ["Paris, 1821", "Cauchy doma as somas infinitas com a ideia de margem de erro.", "cauchy"],
     ["Halle, 1874", "Cantor prova que os números reais são mais numerosos que os naturais. Há mais de um infinito.", "cantor"],
     ["Alemanha, 1925", "Hilbert declara: “Ninguém nos expulsará do paraíso que Cantor criou”.", "hilbert"],

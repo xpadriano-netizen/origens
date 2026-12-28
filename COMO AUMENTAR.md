@@ -8,8 +8,8 @@
 5. Rodar `node montar.js` (atualiza créditos e o uso sem internet). `node montar.js --icones` refaz o ícone.
 6. Testar no tamanho do celular antes de publicar.
 
-Já feitos: 72. Meta: 100. Próxima leva (até 86): Herão, Papo, Zu Chongzhi, Qin Jiushao, Seki, Thabit ibn Qurra, Al-Kashi, Pacioli, Tartaglia, Pedro Nunes, Galileu, Huygens, Jacob Bernoulli, Émilie du Châtelet. Última leva (até 100): Laplace, Hamilton, Weierstrass, Dedekind, Russell, Von Neumann, Kolmogorov, Erdős, Shannon, Katherine Johnson, Mandelbrot, Grothendieck, Julia Robinson, Andrew Wiles.
-A frase da tela inicial que diz “Setenta e duas vidas...” (no `index.html`) precisa mudar junto.
+Já feitos: 86. Meta: 100. Última leva: Laplace, Hamilton, Weierstrass, Dedekind, Russell, Von Neumann, Kolmogorov, Erdős, Shannon, Katherine Johnson, Mandelbrot, Grothendieck, Julia Robinson, Andrew Wiles.
+A frase da tela inicial que diz “Oitenta e seis vidas...” (no `index.html`) precisa mudar junto.
 A ordem das páginas segue sozinha a ordem dos `ids` em `EPOCAS`.
 Rever de tempos em tempos a página de Riemann: em novembro de 2026 foi anunciada uma prova da hipótese, ainda em exame.
 
