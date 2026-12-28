@@ -7,17 +7,17 @@ window.PESSOAS = [
 {
   id: "ahmes", nome: "Ahmes", chamada: "O escriba que assinou a matemática", quem: "Escriba", povo: "Egito",
   nasc: "c. 1680 a.C.", morte: "c. 1620 a.C.", local: "Egito (cidade desconhecida)", hoje: "Egito",
-  datas: "O MacTutor propõe 1680 a 1620 a.C. O Museu Britânico data o papiro em cerca de 1550 a.C.",
+  datas: "O MacTutor propõe 1680 a 1620 a.C. O Museu Britânico data o papiro em cerca de 1550 a.C. Para o texto copiado, o MacTutor dá cerca de 2000 a.C.",
   capa: "ahmes1", retrato: "Não existe retrato de Ahmes. O que sobrou dele é a própria letra, no papiro.",
-  resumo: "Há mais de 3.500 anos, um escriba egípcio copiou um rolo de problemas de matemática e fez algo raro: escreveu o próprio nome. É a pessoa mais antiga ligada à matemática que conhecemos pelo nome.",
+  resumo: "Há mais de 3.500 anos, um escriba egípcio copiou um rolo de problemas de matemática e fez algo raro: escreveu o próprio nome. Costuma ser considerado a pessoa mais antiga ligada à matemática que conhecemos pelo nome.",
   historia: [
-    ["Um nome no papiro", "Tudo o que sabemos sobre Ahmes está no documento que ele escreveu. Ele mesmo avisa que não é o autor: copiava um texto mais antigo, de cerca de 2000 a.C. Era o trabalho de um escriba, um dos poucos que sabiam ler, escrever e calcular num reino que precisava medir terras, dividir pão e encher celeiros."],
+    ["Um nome no papiro", "Tudo o que sabemos sobre Ahmes está no documento que ele escreveu. Ele mesmo avisa que não é o autor: copiava um texto mais antigo, do reinado de Amenemhat III, por volta de 1850 a.C. Era o trabalho de um escriba, um dos poucos que sabiam ler, escrever e calcular num reino que precisava medir terras, dividir pão e encher celeiros."],
     ["De Tebas a Londres", "Em 1858, o escocês Alexander Henry Rhind, que tinha ido ao Egito por motivo de saúde, comprou o rolo. Em 1863 ele chegou ao Museu Britânico, onde está até hoje. Por isso se chama Papiro de Rhind, embora muitos prefiram a homenagem mais justa: Papiro de Ahmes."],
     ["Um livro de problemas", "O papiro traz tabelas de frações e mais de 80 problemas: divisão de pães, volume de celeiros, áreas, progressões. Não há demonstrações nem fórmulas gerais. O leitor aprende pelo exemplo, repetindo o caminho, e confere a resposta no fim. Parece familiar?"]
   ],
   conceitos: [
     ["Multiplicar só dobrando", "Para fazer 41 × 59, o escriba dobrava o 59 (1, 2, 4, 8, 16, 32 vezes) e somava as linhas que formam 41, isto é, 32 + 8 + 1. É a ideia do sistema binário, usada muito antes dos computadores.", "dobras"],
-    ["Frações de numerador 1", "Fora {2/3}, os egípcios escreviam as frações como soma de frações unitárias diferentes. Assim, {2/5} virava {1/3} + {1/15}. O papiro abre com uma tabela pronta para dividir 2 pelos ímpares."],
+    ["Frações de numerador 1", "Fora {2/3} e, mais raramente, {3/4}, os egípcios escreviam as frações como soma de frações unitárias diferentes. Assim, {2/5} virava {1/3} + {1/15}. O papiro abre com uma tabela pronta para dividir 2 pelos ímpares."],
     ["Falsa posição", "Problema 24: uma quantidade somada à sua quarta parte dá 15. Ahmes chuta 4, porque é fácil tirar a quarta parte: 4 + 1 = 5. Como 15 é o triplo de 5, a resposta é o triplo de 4: 12. É a proporcionalidade no lugar da equação."],
     ["Um círculo quase quadrado", "Para a área do círculo, ele tirava {1/9} do diâmetro e elevava o resto ao quadrado. Isso equivale a usar π ≈ {256/81} ≈ 3,16, um erro menor que 1%."]
   ],
@@ -29,11 +29,11 @@ window.PESSOAS = [
   filosofia: ["Saber fazer ou saber por quê?", "O papiro ensina o caminho, mas não explica por que ele funciona. Os gregos, mais tarde, fariam da pergunta “por quê?” o centro da matemática. Na sua aula, quando o exemplo basta e quando é preciso demonstrar?"],
   galeria: ["ahmes2"],
   videos: [["XQojPm2LsAE", "Método da falsa posição (Papiro de Rhind)", "História da Matemática, UFPA", "9 min"]],
-  cartoes: [["Quem é a pessoa mais antiga ligada à matemática que conhecemos pelo nome?", "Ahmes, escriba egípcio que copiou o Papiro de Rhind."], ["Como os egípcios multiplicavam?", "Dobrando um dos números e somando as linhas certas (potências de 2)."], ["O que é a falsa posição?", "Chutar um valor fácil e corrigir a resposta por proporção."]],
+  cartoes: [["Quem costuma ser considerado a pessoa mais antiga ligada à matemática que conhecemos pelo nome?", "Ahmes, escriba egípcio que copiou o Papiro de Rhind."], ["Como os egípcios multiplicavam?", "Dobrando um dos números e somando as linhas certas (potências de 2)."], ["O que é a falsa posição?", "Chutar um valor fácil e corrigir a resposta por proporção."]],
   quiz: [["Por que o documento se chama Papiro de Rhind?", ["Rhind era o escriba", "Rhind o comprou no Egito, em 1858", "Rhind é a cidade onde foi achado", "Rhind o traduziu do grego"], 1, "Alexander Henry Rhind comprou o rolo no Egito. Quem o escreveu foi Ahmes."],
     ["Uma quantidade mais a sua quarta parte dá 15. Que quantidade é essa?", ["10", "11", "12", "13"], 2, "12 + 3 = 15. É o Problema 24 do papiro."],
-    ["Que fração os egípcios usavam mesmo não tendo numerador 1?", ["{2/3}", "{3/4}", "{2/5}", "{5/6}"], 0, "{2/3} era a exceção; as outras viravam somas de frações unitárias."]],
-  fontes: [MT("Ahmes"), { t: "MacTutor: a matemática nos papiros egípcios", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Egyptian_papyri/" }, { t: "Museu Britânico: Papiro de Rhind (EA10057)", u: "https://www.britishmuseum.org/collection/object/Y_EA10057" }]
+    ["Que fração os egípcios usavam mesmo não tendo numerador 1?", ["{2/3}", "{3/5}", "{2/5}", "{5/6}"], 0, "{2/3} era a grande exceção; as outras três viravam somas de frações unitárias."]],
+  fontes: [MT("Ahmes"), { t: "MacTutor: a matemática nos papiros egípcios", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Egyptian_papyri/" }, { t: "Museu Britânico: Papiro de Rhind (EA10057)", u: "https://www.britishmuseum.org/collection/object/Y_EA10057" }, { t: "Wikipédia: Papiro de Rhind (em inglês)", u: "https://en.wikipedia.org/wiki/Rhind_Mathematical_Papyrus" }]
 },
 {
   id: "baudhayana", nome: "Baudhayana", chamada: "A geometria das cordas e dos altares", quem: "Sacerdote e geômetra", povo: "Índia",
@@ -53,7 +53,7 @@ window.PESSOAS = [
     ["Vários valores para π", "Conforme a construção, os círculos dele equivalem a usar π como 3,004, 3,114 ou 3,202. Para um altar, a diferença mal se notava."]
   ],
   fatos: [
-    ["fato", "O texto traz a relação da diagonal do quadrado. Segundo o MacTutor, a versão para qualquer retângulo está em outro Sulbasutra, o de Katyayana."],
+    ["fato", "O texto traz também a versão geral: a diagonal de um retângulo produz, sozinha, as áreas que os dois lados produzem separados. As fontes divergem: o MacTutor só atribui essa versão a outro Sulbasutra, o de Katyayana."],
     ["fato", "Não há demonstrações nos Sulbasutras: as regras são dadas prontas, sem separar as exatas das aproximadas."],
     ["lenda", "Que Baudhayana tenha demonstrado o teorema. O texto o enuncia e o usa, mas não o prova."]
   ],
@@ -64,7 +64,7 @@ window.PESSOAS = [
   quiz: [["Para que servia a geometria dos Sulbasutras?", ["Cobrar impostos", "Construir altares", "Navegar", "Prever eclipses"], 1, "Os altares védicos precisavam de forma e área exatas."],
     ["Um quadrado tem área 9. Qual é a área do quadrado construído sobre a diagonal dele?", ["12", "15", "18", "27"], 2, "É o dobro: 18."],
     ["Qual destes ternos aparece nos Sulbasutras?", ["5, 12, 13", "4, 5, 6", "6, 7, 8", "2, 3, 4"], 0, "5² + 12² = 25 + 144 = 169 = 13²."]],
-  fontes: [MT("Baudhayana"), { t: "MacTutor: os Sulbasutras indianos", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_sulbasutras/" }]
+  fontes: [MT("Baudhayana"), { t: "MacTutor: os Sulbasutras indianos", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_sulbasutras/" }, { t: "Wikipédia (em inglês)", u: "https://en.wikipedia.org/wiki/Baudhayana_sutras" }]
 },
 {
   id: "tales", nome: "Tales de Mileto", chamada: "A primeira pergunta sem mitos", quem: "Filósofo, engenheiro e geômetra", povo: "Grécia",
@@ -427,7 +427,7 @@ window.PESSOAS = [
     ["fato", "É a primeira pessoa de quem temos notícia documentada do uso sistemático da trigonometria."],
     ["fato", "Fez um catálogo com cerca de 850 estrelas, hoje perdido."],
     ["tradicao", "Ter escrito doze livros sobre cordas. O historiador Neugebauer acha o número absurdo."],
-    ["lenda", "Que Ptolomeu tenha apenas copiado o catálogo dele. Estudos mostram uma história bem mais complicada."]
+    ["lenda", "Que Ptolomeu tenha apenas copiado o catálogo dele. É uma discussão antiga, ainda aberta, e a história parece bem mais complicada."]
   ],
   filosofia: ["O que devemos a quem veio antes?", "Hiparco só percebeu a precessão porque alguém, muito antes, teve a paciência de anotar o céu. Há verdades que não cabem numa vida e só aparecem quando gerações somam o que viram. O que estamos anotando para os que virão?"],
   galeria: ["hiparco2"],
@@ -507,7 +507,7 @@ window.PESSOAS = [
   nasc: "c. 370 d.C.", morte: "415 d.C.", local: "Alexandria", hoje: "Alexandria, Egito", mapa: [31.2001, 29.9187],
   datas: "O MacTutor propõe 370. Outros historiadores preferem uma data próxima de 350.",
   capa: "hipatia1", retrato: "Fotografia de Julia Margaret Cameron, do século XIX, com uma modelo no papel de Hipátia. Não existe retrato dela feito em vida.",
-  resumo: "É a primeira mulher de quem sabemos, com segurança, que teve papel importante na matemática. Ensinou filosofia, geometria e astronomia numa cidade em conflito. Foi assassinada por uma multidão, e virou símbolo.",
+  resumo: "É a primeira matemática cuja vida conhecemos razoavelmente bem. Ensinou filosofia, geometria e astronomia numa cidade em conflito. Foi assassinada por uma multidão, e virou símbolo.",
   historia: [
     ["A filha de Téon", "Aprendeu com o pai, o matemático Téon de Alexandria, e trabalhou com ele em edições e comentários dos grandes livros. Por volta do ano 400, liderava a escola platônica da cidade."],
     ["A professora", "Vinha gente de longe para ouvi-la, pagãos e cristãos. Um de seus alunos, Sinésio, tornou-se bispo. As cartas dele sobreviveram e a tratam com enorme admiração. Numa delas, pede conselho para construir instrumentos."],
@@ -520,6 +520,7 @@ window.PESSOAS = [
   ],
   fatos: [
     ["fato", "Foi assassinada em Alexandria, em março de 415."],
+    ["fato", "Não foi a primeira de Alexandria. Antes dela houve Pandrosion, que ensinava matemática e foi criticada por Papo num de seus livros."],
     ["fato", "Nenhuma obra dela sobreviveu com seu nome, e não há prova de descobertas originais."],
     ["tradicao", "Sua beleza, eloquência e modéstia. Os relatos antigos e os romances a transformaram em personagem."],
     ["lenda", "As frases inspiradoras que circulam com seu nome. Nenhum texto dela chegou até nós."],
@@ -532,7 +533,7 @@ window.PESSOAS = [
   quiz: [["Que trabalho Hipátia fez com os clássicos?", ["Queimou-os", "Comentou-os e ajudou a preservá-los", "Traduziu-os para o latim", "Proibiu sua leitura"], 1, "Entre eles, obras de Diofanto e Apolônio."],
     ["Entre quem era a disputa de poder em Alexandria?", ["Cirilo e Orestes", "César e Pompeu", "Platão e Aristóteles", "Téon e Sinésio"], 0, "O bispo e o governador romano."],
     ["O que o astrolábio faz com o céu?", ["Aumenta as estrelas", "Projeta a esfera num disco", "Mede o vento", "Mostra o fundo do mar"], 1, "É uma projeção da esfera num plano."]],
-  fontes: [MT("Hypatia"), { t: "Smithsonian Magazine: Hypatia (em inglês)", u: "https://www.smithsonianmag.com/history/hypatia-ancient-alexandrias-great-female-scholar-10942888/" }]
+  fontes: [MT("Hypatia"), { t: "Smithsonian Magazine: Hypatia (em inglês)", u: "https://www.smithsonianmag.com/history/hypatia-ancient-alexandrias-great-female-scholar-10942888/" }, { t: "MacTutor: Pandrosion (em inglês)", u: "https://mathshistory.st-andrews.ac.uk/Biographies/Pandrosion/" }]
 },
 {
   id: "aryabhata", nome: "Aryabhata", chamada: "Uma obra-prima aos 23 anos", quem: "Matemático e astrônomo", povo: "Índia",
@@ -688,7 +689,7 @@ window.PESSOAS = [
   ],
   filosofia: ["Devemos confiar nos mestres?", "Ele admirava Ptolomeu e escreveu um livro só com dúvidas sobre ele. Duvidar de quem admiramos é falta de respeito ou é a forma mais séria de respeito?"],
   galeria: ["alhazen2", "alhazen3"],
-  videos: [["4Dk2CfO5PAY", "O experimento que mudou como vemos a luz", "Smithsonian Channel", "4 min"]],
+  videos: [["4Dk2CfO5PAY", "O experimento que mudou como vemos a luz (em inglês)", "Smithsonian Channel", "4 min"]],
   cartoes: [["Como enxergamos, segundo Ibn al-Haytham?", "A luz sai dos objetos e entra nos olhos."], ["Por que a imagem na câmara escura é invertida?", "Porque a luz anda em linha reta e os raios se cruzam no furo."], ["O que é um número perfeito?", "O que é igual à soma de seus divisores menores, como 6 = 1 + 2 + 3."]],
   quiz: [["Qual destes números é perfeito?", ["12", "28", "10", "36"], 1, "1 + 2 + 4 + 7 + 14 = 28."],
     ["Que rio ele foi chamado a controlar?", ["Tigre", "Eufrates", "Nilo", "Jordão"], 2, "Ao ver o rio de perto, percebeu que o plano não daria certo."],
@@ -815,7 +816,7 @@ window.PESSOAS = [
   quiz: [["Depois de 13 e 21, qual é o próximo?", ["29", "34", "42", "31"], 1, "13 + 21 = 34."],
     ["Onde Fibonacci aprendeu os novos algarismos?", ["Em Roma", "No norte da África", "Em Paris", "Na China"], 1, "Em Bugia, onde o pai trabalhava."],
     ["Quanto é 1 + 3 + 5 + 7?", ["12", "15", "16", "20"], 2, "Quatro ímpares em ordem: 4² = 16."]],
-  fontes: [MT("Fibonacci")]
+  fontes: [MT("Fibonacci"), { t: "Plus, Universidade de Cambridge: a vida e os números de Fibonacci (em inglês)", u: "https://plus.maths.org/life-and-numbers-fibonacci" }]
 },
 {
   id: "cardano", nome: "Gerolamo Cardano", chamada: "Médico, jogador e quebrador de segredos", quem: "Médico e matemático", povo: "Itália",
@@ -877,7 +878,7 @@ window.PESSOAS = [
   quiz: [["Quais são a soma e o produto das raízes de x² − 7x + 12 = 0?", ["7 e 12", "12 e 7", "−7 e 12", "3 e 4"], 0, "As raízes são 3 e 4."],
     ["Como Filipe II explicou que seu código fora lido?", ["Traição", "Magia", "Sorte", "Erro do carteiro"], 1, "Ele achava o código impossível de quebrar."],
     ["Qual era a profissão de Viète?", ["Advogado", "Médico", "Padre", "Soldado"], 0, "A matemática era para as horas de folga."]],
-  fontes: [MT("Viete")]
+  fontes: [MT("Viete"), { t: "Projeto Galileo, Universidade Rice (em inglês)", u: "https://galileo.library.rice.edu/Catalog/NewFiles/viete.html" }]
 },
 {
   id: "napier", nome: "John Napier", chamada: "Trocou multiplicar por somar", quem: "Proprietário rural e teólogo", povo: "Escócia",
@@ -907,7 +908,7 @@ window.PESSOAS = [
   quiz: [["Se log 2 ≈ 0,30 e log 3 ≈ 0,48, quanto é log 6?", ["0,14", "0,78", "1,44", "0,60"], 1, "6 = 2 × 3, então somamos: 0,30 + 0,48."],
     ["O que eram os “ossos de Napier”?", ["Um jogo", "Varetas para multiplicar", "Fósseis", "Armas"], 1, "Traziam a tabuada escrita."],
     ["Por que o criado culpado foi descoberto?", ["Fugiu", "Confessou", "Tinha as mãos limpas", "O galo cantou"], 2, "Só ele teve medo de tocar no galo."]],
-  fontes: [MT("Napier")]
+  fontes: [MT("Napier"), { t: "Linda Hall Library (em inglês)", u: "https://www.lindahall.org/about/news/scientist-of-the-day/john-napier/" }, { t: "Projeto Galileo, Universidade Rice (em inglês)", u: "https://galileo.library.rice.edu/Catalog/NewFiles/napier.html" }]
 },
 {
   id: "descartes", nome: "René Descartes", chamada: "Juntou a álgebra e a geometria", quem: "Filósofo e matemático", povo: "França",
@@ -996,7 +997,7 @@ window.PESSOAS = [
   ],
   filosofia: ["A aposta de Pascal", "Sem saber se Deus existe, ele propôs pensar como num jogo: o que se ganha e o que se perde em cada escolha. Dá para decidir uma fé com um cálculo? O que essa conta deixa de fora?"],
   galeria: ["pascal2", "pascal3"],
-  videos: [["XMriWTvPXHI", "Os segredos matemáticos do triângulo de Pascal", "TED-Ed", "5 min"]],
+  videos: [["XMriWTvPXHI", "Os segredos matemáticos do triângulo de Pascal (inglês, com legendas)", "TED-Ed", "5 min"]],
   cartoes: [["Como se forma o triângulo de Pascal?", "Cada número é a soma dos dois que estão acima dele."], ["O que Pascal e Fermat criaram em 1654?", "As bases do cálculo de probabilidades."], ["Quanto somam os números da linha n do triângulo (começando em 0)?", "2ⁿ."]],
   quiz: [["Qual é a linha seguinte a 1, 3, 3, 1?", ["1, 4, 4, 1", "1, 4, 6, 4, 1", "1, 5, 5, 1", "1, 3, 6, 3, 1"], 1, "1 + 3 = 4 e 3 + 3 = 6."],
     ["Para que ele fez a máquina de calcular?", ["Para vender ao rei", "Para ajudar o pai", "Para a escola", "Para jogar"], 1, "O pai era cobrador de impostos."],
@@ -1090,7 +1091,7 @@ window.PESSOAS = [
   ],
   filosofia: ["O que se ganha ao jogar fora?", "Nas pontes, Euler ignorou distâncias, ruas e casas. Sobraram pontos e linhas, e a resposta apareceu. O que é preciso esquecer para enxergar o essencial?"],
   galeria: ["euler2", "euler3"],
-  videos: [["nZwSo4vfw6c", "Como as pontes de Königsberg mudaram a matemática", "TED-Ed", "5 min"]],
+  videos: [["nZwSo4vfw6c", "Como as pontes de Königsberg mudaram a matemática (inglês, com legendas)", "TED-Ed", "5 min"]],
   cartoes: [["Qual é a relação de Euler para poliedros?", "V − A + F = 2."], ["Quando dá para percorrer todas as pontes sem repetir?", "Quando há zero ou dois lugares com número ímpar de pontes."], ["Quanto é 1 + 1/4 + 1/9 + 1/16 + …?", "π²/6."]],
   quiz: [["Um poliedro tem 6 vértices e 12 arestas. Quantas faces?", ["6", "8", "10", "4"], 1, "6 − 12 + F = 2, então F = 8: é o octaedro."],
     ["Por que as sete pontes não têm solução?", ["São compridas demais", "Os quatro lugares têm número ímpar de pontes", "Falta uma ponte de volta", "O rio é largo"], 1, "Só pode haver zero ou dois lugares ímpares."],
@@ -1156,7 +1157,7 @@ window.PESSOAS = [
   quiz: [["Qual destes é primo de Germain?", ["7", "11", "13", "17"], 1, "2 × 11 + 1 = 23, que é primo."],
     ["Quem inspirou Sophie a estudar matemática?", ["Hipátia", "A história de Arquimedes", "Seu professor", "Napoleão"], 1, "Leu sobre ele na biblioteca do pai."],
     ["Onde a areia se junta na placa que vibra?", ["Onde vibra mais", "Onde fica parado", "Sempre no centro", "Nas bordas apenas"], 1, "São as linhas nodais."]],
-  fontes: [MT("Germain")]
+  fontes: [MT("Germain"), { t: "Linda Hall Library (em inglês)", u: "https://www.lindahall.org/about/news/scientist-of-the-day/sophie-germain/" }, { t: "Agnes Scott College: biografias de mulheres matemáticas (em inglês)", u: "https://mathwomen.agnesscott.org/women/germain.htm" }]
 },
 {
   id: "gauss", nome: "Carl Friedrich Gauss", chamada: "O príncipe dos matemáticos", quem: "Matemático e astrônomo", povo: "Alemanha",
@@ -1187,7 +1188,7 @@ window.PESSOAS = [
   quiz: [["Quanto é 1 + 2 + … + 20?", ["200", "210", "220", "400"], 1, "10 pares de 21."],
     ["Qual polígono regular não pode ser feito com régua e compasso?", ["5 lados", "6 lados", "7 lados", "8 lados"], 2, "7 não é um dos primos especiais."],
     ["São 9 horas. Que horas o relógio de 12 marca 20 horas depois?", ["5", "8", "17", "3"], 0, "29 deixa resto 5 na divisão por 12."]],
-  fontes: [MT("Gauss")]
+  fontes: [MT("Gauss"), { t: "Linda Hall Library (em inglês)", u: "https://www.lindahall.org/about/news/scientist-of-the-day/carl-friedrich-gauss/" }]
 },
 {
   id: "lobachevsky", nome: "Nikolai Lobachevsky", chamada: "Ousou mudar o espaço", quem: "Matemático", povo: "Rússia",
@@ -1212,7 +1213,7 @@ window.PESSOAS = [
   ],
   filosofia: ["O óbvio pode estar errado?", "Que só exista uma paralela parecia evidente a todos. O que você considera tão óbvio que nunca pensou em testar?"],
   galeria: ["lobachevsky2"],
-  videos: [["LPET_HhN0VM", "O intrigante postulado das paralelas", "TED-Ed", "4 min"], ["i5goUkT1irw", "A história da geometria não euclidiana", "Extra History", "8 min"]],
+  videos: [["LPET_HhN0VM", "O intrigante postulado das paralelas (inglês, com legendas)", "TED-Ed", "4 min"], ["i5goUkT1irw", "A história da geometria não euclidiana (em inglês)", "Extra History", "8 min"]],
   cartoes: [["O que Lobachevsky fez com o quinto postulado?", "Trocou-o pelo contrário e construiu uma geometria sem contradições."], ["Quanto somam os ângulos de um triângulo na geometria dele?", "Menos de 180°."], ["Quem publicou a mesma ideia em 1832?", "János Bolyai."]],
   quiz: [["Na geometria de Lobachevsky, quantas paralelas passam por um ponto fora da reta?", ["Nenhuma", "Uma", "Duas", "Infinitas"], 3, "Todas as que não encontram a reta."],
     ["Quanto maior o triângulo, nessa geometria, a soma dos ângulos…", ["aumenta", "diminui", "fica em 180°", "vira 360°"], 1, "Mova o controle da figura para ver."],
@@ -1248,7 +1249,7 @@ window.PESSOAS = [
   quiz: [["Até que grau existe fórmula geral com raízes?", ["2", "3", "4", "5"], 2, "Ferrari resolveu o 4; Abel provou que no 5 não há."],
     ["Qual operação não é comutativa?", ["Soma", "Multiplicação de números", "Subtração", "Nenhuma"], 2, "5 − 3 é diferente de 3 − 5."],
     ["Por que a primeira prova saiu tão curta?", ["Preguiça", "Para economizar na impressão", "Exigência de Gauss", "Era um resumo de aula"], 1, "Ele mesmo pagou as seis páginas."]],
-  fontes: [MT("Abel")]
+  fontes: [MT("Abel"), { t: "Prêmio Abel: Niels Henrik Abel (em inglês)", u: "https://abelprize.no/page/about-niels-henrik-abel" }]
 },
 {
   id: "galois", nome: "Évariste Galois", chamada: "Uma teoria antes dos 21", quem: "Matemático", povo: "França",
@@ -1310,7 +1311,7 @@ window.PESSOAS = [
   quiz: [["Quem era o pai de Ada?", ["Babbage", "O poeta Byron", "De Morgan", "Newton"], 1, "Ela não teve lembrança dele."],
     ["O que Ada viu de novo na máquina?", ["Que era barata", "Que poderia lidar com mais do que números", "Que voaria", "Que pensaria sozinha"], 1, "Música, por exemplo, se fosse codificada."],
     ["Uma máquina soma 1, depois 2, depois 3, guardando o total. Quanto ela guarda no fim?", ["3", "5", "6", "123"], 2, "1 + 2 + 3 = 6."]],
-  fontes: [MT("Lovelace")]
+  fontes: [MT("Lovelace"), { t: "Computer History Museum: Ada Lovelace (em inglês)", u: "https://www.computerhistory.org/babbage/adalovelace/" }, { t: "Agnes Scott College: biografias de mulheres matemáticas (em inglês)", u: "https://mathwomen.agnesscott.org/women/love.htm" }]
 },
 {
   id: "riemann", nome: "Bernhard Riemann", chamada: "Curvou o espaço e ouviu os primos", quem: "Matemático", povo: "Alemanha",
@@ -1366,7 +1367,7 @@ window.PESSOAS = [
   ],
   filosofia: ["O infinito existe?", "Aristóteles aceitava só o infinito que nunca termina, não o infinito pronto. Cantor tratou o infinito como coisa acabada, que se mede e compara. Descobriu algo real ou inventou um belo jogo?"],
   galeria: ["cantor2", "cantor3"],
-  videos: [["3WtX6QMREtE", "Como um hotel infinito ficou sem espaço", "Veritasium em Português", "7 min"]],
+  videos: [["YXt8QzTNLcw", "Os infinitos de Cantor", "M3 Matemática Multimídia", "14 min"]],
   cartoes: [["O que Cantor provou sobre os números reais?", "Que não podem ser postos em lista: são um infinito maior que o dos naturais."], ["Há mais naturais do que pares?", "Não. Dá para fazer pares um a um, sem sobra."], ["O que é a hipótese do contínuo?", "Que não há infinito entre o dos naturais e o dos reais."]],
   quiz: [["Qual conjunto é “maior” que o dos naturais?", ["Pares", "Inteiros", "Frações", "Reais"], 3, "Os três primeiros podem ser listados."],
     ["No emparelhamento n com 2n, qual é o par do 7?", ["7", "9", "14", "49"], 2, "2 × 7."],
@@ -1402,7 +1403,7 @@ window.PESSOAS = [
   quiz: [["Por que ela fez um casamento de fachada?", ["Por dinheiro", "Para poder estudar fora", "Por ordem do rei", "Para ser atriz"], 1, "Sem isso, não conseguiria sair da Rússia."],
     ["Em que país ela foi professora universitária?", ["Rússia", "França", "Suécia", "Itália"], 2, "Em Estocolmo."],
     ["Além de matemática, ela foi…", ["pintora", "escritora", "médica", "cantora"], 1, "Publicou memórias e ficção."]],
-  fontes: [MT("Kovalevskaya")]
+  fontes: [MT("Kovalevskaya"), { t: "Agnes Scott College: biografias de mulheres matemáticas (em inglês)", u: "https://mathwomen.agnesscott.org/women/kova.htm" }]
 },
 {
   id: "hilbert", nome: "David Hilbert", chamada: "Escreveu a lista do século", quem: "Matemático", povo: "Alemanha",
@@ -1428,7 +1429,7 @@ window.PESSOAS = [
   ],
   filosofia: ["Toda pergunta tem resposta?", "Hilbert dizia que na matemática não há “ignorabimus”, um “nunca saberemos”. Em 1930, na mesma cidade e um dia antes desse discurso, o jovem Gödel havia anunciado algo que abalaria essa esperança."],
   galeria: ["hilbert3", "hilbert2"],
-  videos: [["Uj3_KqkI9Zo", "O paradoxo do hotel infinito", "TED-Ed", "6 min"]],
+  videos: [["Uj3_KqkI9Zo", "O paradoxo do hotel infinito (inglês, com legendas)", "TED-Ed", "6 min"]],
   cartoes: [["O que Hilbert apresentou em Paris, em 1900?", "Uma lista de problemas para o século, 23 na versão publicada."], ["Como receber mais um no hotel infinito cheio?", "Cada hóspede passa do quarto n para o n + 1."], ["Que frase está no túmulo dele?", "“Precisamos saber. Saberemos.”"]],
   quiz: [["Chega um ônibus com infinitos passageiros. Para onde vai o hóspede do quarto n?", ["n + 1", "2n", "n²", "Para a rua"], 1, "Assim os quartos ímpares ficam livres."],
     ["Quantos problemas tem a lista publicada?", ["7", "10", "23", "100"], 2, "Em Paris, ele teve tempo de falar de dez."],
@@ -1464,7 +1465,7 @@ window.PESSOAS = [
   quiz: [["Se as leis não dependem do lugar, o que se conserva?", ["A massa", "O movimento linear", "A cor", "A temperatura"], 1, "É a chamada quantidade de movimento."],
     ["No pêndulo, onde a energia de movimento é maior?", ["No ponto mais alto", "No ponto mais baixo", "É sempre igual", "Nos dois extremos"], 1, "Embaixo, ele passa mais rápido."],
     ["Por que ela foi demitida em 1933?", ["Por faltas", "Por ser judia, sob o nazismo", "Por aposentadoria", "Por escolha própria"], 1, "Muitos colegas tiveram o mesmo destino."]],
-  fontes: [MT("Noether_Emmy")]
+  fontes: [MT("Noether_Emmy"), { t: "Linda Hall Library (em inglês)", u: "https://www.lindahall.org/about/news/scientist-of-the-day/emmy-noether/" }, { t: "Agnes Scott College: biografias de mulheres matemáticas (em inglês)", u: "https://mathwomen.agnesscott.org/women/noether.htm" }]
 },
 {
   id: "ramanujan", nome: "Srinivasa Ramanujan", chamada: "O homem que sonhava fórmulas", quem: "Matemático", povo: "Índia",
@@ -1495,7 +1496,7 @@ window.PESSOAS = [
   quiz: [["Quantas partições tem o número 5?", ["5", "6", "7", "8"], 2, "5, 4+1, 3+2, 3+1+1, 2+2+1, 2+1+1+1 e 1+1+1+1+1."],
     ["Quanto é 9³ + 10³?", ["1.729", "1.927", "1.900", "2.710"], 0, "729 + 1.000."],
     ["Onde ele trabalhava quando escreveu a Hardy?", ["Num templo", "No porto de Madras", "Numa escola", "No correio"], 1, "Era escriturário nas contas do porto."]],
-  fontes: [MT("Ramanujan")]
+  fontes: [MT("Ramanujan"), { t: "Linda Hall Library (em inglês)", u: "https://www.lindahall.org/about/news/scientist-of-the-day/srinivasa-ramanujan/" }]
 },
 {
   id: "godel", nome: "Kurt Gödel", chamada: "Achou os limites da prova", quem: "Lógico e matemático", povo: "Áustria",
@@ -1520,7 +1521,7 @@ window.PESSOAS = [
   ],
   filosofia: ["Verdadeiro é o mesmo que provado?", "Gödel separou as duas coisas: há verdades que certas regras não provam. Isso prova que a mente supera a máquina? Ele pensava que talvez sim. Muitos discordam."],
   galeria: ["godel2"],
-  videos: [["I4pQbo5MQOs", "O paradoxo no coração da matemática", "TED-Ed", "5 min"]],
+  videos: [["I4pQbo5MQOs", "O paradoxo no coração da matemática (inglês, com legendas)", "TED-Ed", "5 min"]],
   cartoes: [["O que diz o primeiro teorema de Gödel?", "Num sistema coerente que contenha a aritmética, há afirmações que não se provam nem se refutam."], ["Que esperança de Hilbert ele abalou?", "Provar, com as próprias regras, que a matemática não se contradiz."], ["Quem era seu grande amigo em Princeton?", "Albert Einstein."]],
   quiz: [["Se a frase “não posso ser provada” fosse falsa, ela…", ["poderia ser provada", "seria um número", "desapareceria", "seria uma pergunta"], 0, "E teríamos provado algo falso: contradição."],
     ["O teorema de Gödel vale para…", ["qualquer assunto", "sistemas coerentes que contêm a aritmética", "só a geometria", "a política"], 1, "É comum citá-lo fora de contexto."],
@@ -1587,7 +1588,7 @@ window.PESSOAS = [
   quiz: [["Com que idade Souzinha defendeu a tese?", ["15", "19", "25", "35"], 1, "Nasceu em 1829 e defendeu em 1848."],
     ["Como Netuno foi encontrado?", ["Por acaso", "Pelos desvios de Urano", "Por um eclipse", "Por uma sonda"], 1, "Os cálculos disseram para onde apontar o telescópio."],
     ["Além de matemático, ele foi…", ["pintor", "deputado", "marinheiro", "padre"], 1, "Eleito pelo Maranhão."]],
-  fontes: [MT("Souza_Gomes")]
+  fontes: [MT("Souza_Gomes"), { t: "Wikipédia", u: "https://pt.wikipedia.org/wiki/Joaquim_Gomes_de_Sousa" }]
 },
 {
   id: "malbatahan", nome: "Malba Tahan", chamada: "O árabe que nasceu no Rio", quem: "Professor e escritor", povo: "Brasil",
@@ -1617,7 +1618,7 @@ window.PESSOAS = [
   quiz: [["Quanto é {1/2} + {1/3} + {1/9}?", ["1", "{17/18}", "{3/14}", "{19/18}"], 1, "Com denominador 18: 9 + 6 + 2 = 17."],
     ["Em que escola do Rio ele foi aluno e professor?", ["IMPA", "Colégio Pedro II", "Colégio Naval", "UERJ"], 1, "Entrou como aluno em 1909."],
     ["Que bicho ele criava em criança?", ["Gatos", "Sapos", "Camelos", "Pombos"], 1, "E lhes dava aula."]],
-  fontes: [MT("Souza")]
+  fontes: [MT("Souza"), { t: "Wikipédia", u: "https://pt.wikipedia.org/wiki/J%C3%BAlio_C%C3%A9sar_de_Melo_e_Sousa" }]
 },
 {
   id: "marialaura", nome: "Maria Laura Leite Lopes", chamada: "Ensinou o Brasil a ensinar", quem: "Matemática e educadora", povo: "Brasil",
@@ -1707,7 +1708,7 @@ window.PESSOAS = [
   quiz: [["Quando o grau do polinômio aumenta, na figura, o erro…", ["cresce", "diminui", "fica igual", "vira zero de repente"], 1, "Chega perto, sem coincidir no bico."],
     ["Em que cidade Nachbin nasceu?", ["Recife", "Rio de Janeiro", "Maceió", "Curitiba"], 0, "Como tantos matemáticos nordestinos desta lista."],
     ["Qual número fica mais perto de {1/3}?", ["0,3", "0,33", "0,333", "0,4"], 2, "Cada casa a mais reduz o erro dez vezes."]],
-  fontes: [MT("Nachbin")]
+  fontes: [MT("Nachbin"), { t: "IMPA: a trajetória de Leopoldo Nachbin", u: "https://impa.br/notices/leopoldo-nachbin-teve-trajetoria-marcada-por-ineditismos/" }]
 },
 {
   id: "elon", nome: "Elon Lages Lima", chamada: "O professor dos professores", quem: "Matemático e autor", povo: "Brasil",
@@ -1737,7 +1738,7 @@ window.PESSOAS = [
   quiz: [["Quantas faces tem a faixa de Möbius?", ["1", "2", "3", "4"], 0, "Pinte sem tirar o pincel: a faixa toda fica pintada."],
     ["Que prêmio de livros Elon ganhou duas vezes?", ["Nobel", "Jabuti", "Fields", "Camões"], 1, "Prêmio da Câmara Brasileira do Livro."],
     ["Quantas voltas a formiga dá para voltar ao mesmo ponto, do mesmo lado?", ["Meia", "Uma", "Duas", "Nunca volta"], 2, "Na primeira volta, ela chega ao lado de trás."]],
-  fontes: [MT("Lima")]
+  fontes: [MT("Lima"), { t: "Academia Brasileira de Ciências", u: "https://www.abc.org.br/membros/elon-lages-lima/" }]
 },
 {
   id: "newtondacosta", nome: "Newton da Costa", chamada: "Domou a contradição", quem: "Lógico, matemático e filósofo", povo: "Brasil",
@@ -1829,7 +1830,7 @@ window.PESSOAS = [
   quiz: [["No caos matemático, há sorteio?", ["Sim, sempre", "Não: a regra é fixa", "Só no início", "Depende do dia"], 1, "O que falta é precisão, não regra."],
     ["Uma regra manda dobrar. Começando em 3, quanto dá depois de 4 passos?", ["12", "24", "48", "81"], 2, "3, 6, 12, 24, 48."],
     ["Quem orientou Palis no doutorado?", ["Einstein", "Stephen Smale", "Hilbert", "Nachbin"], 1, "Na Universidade da Califórnia."]],
-  fontes: [MT("Palis")]
+  fontes: [MT("Palis"), { t: "Academia Brasileira de Ciências", u: "https://www.abc.org.br/membros/jacob-palis-junior/" }, { t: "Fundação Balzan (em inglês)", u: "https://www.balzan.org/en/prizewinners/jacob-palis" }]
 },
 {
   id: "avila", nome: "Artur Avila", chamada: "A primeira Medalha Fields do Brasil", quem: "Matemático", povo: "Brasil",
@@ -1884,7 +1885,7 @@ window.PESSOAS = [
   ],
   filosofia: ["Dá para entender o outro sem julgar?", "Ele estudou a Índia, terra de outra fé, lendo os livros na língua deles. O que muda quando ouvimos alguém antes de discordar?"],
   galeria: ["biruni2"],
-  videos: [["bXrxmzl2674", "Ele mediu a Terra de uma única colina", "Dr. Bataineh", "4 min"]],
+  videos: [["bXrxmzl2674", "Ele mediu a Terra de uma única colina (em inglês)", "Dr. Bataineh", "4 min"]],
   cartoes: [["Como Al-Biruni mediu o raio da Terra?", "Pela altura de um morro e pelo ângulo em que o horizonte afunda."], ["Como comparou a longitude de duas cidades?", "Com o mesmo eclipse da Lua, observado nas duas."], ["Que língua aprendeu para estudar a Índia?", "O sânscrito."]],
   quiz: [["Quanto mais alto se sobe, o horizonte…", ["sobe", "afunda mais", "some", "não muda"], 1, "O ângulo de depressão aumenta com a altura."],
     ["O que ele fazia com medidas que descartava?", ["Escondia", "Mostrava também", "Trocava", "Queimava"], 1, "Isso o diferencia de Ptolomeu."],
@@ -1919,7 +1920,7 @@ window.PESSOAS = [
   quiz: [["No par de Tusi, o ponto da borda descreve…", ["um círculo", "um segmento de reta", "uma espiral", "um quadrado"], 1, "Dois giros somados viram vai e vem."],
     ["O círculo de fora é quantas vezes maior?", ["Uma e meia", "Duas", "Três", "Quatro"], 1, "O raio de fora é o dobro."],
     ["Antes dele, a trigonometria servia sobretudo à…", ["música", "astronomia", "medicina", "pintura"], 1, "Ele a tratou como assunto próprio."]],
-  fontes: [MT("Al-Tusi_Nasir")]
+  fontes: [MT("Al-Tusi_Nasir"), { t: "Linda Hall Library (em inglês)", u: "https://www.lindahall.org/about/news/scientist-of-the-day/nasir-al-din-al-tusi/" }]
 },
 {
   id: "kepler", nome: "Johannes Kepler", chamada: "Achou a forma do caminho dos planetas", quem: "Matemático e astrônomo", povo: "Alemanha",
@@ -1981,7 +1982,7 @@ window.PESSOAS = [
   quiz: [["Quantos quadrados são precisos para formar 7?", ["2", "3", "4", "5"], 2, "7 = 4 + 1 + 1 + 1."],
     ["Quem o protegeu durante o Terror?", ["Napoleão", "Lavoisier", "Euler", "Robespierre"], 1, "O químico intercedeu por ele, e morreu em 1794."],
     ["Quem ele substituiu em Berlim?", ["Newton", "Euler", "Gauss", "Pascal"], 1, "Em 1766, quando Euler voltou à Rússia."]],
-  fontes: [MT("Lagrange")]
+  fontes: [MT("Lagrange"), { t: "Linda Hall Library (em inglês)", u: "https://www.lindahall.org/about/news/scientist-of-the-day/joseph-louis-lagrange/" }]
 },
 {
   id: "fourier", nome: "Joseph Fourier", chamada: "Desmontou tudo em ondas", quem: "Matemático e físico", povo: "França",
@@ -2012,7 +2013,7 @@ window.PESSOAS = [
   quiz: [["Quanto mais ondas somamos, a figura fica…", ["mais longe da forma", "mais perto da forma", "igual", "vazia"], 1, "Cada onda corrige um pouco."],
     ["Para que país foi com Napoleão?", ["Rússia", "Egito", "Espanha", "Brasil"], 1, "Em 1798."],
     ["Qual era a profissão do pai?", ["Médico", "Alfaiate", "Juiz", "Soldado"], 1, "Ele perdeu os pais ainda criança."]],
-  fontes: [MT("Fourier")]
+  fontes: [MT("Fourier"), { t: "Linda Hall Library (em inglês)", u: "https://www.lindahall.org/about/news/scientist-of-the-day/joseph-fourier/" }]
 },
 {
   id: "cauchy", nome: "Augustin-Louis Cauchy", chamada: "Ensinou o cálculo a não confiar no olho", quem: "Matemático e engenheiro", povo: "França",
@@ -2042,7 +2043,7 @@ window.PESSOAS = [
   quiz: [["1/2 + 1/4 + 1/8 + … se aproxima de…", ["1/2", "1", "2", "infinito"], 1, "Falta sempre metade do que faltava."],
     ["1 + 1/2 + 1/3 + 1/4 + … se aproxima de…", ["1", "2", "3", "nenhum número"], 3, "Ela passa de qualquer valor, bem devagar."],
     ["Por que ele perdeu os cargos em 1830?", ["Errou contas", "Não jurou lealdade ao rei", "Adoeceu", "Brigou com Abel"], 1, "Era fiel ao rei deposto."]],
-  fontes: [MT("Cauchy")]
+  fontes: [MT("Cauchy"), { t: "Wikipédia (em inglês)", u: "https://en.wikipedia.org/wiki/Augustin-Louis_Cauchy" }]
 },
 {
   id: "boole", nome: "George Boole", chamada: "Fez contas com o pensamento", quem: "Matemático e professor", povo: "Inglaterra",
@@ -2102,7 +2103,7 @@ window.PESSOAS = [
   quiz: [["Em janeiro de 1855, a maioria morreu de…", ["ferimentos", "doenças", "fome", "frio"], 1, "Foram 2.761 mortes por doença contra 83 por ferimentos."],
     ["Se o raio triplica, a área fica…", ["3 vezes maior", "6 vezes maior", "9 vezes maior", "igual"], 2, "3² = 9."],
     ["Ela foi a primeira mulher na Sociedade Real de…", ["Música", "Estatística", "Química", "Navegação"], 1, "Em 1858."]],
-  fontes: [MT("Nightingale")]
+  fontes: [MT("Nightingale"), { t: "Museu Florence Nightingale, Londres (em inglês)", u: "https://www.florence-nightingale.co.uk/about-florence-nightingale/" }, { t: "Agnes Scott College: biografias de mulheres matemáticas (em inglês)", u: "https://mathwomen.agnesscott.org/women/nitegale.htm" }]
 },
 {
   id: "poincare", nome: "Henri Poincaré", chamada: "O último que soube um pouco de tudo", quem: "Matemático, físico e filósofo", povo: "França",
@@ -2164,7 +2165,7 @@ window.PESSOAS = [
   quiz: [["O que Maryam queria ser quando criança?", ["Médica", "Escritora", "Piloto", "Pintora"], 1, "Ela adorava livros e inventava histórias."],
     ["Quantos ouros ganhou na olimpíada internacional?", ["Nenhum", "1", "2", "3"], 2, "Em 1994 e em 1995."],
     ["Ela dizia que pensava…", ["depressa", "devagar", "só à noite", "em voz alta"], 1, "E chegou aonde quase ninguém chegou."]],
-  fontes: [MT("Mirzakhani")]
+  fontes: [MT("Mirzakhani"), { t: "Clay Mathematics Institute (em inglês)", u: "https://www.claymath.org/people/maryam-mirzakhani/" }, { t: "Agnes Scott College: biografias de mulheres matemáticas (em inglês)", u: "https://mathwomen.agnesscott.org/women/mirzakhani.htm" }]
 },
 {
   id: "gomide", nome: "Elza Furtado Gomide", chamada: "A sala dela estava sempre aberta", quem: "Matemática e professora", povo: "Brasil",
@@ -2194,7 +2195,7 @@ window.PESSOAS = [
   quiz: [["Que mudança ela defendeu no curso?", ["Tirar as provas", "Cálculo antes de análise", "Só geometria", "Aulas em francês"], 1, "Primeiro a ideia, depois a justificativa."],
     ["Com retângulos mais finos, o erro da área…", ["aumenta", "diminui", "não muda", "vira negativo"], 1, "Sobra cada vez menos espaço."],
     ["Em que rio ela nadava?", ["Tietê", "Pinheiros", "Paraíba", "Amazonas"], 1, "Todos os dias, dos 5 aos 12 anos."]],
-  fontes: [MT("Gomide")]
+  fontes: [MT("Gomide"), { t: "Wikipédia", u: "https://pt.wikipedia.org/wiki/Elza_Furtado_Gomide" }]
 },
 {
   id: "manfredo", nome: "Manfredo do Carmo", chamada: "Ensinou o mundo a medir curvas", quem: "Matemático e autor", povo: "Brasil",
@@ -2224,7 +2225,7 @@ window.PESSOAS = [
   quiz: [["Qual círculo tem maior curvatura?", ["O de raio 10", "O de raio 5", "O de raio 1", "Todos iguais"], 2, "Quanto menor o raio, mais a curva dobra."],
     ["Se os aros se afastam demais, a película…", ["engrossa", "arrebenta", "endurece", "cresce"], 1, "Deixa de existir a forma que liga os dois."],
     ["Antes da matemática, ele se formou em…", ["Medicina", "Engenharia civil", "Direito", "Música"], 1, "Em Recife, em 1951."]],
-  fontes: [{ t: "IMPA: obituário de Manfredo do Carmo", u: "https://impa.br/notices/corpo-do-matematico-manfredo-do-carmo-e-enterrado-no-rio/" }, { t: "Departamento de Matemática da UnB: nota sobre Manfredo do Carmo", u: "https://mat.unb.br/index.php/outras-noticias/266-nota-do-mat-unb-falecimento-do-professor-manfredo-perdigao-do-carmo" }]
+  fontes: [{ t: "IMPA: obituário de Manfredo do Carmo", u: "https://impa.br/notices/corpo-do-matematico-manfredo-do-carmo-e-enterrado-no-rio/" }, { t: "Departamento de Matemática da UnB: nota sobre Manfredo do Carmo", u: "https://mat.unb.br/index.php/outras-noticias/266-nota-do-mat-unb-falecimento-do-professor-manfredo-perdigao-do-carmo" }, { t: "Wikipédia", u: "https://pt.wikipedia.org/wiki/Manfredo_do_Carmo" }]
 },
 {
   id: "herao", nome: "Herão de Alexandria", chamada: "Ensinava com brinquedos a vapor", quem: "Engenheiro e geômetra", povo: "Mundo grego",
@@ -2232,7 +2233,7 @@ window.PESSOAS = [
   capa: "herao1", retrato: "Pintura feita séculos depois: não há retrato em vida.",
   resumo: "Mediu triângulos só pelos lados, tirou raízes com a média e descreveu mais de cem máquinas. Seus brinquedos a água, ar e vapor eram, talvez, o jeito dele de dar aula.",
   historia: [
-    ["Uma data no céu", "Durante muito tempo, ninguém sabia em que século ele viveu. Em 1938, um historiador notou que Herão descrevia um eclipse da Lua. Era o de 13 de março do ano 62."],
+    ["Uma data no céu", "Durante muito tempo, ninguém sabia em que século ele viveu. Em 1938, um historiador notou que Herão descrevia um eclipse da Lua. Combina com o de 13 de março do ano 62, e por isso se pensa que viveu no século I."],
     ["Aulas no Museu", "Seus livros parecem anotações de curso. Por isso se acredita que ensinava no Museu de Alexandria: matemática, física, máquinas e construção."],
     ["Pássaros que cantam", "Na Pneumática, há passarinhos que cantam, bonecos que se mexem com fogo e uma máquina que serve água quando recebe uma moeda. Há também uma esfera que gira com a força do vapor."]
   ],
@@ -2244,7 +2245,7 @@ window.PESSOAS = [
   fatos: [
     ["fato", "Sua esfera giratória é o primeiro aparelho conhecido que transforma vapor em rotação."],
     ["fato", "A regra da média já era usada na Babilônia, muitos séculos antes."],
-    ["tradicao", "O ano em que nasceu e o ano em que morreu são estimativas."],
+    ["tradicao", "O ano em que nasceu e o ano em que morreu são estimativas. Alguns lembram que ele pode ter usado o eclipse só como exemplo."],
     ["lenda", "Que ele quase fez a Revolução Industrial. A esfera a vapor não tinha força para trabalhar: era uma demonstração."]
   ],
   filosofia: ["Brincar é coisa séria?", "Herão usava brinquedos para mostrar leis da natureza. O que você aprendeu brincando e nunca mais esqueceu?"],
@@ -2252,9 +2253,9 @@ window.PESSOAS = [
   videos: [["SkaVxbzEQdQ", "O motor a vapor da Antiguidade: a eolípila", "Gotwo", "5 min"]],
   cartoes: [["Como Herão aproximava uma raiz quadrada?", "Dividia o número por um palpite e tirava a média entre o palpite e o resultado."], ["O que a fórmula de Herão calcula?", "A área do triângulo a partir dos três lados."], ["O que era a eolípila?", "Uma esfera que gira com a saída do vapor."]],
   quiz: [["Num triângulo de lados 13, 14 e 15, a metade do perímetro é…", ["42", "21", "84", "15"], 1, "(13 + 14 + 15) ÷ 2 = 21."],
-    ["O que permitiu descobrir a época em que ele viveu?", ["Uma moeda", "Uma carta", "Um eclipse", "Um túmulo"], 2, "O eclipse da Lua do ano 62."],
+    ["O que permitiu descobrir a época em que ele viveu?", ["Uma moeda", "Uma carta", "Um eclipse", "Um túmulo"], 2, "O eclipse da Lua que ele descreve combina com o do ano 62."],
     ["Uma das máquinas que descreveu funcionava com…", ["moeda", "carvão", "eletricidade", "ímã"], 0, "Ela servia água em troca de uma moeda."]],
-  fontes: [MT("Heron")]
+  fontes: [MT("Heron"), { t: "Linda Hall Library (em inglês)", u: "https://www.lindahall.org/about/news/scientist-of-the-day/hero-of-alexandria/" }]
 },
 {
   id: "papo", nome: "Papo de Alexandria", chamada: "O último grande geômetra grego", quem: "Geômetra e professor", povo: "Mundo grego",
@@ -2274,6 +2275,7 @@ window.PESSOAS = [
   fatos: [
     ["fato", "O teorema do volume dos sólidos de revolução, que leva o nome de Guldin, já estava em Papo, cerca de 1.300 anos antes."],
     ["fato", "Generalizou o teorema de Pitágoras para triângulos quaisquer."],
+    ["fato", "Num de seus livros, critica Pandrosion, que também ensinava matemática em Alexandria. Hoje se pensa que era uma mulher; edições antigas a trataram como homem."],
     ["tradicao", "Um dicionário do século X dizia que ele viveu no tempo de Teão, o pai de Hipátia. O eclipse de 320 mostrou que foi antes."],
     ["lenda", "Que as abelhas sabem geometria. O próprio Papo brinca que a sabedoria delas basta para o que precisam."]
   ],
@@ -2284,7 +2286,7 @@ window.PESSOAS = [
   quiz: [["Com o mesmo perímetro, qual tem a maior área?", ["Triângulo", "Quadrado", "Pentágono", "Hexágono"], 3, "Entre polígonos regulares de mesmo perímetro, ganha o que tem mais lados."],
     ["A grande obra de Papo se chama…", ["Coleção Matemática", "Elementos", "Almagesto", "Aritmética"], 0, "São oito livros. O primeiro se perdeu."],
     ["Quem usou um problema de Papo para mostrar seu método novo?", ["Newton", "Euler", "Descartes", "Gauss"], 2, "Foi na Geometria, de 1637."]],
-  fontes: [MT("Pappus")]
+  fontes: [MT("Pappus"), { t: "Wikipédia (em inglês)", u: "https://en.wikipedia.org/wiki/Pappus_of_Alexandria" }, { t: "MacTutor: Pandrosion (em inglês)", u: "https://mathshistory.st-andrews.ac.uk/Biographies/Pandrosion/" }]
 },
 {
   id: "zu", nome: "Zu Chongzhi", chamada: "Recordista do π por quase mil anos", quem: "Matemático, astrônomo e engenheiro", povo: "China",
@@ -2310,7 +2312,7 @@ window.PESSOAS = [
   ],
   filosofia: ["O que fazer quando a prova incomoda?", "O ministro disse que Zu distorcia a verdade sobre o céu. Zu pediu que olhassem as provas. Você já mudou de ideia por causa de uma evidência?"],
   galeria: ["zu2"],
-  videos: [["gTIU8kIZZkA", "Zu Chongzhi: o gênio esquecido do Pi", "Know The Genius", "3 min"]],
+  videos: [["gTIU8kIZZkA", "Zu Chongzhi: o gênio esquecido do Pi (em inglês)", "Know The Genius", "3 min"]],
   cartoes: [["Que fração famosa Zu Chongzhi deu para o π?", "355/113, com seis casas certas."], ["Como guardar 355/113 de memória?", "Escreva 113355 e parta ao meio: os três primeiros algarismos vão embaixo."], ["Quem explicou o volume da esfera na China?", "Zu Geng, filho de Zu Chongzhi."]],
   quiz: [["Qual fração chega mais perto do π?", ["22/7", "355/113", "3/1", "31/10"], 1, "355/113 = 3,1415929…"],
     ["Por que o livro dele se perdeu?", ["Foi queimado", "Era considerado difícil demais", "Nunca foi escrito", "Caiu no mar"], 1, "Saiu do programa de estudos e deixou de ser copiado."],
@@ -2345,7 +2347,7 @@ window.PESSOAS = [
   quiz: [["23 dividido por 7 deixa resto…", ["1", "2", "3", "5"], 1, "7 × 3 = 21, e sobram 2."],
     ["Depois de 23, qual o próximo número com os mesmos restos por 3, 5 e 7?", ["46", "58", "105", "128"], 3, "23 + 105 = 128, porque 3 × 5 × 7 = 105."],
     ["Como Qin escrevia o zero?", ["Com um círculo", "Com um ponto", "Não usava", "Com uma cruz"], 0, "Um pequeno círculo, parecido com o nosso."]],
-  fontes: [MT("Qin_Jiushao")]
+  fontes: [MT("Qin_Jiushao"), { t: "Wikipédia (em inglês)", u: "https://en.wikipedia.org/wiki/Qin_Jiushao" }]
 },
 {
   id: "seki", nome: "Seki Takakazu", chamada: "O samurai dos números", quem: "Matemático e samurai", povo: "Japão",
@@ -2375,11 +2377,12 @@ window.PESSOAS = [
   quiz: [["Quanto vale o determinante de 3, 1, 1, 2?", ["7", "6", "5", "1"], 2, "3 × 2 − 1 × 1 = 5."],
     ["Quem percebeu o talento dele, aos nove anos?", ["Um criado", "O xogum", "Um monge", "A mãe"], 0, "Um criado da casa lhe apresentou a matemática."],
     ["Que europeu estudou determinantes dez anos depois?", ["Newton", "Pascal", "Euler", "Leibniz"], 3, "Leibniz, em 1693, sem saber de Seki."]],
-  fontes: [MT("Seki")]
+  fontes: [MT("Seki"), { t: "Biblioteca Nacional da Dieta, Japão: a matemática japonesa (em inglês)", u: "https://www.ndl.go.jp/math/e/s1/2.html" }]
 },
 {
   id: "thabit", nome: "Thabit ibn Qurra", chamada: "Descobriu a regra dos números amigos", quem: "Matemático, médico e tradutor", povo: "Mundo islâmico",
   nasc: "836", morte: "901", local: "Harran", hoje: "Turquia", mapa: [36.8647, 39.0313],
+  datas: "O MacTutor dá 836. A Enciclopédia Biográfica dos Astrônomos prefere cerca de 830.",
   capa: "thabit1", retrato: "Manuscrito das Cônicas de Apolônio, em árabe. Não há retrato conhecido.",
   resumo: "Falava siríaco, grego e árabe, e com isso salvou livros inteiros da Grécia. Também criou: achou uma regra para os números amigos e somou áreas como quem se aproxima do cálculo.",
   historia: [
@@ -2405,7 +2408,7 @@ window.PESSOAS = [
   quiz: [["Os divisores próprios de 6 somam…", ["5", "6", "11", "12"], 1, "1 + 2 + 3 = 6. Por isso o 6 é chamado de perfeito."],
     ["O amigo de 284 é…", ["142", "248", "284", "220"], 3, "1 + 2 + 4 + 71 + 142 = 220."],
     ["O que leva o nome dele na Lua?", ["Uma cratera", "Um mar", "Um vale", "Uma montanha"], 0, "A cratera Thebit."]],
-  fontes: [MT("Thabit")]
+  fontes: [MT("Thabit"), { t: "Enciclopédia Biográfica dos Astrônomos, Universidade McGill (em inglês)", u: "https://islamsci.mcgill.ca/RASI/BEA/Thabit_ibn_Qurra_BEA.htm" }]
 },
 {
   id: "kashi", nome: "Al-Kashi", chamada: "O π com dezesseis casas", quem: "Matemático e astrônomo", povo: "Mundo islâmico",
@@ -2465,7 +2468,7 @@ window.PESSOAS = [
   quiz: [["A padaria compra 60 de farinha em dinheiro. O total do que ela tem…", ["não muda", "sobe 60", "cai 60", "dobra"], 0, "Sai dinheiro, entra farinha do mesmo valor."],
     ["Em que língua ele escreveu a Suma?", ["Latim", "Grego", "Italiano", "Francês"], 2, "Assim, os comerciantes podiam ler."],
     ["Que problema ele tentou e errou?", ["O volume da esfera", "A divisão do prêmio num jogo interrompido", "A raiz de 2", "O valor do π"], 1, "Pascal e Fermat resolveram em 1654."]],
-  fontes: [MT("Pacioli")]
+  fontes: [MT("Pacioli"), { t: "Linda Hall Library (em inglês)", u: "https://www.lindahall.org/about/news/scientist-of-the-day/luca-pacioli/" }]
 },
 {
   id: "tartaglia", nome: "Niccolò Tartaglia", chamada: "Guardou uma fórmula em versos", quem: "Professor de matemática", povo: "Itália",
@@ -2525,7 +2528,7 @@ window.PESSOAS = [
   quiz: [["No globo, um rumo fixo entre o norte e o leste desenha…", ["uma reta", "um círculo", "uma espiral", "um quadrado"], 2, "Ela se enrola em direção ao polo."],
     ["O caminho mais curto entre dois pontos do globo é…", ["um arco de círculo máximo", "a linha de rumo", "um paralelo", "o equador"], 0, "É o que os aviões tentam seguir."],
     ["Quem aprendeu navegação com ele antes de vir ao Brasil?", ["Cabral", "Martim Afonso de Sousa", "Vasco da Gama", "Anchieta"], 1, "Martim Afonso veio na expedição de 1530."]],
-  fontes: [MT("Nunes")]
+  fontes: [MT("Nunes"), { t: "Projeto Galileo, Universidade Rice (em inglês)", u: "https://galileo.library.rice.edu/Catalog/NewFiles/nunez.html" }]
 },
 {
   id: "galileu", nome: "Galileu Galilei", chamada: "Leu o universo em língua matemática", quem: "Matemático, físico e astrônomo", povo: "Itália",
@@ -2581,12 +2584,12 @@ window.PESSOAS = [
   ],
   filosofia: ["O que é o tempo que o relógio mede?", "Antes do pêndulo, um relógio errava muitos minutos por dia. Medir melhor o tempo nos deu mais tempo ou mais pressa?"],
   galeria: ["huygens2", "huygens3", "huygens4"],
-  videos: [["lrHF5cY248M", "A história do relógio de pêndulo", "Silly Vintage Watches", "8 min"]],
+  videos: [["lrHF5cY248M", "A história do relógio de pêndulo (em inglês)", "Silly Vintage Watches", "8 min"]],
   cartoes: [["O que a cicloide tem de especial?", "Bolinhas soltas de alturas diferentes chegam ao fundo ao mesmo tempo."], ["O que é esperança matemática?", "O ganho médio de um jogo repetido muitas vezes."], ["O que eram as “orelhas” de Saturno?", "Um anel em volta do planeta."]],
   quiz: [["Ganho 10 se sair cara e nada se sair coroa. Em média, o jogo vale…", ["10", "0", "5", "20"], 2, "Metade das vezes 10, metade 0."],
     ["Na cicloide, a bolinha solta mais do alto chega…", ["antes", "junto com a outra", "depois", "nunca"], 1, "O caminho é maior, mas ela ganha mais velocidade."],
     ["Que grande matemático aprendeu com ele em Paris?", ["Euler", "Gauss", "Fermat", "Leibniz"], 3, "Os dois se conheceram em 1672."]],
-  fontes: [MT("Huygens")]
+  fontes: [MT("Huygens"), { t: "Projeto Galileo, Universidade Rice (em inglês)", u: "https://galileo.library.rice.edu/Catalog/NewFiles/huygens.html" }]
 },
 {
   id: "bernoulli", nome: "Jacob Bernoulli", chamada: "Encontrou a ordem escondida no acaso", quem: "Matemático", povo: "Suíça",
@@ -2704,12 +2707,12 @@ window.PESSOAS = [
   ],
   filosofia: ["Uma regra pode ser só um costume?", "Todos achavam que a · b = b · a valia para qualquer número. Hamilton descobriu números em que não vale. Que certezas suas são regra, e quais são hábito?"],
   galeria: ["hamilton4", "hamilton5", "hamilton2"],
-  videos: [["ZczVQXZVE7c", "Os quatérnios, direto da ponte em Dublin", "Hamish Todd", "2 min"], ["mLyyEfgS24A", "Hamilton e os quatérnions", "Felipe Acker", "3 min"]],
+  videos: [["ZczVQXZVE7c", "Os quatérnios, direto da ponte em Dublin (em inglês)", "Hamish Todd", "2 min"], ["mLyyEfgS24A", "Hamilton e os quatérnions", "Felipe Acker", "3 min"]],
   cartoes: [["Que regra os quatérnios quebram?", "A comutativa: neles, a ordem dos fatores muda o produto."], ["Onde Hamilton gravou a fórmula?", "Na ponte Broom, em Dublin, em 1843."], ["Quantas partes tem um quatérnio?", "Quatro."]],
   quiz: [["Nos quatérnios, se i · j = k, então j · i é…", ["k", "−k", "0", "1"], 1, "Trocar a ordem troca o sinal."],
     ["Onde os quatérnios são usados hoje?", ["Em receitas", "Na contagem de votos", "Na gramática", "Em giros de jogos e satélites"], 3, "Eles descrevem rotações no espaço."],
     ["Em que situação da vida a ordem também importa?", ["Calçar meia e sapato", "Somar 3 e 5", "Multiplicar 2 por 7", "Juntar duas moedas"], 0, "Sapato antes da meia não dá o mesmo resultado."]],
-  fontes: [MT("Hamilton")]
+  fontes: [MT("Hamilton"), { t: "Linda Hall Library (em inglês)", u: "https://www.lindahall.org/about/news/scientist-of-the-day/william-rowan-hamilton/" }]
 },
 {
   id: "weierstrass", nome: "Karl Weierstrass", chamada: "O professor de escola que arrumou o cálculo", quem: "Matemático e professor", povo: "Alemanha",
@@ -2735,12 +2738,12 @@ window.PESSOAS = [
   ],
   filosofia: ["Ver basta para saber?", "Uma curva impossível de desenhar mostrou que a intuição tem limite. Quando você confia no que vê, e quando pede uma prova?"],
   galeria: ["weierstrass3"],
-  videos: [["_NZBM4Tp2lE", "A função que todos pensavam ser impossível", "Dr. Will Wood", "7 min"]],
+  videos: [["_NZBM4Tp2lE", "A função que todos pensavam ser impossível (em inglês)", "Dr. Will Wood", "7 min"]],
   cartoes: [["O que há de estranho na função de Weierstrass?", "É contínua, mas não tem tangente em nenhum ponto."], ["Quem ele ensinou em particular?", "Sofia Kovalevskaya, proibida de frequentar a universidade."], ["O que fazia antes da fama?", "Era professor de escola."]],
   quiz: [["Ao aproximar a curva de Weierstrass, vemos…", ["uma reta", "novos bicos", "um círculo", "nada"], 1, "Os bicos aparecem em qualquer escala."],
     ["Além de matemática, ele deu aula de…", ["ginástica", "culinária", "teatro", "pintura"], 0, "E também de física e botânica."],
     ["Uma curva contínua é aquela que…", ["é sempre reta", "nunca sobe", "se fecha", "não tem interrupções"], 3, "Dá para percorrê-la sem dar saltos."]],
-  fontes: [MT("Weierstrass")]
+  fontes: [MT("Weierstrass"), { t: "Wikipédia (em inglês)", u: "https://en.wikipedia.org/wiki/Karl_Weierstrass" }]
 },
 {
   id: "dedekind", nome: "Richard Dedekind", chamada: "Tapou os buracos da reta", quem: "Matemático", povo: "Alemanha",
@@ -2798,7 +2801,7 @@ window.PESSOAS = [
   galeria: ["russell4", "russell2", "russell5"],
   videos: [["fpXlGqhO2Fk", "O paradoxo que quebrou a matemática", "Ciência Todo Dia", "11 min"]],
   cartoes: [["O que pergunta o paradoxo de Russell?", "Se o conjunto dos conjuntos que não contêm a si mesmos contém a si mesmo."], ["Que obra Russell escreveu com Whitehead?", "Principia Mathematica, uma tentativa de tirar a matemática da lógica."], ["Que prêmio Russell ganhou em 1950?", "O Nobel de Literatura."]],
-  quiz: [["Um barbeiro que barbeia só quem não se barbeia…", ["barbeia a si mesmo", "não pode existir", "não tem barba", "são dois homens"], 1, "Qualquer resposta leva a uma contradição."],
+  quiz: [["Um barbeiro que barbeia todos os que não se barbeiam, e só eles…", ["barbeia a si mesmo", "não pode existir", "não tem barba", "são dois homens"], 1, "Se ele se barbeia, não pode se barbear. Se não se barbeia, tem de se barbear. É uma contradição."],
     ["Para quem Russell escreveu contando o paradoxo?", ["Hilbert", "Cantor", "Frege", "Gödel"], 2, "A carta é de 1902."],
     ["Por que Russell foi preso?", ["Por dívidas", "Por plágio", "Por espionagem", "Por protestar contra a guerra"], 3, "Em 1918 e em 1961."]],
   fontes: [MT("Russell"), SEP("russell-paradox", "o paradoxo de Russell"), SEP("principia-mathematica", "Principia Mathematica")]
@@ -2858,7 +2861,7 @@ window.PESSOAS = [
   ],
   filosofia: ["O que é, afinal, o acaso?", "Os axiomas dizem como calcular as chances, mas não dizem o que elas são. Uma moeda no ar é mesmo sorte, ou só falta informação?"],
   galeria: ["kolmogorov5", "kolmogorov3", "kolmogorov4"],
-  videos: [["giflJczWOqs", "O matemático que transformou a probabilidade", "MigOroEdu", "14 min"]],
+  videos: [["giflJczWOqs", "O matemático que transformou a probabilidade (em inglês)", "MigOroEdu", "14 min"]],
   cartoes: [["Qual é a probabilidade do que certamente acontece?", "1, ou 100%."], ["Como se calcula a chance de A ou B?", "P(A) + P(B) − P(A e B)."], ["O que Kolmogorov fez em 1933?", "Construiu a probabilidade a partir de axiomas."]],
   quiz: [["Numa turma, 50% gostam de futebol, 40% de vôlei e 20% dos dois. Quantos gostam de pelo menos um?", ["90%", "70%", "110%", "20%"], 1, "50 + 40 − 20 = 70."],
     ["Qual destes números não pode ser uma probabilidade?", ["0", "0,5", "1", "1,2"], 3, "Nenhuma passa de 1."],
@@ -2894,7 +2897,7 @@ window.PESSOAS = [
   quiz: [["Quantas pessoas bastam para garantir três conhecidos ou três desconhecidos?", ["4", "5", "6", "10"], 2, "Com cinco ainda dá para evitar."],
     ["Qual é um primo entre 20 e 40?", ["21", "27", "39", "31"], 3, "21, 27 e 39 são divisíveis por 3."],
     ["O que era “O Livro”, para Erdős?", ["O lugar das provas mais belas", "Seu diário", "Um livro de receitas", "A lista telefônica"], 0, "Um livro imaginário, guardado por Deus."]],
-  fontes: [MT("Erdos")]
+  fontes: [MT("Erdos"), { t: "Wikipédia (em inglês)", u: "https://en.wikipedia.org/wiki/Paul_Erd%C5%91s" }]
 },
 {
   id: "shannon", nome: "Claude Shannon", chamada: "Mediu a informação", quem: "Matemático e engenheiro", povo: "Estados Unidos",
@@ -2981,12 +2984,12 @@ window.PESSOAS = [
   ],
   filosofia: ["O irregular também tem ordem?", "Durante séculos, a geometria estudou formas lisas e chamou o resto de confusão. O que você chama de bagunça talvez só espere outro jeito de olhar?"],
   galeria: ["mandelbrot2", "mandelbrot3", "mandelbrot6"],
-  videos: [["XHIPlHunSYk", "O que são os fractais", "BBC News Brasil", "8 min"], ["2JUAojvFpCo", "O conjunto de Mandelbrot: como funciona", "Jimi Sol", "4 min"]],
+  videos: [["XHIPlHunSYk", "O que são os fractais", "BBC News Brasil", "8 min"], ["2JUAojvFpCo", "O conjunto de Mandelbrot: como funciona (em inglês)", "Jimi Sol", "4 min"]],
   cartoes: [["O que é um fractal?", "Uma forma que continua cheia de detalhes quando a aproximamos."], ["Por que o litoral não tem um comprimento certo?", "Porque ele cresce quando a régua diminui."], ["Qual é a regra do conjunto de Mandelbrot?", "Elevar ao quadrado, somar um número fixo e repetir."]],
   quiz: [["Com uma régua menor, o litoral medido fica…", ["menor", "igual", "maior", "reto"], 2, "A régua menor acompanha mais curvas."],
     ["A palavra “fractal” vem de uma que significa…", ["quebrado", "bonito", "redondo", "grande"], 0, "É parente de fração e fratura."],
     ["Comece em 0. Eleve ao quadrado e some 1, três vezes. Onde chega?", ["1", "2", "3", "5"], 3, "0 vira 1, depois 2, depois 5. O número 1 foge do conjunto."]],
-  fontes: [MT("Mandelbrot")]
+  fontes: [MT("Mandelbrot"), { t: "IBM: Benoit Mandelbrot (em inglês)", u: "https://www.ibm.com/history/benoit-mandelbrot" }, { t: "Wikipédia: o conjunto de Mandelbrot (em inglês)", u: "https://en.wikipedia.org/wiki/Mandelbrot_set" }]
 },
 {
   id: "grothendieck", nome: "Alexander Grothendieck", chamada: "Subiu tão alto que tudo ficou simples", quem: "Matemático", povo: "Apátrida, na França",
@@ -3011,12 +3014,12 @@ window.PESSOAS = [
   ],
   filosofia: ["Vale a pena largar tudo por uma convicção?", "Ele abriu mão do cargo, dos prêmios e da companhia dos colegas. Foi coerência ou exagero? Onde você poria o seu limite?"],
   galeria: ["grothendieck3", "grothendieck4"],
-  videos: [["UTUIoMa1naQ", "O gênio da matemática que desapareceu", "Newsthink", "9 min"]],
+  videos: [["UTUIoMa1naQ", "O gênio da matemática que desapareceu (em inglês)", "Newsthink", "9 min"]],
   cartoes: [["Como Grothendieck preferia resolver problemas?", "Ampliando a teoria até a solução aparecer, como a noz que amolece na água."], ["Por que deixou seu instituto em 1970?", "Porque recebia dinheiro militar."], ["Por que 57 é o “primo de Grothendieck”?", "É uma brincadeira: 57 não é primo, é 3 × 19."]],
   quiz: [["O número 57 é…", ["primo", "divisível por 3", "par", "um quadrado"], 1, "5 + 7 = 12, que é múltiplo de 3."],
     ["Quais inteiros satisfazem x² + y² = 25?", ["2 e 3", "1 e 5", "3 e 4", "4 e 5"], 2, "9 + 16 = 25."],
     ["Por que não foi receber a Medalha Fields?", ["Por protesto", "Por doença", "Por medo de avião", "Por esquecimento"], 0, "A cerimônia foi em Moscou, em 1966."]],
-  fontes: [MT("Grothendieck")]
+  fontes: [MT("Grothendieck"), { t: "Wikipédia (em inglês)", u: "https://en.wikipedia.org/wiki/Alexander_Grothendieck" }]
 },
 {
   id: "robinson", nome: "Julia Robinson", chamada: "Provou que não há receita para tudo", quem: "Matemática", povo: "Estados Unidos",
@@ -3047,7 +3050,7 @@ window.PESSOAS = [
   quiz: [["A equação 2x + 4y = 7 tem solução inteira?", ["Sim, x = 1", "Sim, x = 7", "Não, porque o lado esquerdo é sempre par", "Sim, infinitas"], 2, "2x + 4y é par, e 7 é ímpar."],
     ["A resposta ao décimo problema de Hilbert foi…", ["o método existe", "ninguém sabe", "só com computador", "o método não existe"], 3, "É um dos grandes resultados do século XX."],
     ["Como ela queria ser lembrada?", ["Pelos teoremas que provou", "Por ser a primeira mulher", "Pelos prêmios", "Por seus livros"], 0, "Ela disse isso com todas as letras."]],
-  fontes: [MT("Robinson_Julia")]
+  fontes: [MT("Robinson_Julia"), { t: "Agnes Scott College: biografias de mulheres matemáticas (em inglês)", u: "https://mathwomen.agnesscott.org/women/robinson.htm" }]
 },
 {
   id: "wiles", nome: "Andrew Wiles", chamada: "O sonho de um menino na biblioteca", quem: "Matemático", povo: "Reino Unido",
@@ -3073,7 +3076,7 @@ window.PESSOAS = [
   ],
   filosofia: ["O que fazer quando se está travado?", "Wiles diz que quem faz matemática precisa aprender a gostar de estar travado. Como você reage quando um problema não anda: larga, insiste ou dá um tempo?"],
   galeria: ["wiles5", "wiles2", "wiles3"],
-  videos: [["l6ev1lGq0B4", "O homem que resolveu o problema mais famoso do mundo", "Newsthink", "11 min"]],
+  videos: [["l6ev1lGq0B4", "O homem que resolveu o problema mais famoso do mundo (em inglês)", "Newsthink", "11 min"]],
   cartoes: [["O que Andrew Wiles provou?", "O último teorema de Fermat."], ["Quantos anos ele tinha quando conheceu o problema?", "Dez."], ["Que dois mundos sua prova ligou?", "O das curvas elípticas e o das formas modulares."]],
   quiz: [["Qual destas contas é verdadeira?", ["6² + 8² = 10²", "2² + 3² = 4²", "1³ + 2³ = 3³", "3³ + 4³ = 5³"], 0, "36 + 64 = 100. Com cubos, Wiles garante que nunca dá certo."],
     ["O que aconteceu depois do anúncio de 1993?", ["Nada", "Acharam uma falha na prova", "Ele se aposentou", "Fermat foi desmentido"], 1, "Foi corrigida em 1994."],

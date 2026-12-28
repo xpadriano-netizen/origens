@@ -113,6 +113,8 @@ figure{margin:0 0 20px}figure img{border-radius:8px;width:100%;height:auto;backg
 .tempo a[href="#herao"] img,.tempo a[href="#pacioli"] img{object-position:42% 30%}.tempo a[href="#biruni"] img,.tempo a[href="#fourier"] img{object-position:50% 12%}
 .cod{font-size:1.3rem;letter-spacing:.08em;overflow-wrap:anywhere;font-weight:600}.bits{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}.bits .bot{display:block;padding:6px 0;font-size:1.3rem;line-height:1.2}.bits small{display:block;font-size:.8rem;opacity:.85}.prg{margin:0;padding-left:1.6em}.prg .ag{color:var(--barro);font-weight:700}
 .epoca{margin:34px 0 0}.epoca h2{font-size:1.5rem;color:var(--barro)}.epoca p{margin:2px 0 0;font-size:.95rem;color:var(--suave)}.epoca .tempo{margin:14px 0 0}
+.nota-t{display:block;width:100%;min-height:120px;padding:12px 14px;font:inherit;color:inherit;background:var(--sup);border:1px solid var(--suave);border-radius:8px;resize:vertical;overflow:hidden}.nt{background:var(--sup);border:1px solid var(--linha);border-radius:8px;padding:16px 18px;margin:0 0 12px}.nt h3{font-size:1.3rem}.nt p{white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0 0}
+.nota-t[hidden]{display:none}textarea+.nt{margin-top:14px}
 .busca{display:block;width:100%;min-height:48px;margin:18px 0 10px;padding:8px 14px;font:inherit;color:inherit;background:var(--sup);border:1px solid var(--linha);border-radius:8px}
 .esc{font:inherit;color:inherit;background:var(--sup);border:1px solid var(--linha);border-radius:6px;min-height:46px;padding:6px 10px;max-width:100%}
 ul.fontes{padding-left:1.1em;margin:0}
@@ -132,6 +134,16 @@ footer{padding:26px 0 calc(40px + env(safe-area-inset-bottom));font-size:.92rem;
 const P = window.PESSOAS, LEG = window.LEGENDAS, CR = window.CREDITOS, app = document.getElementById("app"), raiz = document.documentElement;
 const CH = "origens-v1"; let est = {}; try{ est = JSON.parse(localStorage.getItem(CH)) || {}; }catch(e){}
 est.lidos = est.lidos || {}; est.cx = est.cx || {};
+const CN = "origens-notas-v1"; const lerNotas = () => { try{ return JSON.parse(localStorage.getItem(CN)) || {}; }catch(e){ return {}; } };
+const gravaNota = (id, t) => { try{ const n = lerNotas(); if(t.trim()) n[id] = {t, d:Date.now()}; else delete n[id]; localStorage.setItem(CN, JSON.stringify(n)); return true; }catch(e){ return false; } };
+const dia = d => new Date(d).toLocaleDateString("pt-BR");
+let fecha = null; addEventListener("pagehide", () => fecha && fecha()); document.addEventListener("visibilitychange", () => { if(document.hidden && fecha) fecha(); });
+function campo(id, nome){
+  const n = lerNotas()[id], s = el("section",{},'<h2>Minhas anotações</h2><p>O que chamou sua atenção? Uma dúvida, uma ideia para a aula, sua resposta à pergunta de filosofia.</p>'), a = el("textarea",{class:"nota-t",rows:4,placeholder:"Escreva aqui","aria-label":"Minhas anotações sobre "+nome}), e = el("p",{class:"nota",role:"status"}); a.value = n ? n.t : ""; e.textContent = n ? "Guardada em "+dia(n.d)+"." : "Fica guardada só neste aparelho.";
+  let ult = a.value, tm; const alt = () => { a.style.height = "auto"; a.style.height = Math.max(120, a.scrollHeight+4)+"px"; }, g = () => { clearTimeout(tm); if(a.value === ult) return; if(gravaNota(id, a.value)){ ult = a.value; e.textContent = a.value.trim() ? "Guardada." : "Anotação apagada."; } else e.textContent = "Não foi possível guardar neste aparelho. Copie o texto antes de sair."; };
+  a.oninput = () => { alt(); e.textContent = "Guardando…"; clearTimeout(tm); tm = setTimeout(g, 500); }; a.onblur = g; fecha = g; requestAnimationFrame(alt);
+  s.append(a, e, el("p",{class:"nota"},'<a href="#notas">Ver todas as minhas anotações</a>')); return s;
+}
 const salvar = () => { try{ localStorage.setItem(CH, JSON.stringify(est)); }catch(e){} };
 const pintaTema = () => { raiz.dataset.tema = est.tema || (matchMedia("(prefers-color-scheme: dark)").matches ? "escuro" : "claro"); }; pintaTema();
 document.getElementById("tema").onclick = () => { est.tema = raiz.dataset.tema === "escuro" ? "claro" : "escuro"; salvar(); pintaTema(); };
@@ -468,7 +480,7 @@ function inicio(){
   const c = el("div",{class:"c"}), n = nLidos(), pr = P.find(p => !est.lidos[p.id]);
   c.innerHTML = `<p style="margin:22px 0 0">${n === P.length ? "Você já leu todos. Que tal testar a memória?" : n ? `Você já leu ${n} de ${P.length}.` : "Cem vidas, do Egito dos escribas aos dias de hoje. Leia sem pressa, uma por vez."}</p><div class="prog"><i style="width:${n/P.length*100}%"></i></div>`;
   const l = el("div",{class:"linha"}); if(pr) l.appendChild(el("a",{class:"bot p",href:"#"+pr.id}, (n ? "Continuar: " : "Começar: ") + pr.nome.split(" de ")[0]));
-  l.appendChild(el("a",{class:"bot",href:"#cartoes"},"Cartões de memória")); l.appendChild(el("a",{class:"bot",href:"#quiz"},"Teste")); l.appendChild(el("a",{class:"bot",href:"#aula"},"Para a sala de aula")); c.appendChild(l);
+  l.appendChild(el("a",{class:"bot",href:"#cartoes"},"Cartões de memória")); l.appendChild(el("a",{class:"bot",href:"#quiz"},"Teste")); l.appendChild(el("a",{class:"bot",href:"#aula"},"Para a sala de aula")); const nn = Object.keys(lerNotas()).length; l.appendChild(el("a",{class:"bot",href:"#notas"},"Minhas anotações"+(nn ? ` (${nn})` : ""))); c.appendChild(l);
   const b = el("input",{class:"busca",type:"search",placeholder:"Buscar pessoa, lugar ou ideia","aria-label":"Buscar pessoa, lugar ou ideia",autocomplete:"off"}), at = el("nav",{class:"atalhos","aria-label":"Épocas"}), z = el("div"); c.append(b, at, z);
   const lista = () => { const q = limpo(b.value).split(" ").filter(Boolean); z.textContent = ""; at.hidden = q.length > 0; let k = 0; const hi = ID.filter(x => { const s = limpo([x.nome,x.chamada,x.resumo].concat(x.linha.map(y => y[0]+" "+y[1]),x.pensar.map(y => y.join(" "))).join(" ")); return q.every(w => s.includes(w)); }); if(hi.length){ k += hi.length; z.appendChild(el("section",{class:"epoca",id:"ep-ideias"},`<h2>Histórias de ideias</h2>${q.length ? "" : "<p>Quatro ideias que atravessam os séculos.</p>"}${tijolos(hi)}`)); }
     EP.forEach(e => { const ps = e.ids.map(x => P.find(p => p.id === x)).map(p => [p, q.length ? acha(p,q) : ""]).filter(x => x[1] !== null); if(!ps.length) return; k += ps.length;
@@ -498,6 +510,7 @@ function pessoa(p){
   const id = sec("As ideias"); p.conceitos.forEach(([t,x,f]) => { const d = el("div",{class:"ideia"},`<h3>${t}</h3><p>${fr(x)}</p>`); if(f){ const g = el("div",{class:"fig"}); d.appendChild(g); FIG[f](g); } id.appendChild(d); });
   const R = {fato:"Fato",tradicao:"Tradição",lenda:"Lenda"}; sec("Fato ou lenda?", `<ul class="fatos">${p.fatos.map(([s,t]) => `<li><b class="s-${s}">${R[s]}</b><span>${t}</span></li>`).join("")}</ul>`);
   const pe = el("section",{class:"pensar"},`<h2>${p.filosofia[0]}</h2><p>${p.filosofia[1]}</p>`); c.appendChild(pe); at.appendChild(el("button",{type:"button",onclick:()=>pe.scrollIntoView({behavior:"smooth",block:"center"})},"Para pensar"));
+  const an = campo(p.id, p.nome); c.appendChild(an); at.appendChild(el("button",{type:"button",onclick:()=>an.scrollIntoView({behavior:"smooth"})},"Anotações"));
   if(SA[p.id]) sec("Na sala de aula", aula(SA[p.id]));
   if(p.galeria.length) sec("Imagens", p.galeria.map(k => `<figure>${img(k)}<figcaption>${LEG[k]}${cred(k)}</figcaption></figure>`).join(""));
   if(p.videos.length){ const vs = sec(p.videos.length>1 ? "Vídeos" : "Vídeo"); p.videos.forEach(([v,t,ca,du]) => { const f = el("figure"), b = el("button",{class:"vid",type:"button","aria-label":"Assistir: "+t},`<img src="https://i.ytimg.com/vi/${v}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">`);
@@ -515,6 +528,7 @@ function ideia(x){
   sec("A viagem", `<ol class="linhat">${x.linha.map(([q,t,k]) => { const p = k && P.find(y => y.id === k); return `<li><time>${q}</time><p>${fr(t)}${p ? ` <a href="#${k}">Ver ${p.nome}</a>` : ""}</p></li>`; }).join("")}</ol>${x.nota ? `<p class="nota">${x.nota}</p>` : ""}`);
   const m = sec("Mexa na ideia"); x.figs.forEach(k => { const [t,y,f] = P.find(p => p.id === k).conceitos.find(z => z[2]), d = el("div",{class:"ideia"},`<h3>${t}</h3><p>${fr(y)}</p>`), g = el("div",{class:"fig"}); d.appendChild(g); FIG[f](g); m.appendChild(d); });
   sec("Para pensar", x.pensar.map(([t,y]) => `<div class="pensar"><h2>${t}</h2><p>${y}</p></div>`).join(""));
+  const an = campo("ideia-"+x.id, x.nome); c.appendChild(an); at.appendChild(el("button",{type:"button",onclick:()=>an.scrollIntoView({behavior:"smooth"})},"Anotações"));
   if(x.imagens.length) sec("Imagens", x.imagens.map(k => `<figure>${img(k)}<figcaption>${LEG[k]}${cred(k)}</figcaption></figure>`).join(""));
   sec("Na sala de aula", aula(x.sala));
   sec("Fontes", `<ul class="fontes">${x.fontes.map(f => `<li><a href="${f.u}" target="_blank" rel="noopener">${f.t}</a></li>`).join("")}</ul>`);
@@ -540,8 +554,16 @@ function teste(){
     z.appendChild(el("p",{class:"nota"},`Questão ${i+1} de ${qs.length} · ${qs[i].p.nome}`)); z.appendChild(pergunta(qs[i].q, certo => { if(certo) ok++; l.append(el("button",{class:"bot p",type:"button",onclick:()=>{ i++; f(); }}, i===qs.length-1 ? "Ver resultado" : "Próxima"), el("a",{class:"bot",href:"#"+qs[i].p.id},"Reler")); z.appendChild(l); })); };
   f();
 }
+function notas(){
+  const N = lerNotas(), T = ID.map(x => ["ideia-"+x.id,x.nome]).concat(P.map(p => [p.id,p.nome])).filter(([k]) => N[k]), c = el("div",{class:"c"},`<section><h2>Minhas anotações</h2><p>${T.length ? "Elas ficam só neste aparelho. Se você apagar os dados do navegador, elas somem. De vez em quando, copie e guarde em outro lugar." : "Você ainda não escreveu nada. Em cada página há um espaço para anotar, logo depois da pergunta de filosofia."}</p></section>`); app.textContent = ""; app.appendChild(c);
+  if(!T.length){ c.appendChild(el("p",{},'<a class="bot p" href="#">Escolher uma página</a>')); return; }
+  const tudo = "Minhas anotações do Origens, " + dia(Date.now()) + "\n\n" + T.map(([k,n]) => n + " (" + dia(N[k].d) + ")\n" + N[k].t.trim()).join("\n\n"), l = el("div",{class:"linha"}), e = el("p",{class:"nota",role:"status"}), cx = el("textarea",{class:"nota-t",readonly:"",rows:8,"aria-label":"Texto de todas as anotações"}); cx.hidden = true; cx.value = tudo;
+  l.appendChild(el("button",{class:"bot p",type:"button",onclick:async()=>{ try{ await navigator.clipboard.writeText(tudo); e.textContent = "Copiado. Agora cole onde quiser guardar."; }catch(x){ cx.hidden = false; cx.focus(); cx.select(); e.textContent = "O aparelho não deixou copiar sozinho. Selecione o texto da caixa e copie."; } }},"Copiar tudo"));
+  if(navigator.share) l.appendChild(el("button",{class:"bot",type:"button",onclick:()=>navigator.share({title:"Minhas anotações do Origens",text:tudo}).catch(()=>{})},"Enviar"));
+  c.append(l, e, cx); T.forEach(([k,n]) => { const d = el("article",{class:"nt"},`<h3><a href="#${k}">${n}</a></h3>`), q = el("p"); q.textContent = N[k].t.trim(); d.append(q, el("p",{class:"nota"},"Guardada em "+dia(N[k].d))); c.appendChild(d); });
+}
 function creditos(){ app.innerHTML = `<div class="c"><section><h2>Créditos das imagens</h2><p>Todas são de domínio público ou de licença livre, no Wikimedia Commons. Foram apenas reduzidas de tamanho.</p><ul class="fontes">${Object.keys(LEG).filter(k=>CR[k]).map(k => `<li>${LEG[k]} ${cred(k)}</li>`).join("")}</ul></section><section><h2>Letras</h2><p>Marcellus e Literata, com licença SIL Open Font.</p></section></div>`; }
-function rota(){ if(parar){ parar(); parar = null; } const h = location.hash.slice(1), p = P.find(x => x.id === h), x = ID.find(x => "ideia-"+x.id === h); volta.hidden = !h; p ? pessoa(p) : x ? ideia(x) : h === "aula" ? aulas() : h === "cartoes" ? cartoes() : h === "quiz" ? teste() : h === "creditos" ? creditos() : inicio(); document.title = (p || x ? (p || x).nome + " · " : "") + "Origens"; scrollTo(0,0); }
+function rota(){ if(fecha){ fecha(); fecha = null; } if(parar){ parar(); parar = null; } const h = location.hash.slice(1), p = P.find(x => x.id === h), x = ID.find(x => "ideia-"+x.id === h); volta.hidden = !h; p ? pessoa(p) : x ? ideia(x) : h === "notas" ? notas() : h === "aula" ? aulas() : h === "cartoes" ? cartoes() : h === "quiz" ? teste() : h === "creditos" ? creditos() : inicio(); document.title = (p || x ? (p || x).nome + " · " : "") + "Origens"; scrollTo(0,0); }
 addEventListener("hashchange", rota); rota();
 if("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
 })();
