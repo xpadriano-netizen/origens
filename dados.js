@@ -1860,6 +1860,371 @@ window.PESSOAS = [
     ["Comece em 100 e tire sempre a metade. Depois de 3 passos, quanto sobra?", ["50", "25", "12,5", "0"], 2, "50, 25, 12,5: esta regra sossega perto do zero."],
     ["Quem foi o orientador de doutorado de Avila?", ["Welington de Melo", "Malba Tahan", "Ubiratan D’Ambrosio", "Newton da Costa"], 0, "Aluno de Jacob Palis: uma família de matemáticos."]],
   fontes: [MT("Avila"), { t: "União Matemática Internacional: Medalha Fields de 2014", u: "https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2014" }]
+},
+{
+  id: "biruni", nome: "Al-Biruni", chamada: "Mediu a Terra do alto de um morro", quem: "Astrônomo, geógrafo e matemático", povo: "Mundo islâmico",
+  nasc: "973", morte: "1048", local: "Kath, na Corásmia", hoje: "Usbequistão", mapa: [41.69, 60.75],
+  capa: "biruni1", retrato: "Escultura moderna: não há retrato feito em vida.",
+  resumo: "Mediu a Terra, anotou eclipses, aprendeu sânscrito para entender a Índia e escreveu cerca de 146 obras. Preferia observar a especular, e contava até os próprios erros.",
+  historia: [
+    ["Cedo no céu", "Aos 17 anos, calculou a latitude da sua cidade pela altura do Sol. Antes dos 22, já tinha estudado as maneiras conhecidas de desenhar o globo num mapa plano e inventado a sua."],
+    ["Fugas e eclipses", "Uma guerra civil o pôs em fuga em 995. Mesmo assim, em 997, combinou com Abu al-Wafa, em Bagdá, de observarem o mesmo eclipse da Lua. A diferença de horário deu a distância entre as cidades em longitude."],
+    ["Quase prisioneiro", "O sultão Mahmud o levou para Ghazna, talvez como prisioneiro. Nas campanhas do sultão, conheceu a Índia. Estudou a língua, os números, a religião e os costumes, e escreveu um livro que ainda é lido."]
+  ],
+  conceitos: [
+    ["O horizonte que afunda", "Do alto de um morro, o horizonte fica um pouco abaixo da linha do olhar. Com a altura do morro e esse ângulo, calcula-se o raio da Terra. Suba e veja.", "horizonte"],
+    ["Medir sem viajar", "Eratóstenes precisou de duas cidades distantes. Al-Biruni precisou de um morro, uma planície e trigonometria. Chegou a um raio próximo de 6.340 km. O valor de hoje é cerca de 6.371 km."],
+    ["Respeitar o erro", "Ptolomeu escolhia as medidas que combinavam com a teoria. Al-Biruni mostrava também as que deixava de lado. É assim que se faz ciência até hoje."]
+  ],
+  fatos: [
+    ["fato", "No livro Sombras, contou a história da tangente e da secante."],
+    ["fato", "Afirmou que a luz é imensamente mais rápida que o som."],
+    ["fato", "Só cerca de um quinto das suas obras chegou até nós."],
+    ["tradicao", "Que ele acertou o raio da Terra com erro mínimo. O número depende de quanto valia o côvado que ele usou, e isso não se sabe com certeza."]
+  ],
+  filosofia: ["Dá para entender o outro sem julgar?", "Ele estudou a Índia, terra de outra fé, lendo os livros na língua deles. O que muda quando ouvimos alguém antes de discordar?"],
+  galeria: ["biruni2"],
+  videos: [["bXrxmzl2674", "Ele mediu a Terra de uma única colina", "Dr. Bataineh", "4 min"]],
+  cartoes: [["Como Al-Biruni mediu o raio da Terra?", "Pela altura de um morro e pelo ângulo em que o horizonte afunda."], ["Como comparou a longitude de duas cidades?", "Com o mesmo eclipse da Lua, observado nas duas."], ["Que língua aprendeu para estudar a Índia?", "O sânscrito."]],
+  quiz: [["Quanto mais alto se sobe, o horizonte…", ["sobe", "afunda mais", "some", "não muda"], 1, "O ângulo de depressão aumenta com a altura."],
+    ["O que ele fazia com medidas que descartava?", ["Escondia", "Mostrava também", "Trocava", "Queimava"], 1, "Isso o diferencia de Ptolomeu."],
+    ["Quantas obras ele escreveu, mais ou menos?", ["6", "46", "146", "1.460"], 2, "É a estimativa dos historiadores."]],
+  fontes: [MT("Al-Biruni"), { t: "Encyclopaedia Iranica: Biruni e a geografia", u: "https://iranicaonline.org/articles/biruni-abu-rayhan-iv" }]
+},
+{
+  id: "tusi", nome: "Nasir al-Din al-Tusi", chamada: "Fez da trigonometria uma ciência", quem: "Matemático, astrônomo e filósofo", povo: "Mundo islâmico",
+  nasc: "1201", morte: "1274", local: "Tus, na Pérsia", hoje: "Irã", mapa: [36.48, 59.51],
+  capa: "tusi1", medalha: true, retrato: "Selo do Irã: não há retrato feito em vida.",
+  resumo: "Viveu no século das invasões mongóis. No meio da destruição, convenceu o conquistador a construir um observatório, reuniu sábios e livros e escreveu a primeira obra só de trigonometria que chegou até nós.",
+  historia: [
+    ["Estudar enquanto dá", "Aprendeu lógica e metafísica com um tio e matemática em Nishapur. Por volta de 1220, os mongóis chegaram à sua região."],
+    ["O castelo na montanha", "Refugiou-se nas fortalezas dos ismaelitas, como Alamut. Ali escreveu parte de sua melhor obra. Não se sabe se podia sair quando quisesse."],
+    ["O observatório de Maragha", "Em 1256, Alamut caiu diante de Hulagu, neto de Gengis Khan. Al-Tusi virou conselheiro dele e o convenceu a erguer um observatório, que funcionou a partir de 1262, com uma grande biblioteca."]
+  ],
+  conceitos: [
+    ["Dois círculos fazem uma reta", "Um círculo rola dentro de outro com o dobro do tamanho. Um ponto da borda deveria fazer uma curva, não é? Gire e veja.", "casal"],
+    ["A lei dos senos", "Em todo triângulo, cada lado dividido pelo seno do ângulo oposto dá o mesmo valor. Ela já era conhecida antes dele. Al-Tusi a organizou, com toda a trigonometria, no Tratado do Quadrilátero."],
+    ["Uma ciência própria", "Antes, senos e tangentes eram ferramenta da astronomia. Com ele, a trigonometria ganhou um livro só dela e virou assunto da matemática."]
+  ],
+  fatos: [
+    ["fato", "Astrônomos chineses ajudaram a construir e a usar o observatório de Maragha."],
+    ["fato", "Suas tabelas dos planetas custaram doze anos de observações."],
+    ["fato", "O par de círculos aparece também em Copérnico, cerca de 250 anos depois. Se Copérnico o tirou de Al-Tusi, os historiadores ainda discutem."],
+    ["tradicao", "Que ele entregou o castelo de Alamut aos mongóis. Alguns afirmam, mas não há certeza."]
+  ],
+  filosofia: ["Servir ao vencedor para salvar os livros?", "Al-Tusi trabalhou para quem destruiu Bagdá, e com isso protegeu sábios e bibliotecas. Foi traição, prudência ou coragem?"],
+  galeria: ["tusi2", "tusi3"],
+  videos: [["ICDFiL2Zk0U", "Nasir al-Din al-Tusi (em inglês)", "Ismaili Kids TV", "2 min"]],
+  cartoes: [["O que é o par de Tusi?", "Um círculo rolando dentro de outro com o dobro do tamanho: o ponto da borda anda em linha reta."], ["O que diz a lei dos senos?", "Lado dividido pelo seno do ângulo oposto dá sempre o mesmo valor no triângulo."], ["Onde ficava seu observatório?", "Em Maragha, no atual Irã."]],
+  quiz: [["No par de Tusi, o ponto da borda descreve…", ["um círculo", "um segmento de reta", "uma espiral", "um quadrado"], 1, "Dois giros somados viram vai e vem."],
+    ["O círculo de fora é quantas vezes maior?", ["Uma e meia", "Duas", "Três", "Quatro"], 1, "O raio de fora é o dobro."],
+    ["Antes dele, a trigonometria servia sobretudo à…", ["música", "astronomia", "medicina", "pintura"], 1, "Ele a tratou como assunto próprio."]],
+  fontes: [MT("Al-Tusi_Nasir")]
+},
+{
+  id: "kepler", nome: "Johannes Kepler", chamada: "Achou a forma do caminho dos planetas", quem: "Matemático e astrônomo", povo: "Alemanha",
+  nasc: "1571", morte: "1630", local: "Weil der Stadt", hoje: "Alemanha", mapa: [48.7508, 8.8706],
+  capa: "kepler1", retrato: "Retrato tradicionalmente identificado como Kepler.",
+  resumo: "Queria provar que Deus fez o céu com figuras perfeitas. Os dados disseram outra coisa, e ele teve a coragem de acreditar nos dados.",
+  frase: ["Minha guerra com Marte.", "Como ele chamava os anos de contas sobre a órbita do planeta"],
+  historia: [
+    ["O menino da estalagem", "O pai era soldado mercenário e foi embora de vez quando ele tinha cinco anos. Kepler ajudava a servir na estalagem do avô. Ia ser pastor, mas foi dar aula de matemática em Graz."],
+    ["Um sonho de sólidos", "Em 1596, propôs que os cinco poliedros regulares, um dentro do outro, explicavam as distâncias entre os planetas. A ideia estava errada, mas o livro o levou a Tycho Brahe, dono das melhores observações da época."],
+    ["Marte", "Com os dados de Tycho, encheu quase mil folhas de contas. O círculo não servia. A órbita era uma elipse, com o Sol num dos focos. Publicou em 1609."]
+  ],
+  conceitos: [
+    ["Áreas iguais em tempos iguais", "Perto do Sol, o planeta corre. Longe, passeia. Mas a fatia varrida em cada mês tem sempre a mesma área. Avance o tempo.", "areas"],
+    ["As três leis", "A órbita é uma elipse com o Sol num foco. A linha até o Sol varre áreas iguais em tempos iguais. O quadrado do tempo de volta é proporcional ao cubo da distância média."],
+    ["Empilhar laranjas", "Em 1611, disse que o jeito do feirante, em pirâmide, é o que desperdiça menos espaço. Parece óbvio. A prova só veio em 1998, com Thomas Hales e um computador."]
+  ],
+  fatos: [
+    ["fato", "Inventou a palavra “satélite” para as luas de Júpiter."],
+    ["fato", "Defendeu a própria mãe, acusada de bruxaria. Ela foi solta em 1621."],
+    ["fato", "Suas Tabelas Rudolfinas, de 1627, eram as mais exatas até então."],
+    ["lenda", "Que ele era um místico sem método. Era muito religioso, mas conferia cada ideia com os dados e tinha noção clara do erro de medida."]
+  ],
+  filosofia: ["Você largaria uma ideia bonita?", "Kepler amava os círculos e os poliedros. Abriu mão deles porque os números não batiam. Quando foi a última vez que um fato fez você mudar de ideia?"],
+  galeria: ["kepler2", "kepler3", "kepler4"],
+  videos: [["g1b8zZ3LZhY", "Primeira Lei de Kepler", "Socratica Português", "4 min"], ["iQNpJMBObnQ", "Segunda Lei de Kepler", "Socratica Português", "4 min"]],
+  cartoes: [["Qual é a forma da órbita de um planeta?", "Uma elipse, com o Sol num dos focos."], ["O que diz a segunda lei de Kepler?", "A linha do Sol ao planeta varre áreas iguais em tempos iguais."], ["O que diz a conjectura de Kepler?", "Empilhar esferas em pirâmide é o jeito que desperdiça menos espaço."]],
+  quiz: [["Onde o planeta anda mais depressa?", ["Longe do Sol", "Perto do Sol", "Sempre igual", "No meio"], 1, "Para varrer a mesma área com um raio curto, precisa andar mais."],
+    ["De quem eram as observações que ele usou?", ["Galileu", "Tycho Brahe", "Newton", "Ptolomeu"], 1, "Tycho mediu o céu a olho nu com enorme precisão."],
+    ["Que planeta foi a sua “guerra”?", ["Vênus", "Marte", "Júpiter", "Saturno"], 1, "Foi a órbita de Marte que revelou a elipse."]],
+  fontes: [MT("Kepler"), SEP("kepler", "Johannes Kepler")]
+},
+{
+  id: "lagrange", nome: "Joseph-Louis Lagrange", chamada: "Escreveu a mecânica sem um só desenho", quem: "Matemático", povo: "Itália e França",
+  nasc: "1736", morte: "1813", local: "Turim", hoje: "Itália", mapa: [45.0703, 7.6869],
+  capa: "lagrange1", medalha: true, retrato: "Retrato de Lagrange.",
+  resumo: "Tímido e modesto, transformou a mecânica em pura álgebra, provou que todo número é soma de quatro quadrados e ajudou a criar o sistema métrico, em plena Revolução Francesa.",
+  frase: ["Se eu fosse rico, provavelmente não teria me dedicado à matemática.", "Lagrange, sobre o dinheiro que o pai perdeu"],
+  historia: [
+    ["Giuseppe, de Turim", "Foi o mais velho de onze filhos, e só dois chegaram à idade adulta. Achava a geometria grega sem graça, até ler um texto de Halley sobre álgebra. Aos 19 anos já era professor."],
+    ["Vinte anos em Berlim", "Escreveu a Euler, que se encantou com suas ideias. Em 1766, ocupou o lugar dele em Berlim, onde fez boa parte da sua obra."],
+    ["Paris em revolução", "Chegou em 1787. No Terror, uma lei mandou prender estrangeiros, e o químico Lavoisier conseguiu protegê-lo. Lavoisier acabou na guilhotina. “Bastou um instante para cair essa cabeça, e cem anos não darão outra igual”, disse Lagrange."]
+  ],
+  conceitos: [
+    ["Quatro quadrados bastam", "Todo número inteiro positivo é a soma de, no máximo, quatro quadrados perfeitos. Lagrange provou em 1770. Escolha um número e veja.", "quadrados"],
+    ["Mecânica sem figuras", "No prefácio da Mecânica Analítica, ele avisa: não há desenhos neste livro. O movimento virou equações, que seguem sempre o mesmo caminho."],
+    ["Por que falta fórmula?", "Perguntou por que as equações até o grau 4 têm fórmula. Olhou para as trocas entre as raízes. Foi o primeiro passo do caminho de Abel e de Galois."]
+  ],
+  fatos: [
+    ["fato", "Presidiu a comissão que criou o sistema métrico."],
+    ["fato", "Seu contrato em Paris dizia que não precisava dar aula. A Revolução mudou isso."],
+    ["fato", "Foi professor de Fourier, que achou sua voz fraca e seu sotaque forte, mas o considerou o primeiro entre os sábios da Europa."],
+    ["tradicao", "Ser chamado só de francês. Ele nasceu em Turim e foi batizado Giuseppe Lodovico Lagrangia. A Itália também o reclama."]
+  ],
+  filosofia: ["Entender é ver ou é calcular?", "Lagrange tirou todos os desenhos do seu livro. Você entende melhor com uma figura ou com uma conta? Será que todos aprendem do mesmo jeito?"],
+  galeria: ["lagrange2"],
+  videos: [["397uwvQuguE", "Joseph-Louis Lagrange", "MATEMÁTICO 1O", "6 min"]],
+  cartoes: [["O que diz o teorema dos quatro quadrados?", "Todo inteiro positivo é soma de no máximo quatro quadrados perfeitos."], ["O que não há na Mecânica Analítica?", "Desenhos: só equações."], ["Que sistema de medidas ele ajudou a criar?", "O sistema métrico."]],
+  quiz: [["Quantos quadrados são precisos para formar 7?", ["2", "3", "4", "5"], 2, "7 = 4 + 1 + 1 + 1."],
+    ["Quem o protegeu durante o Terror?", ["Napoleão", "Lavoisier", "Euler", "Robespierre"], 1, "O químico intercedeu por ele, e morreu em 1794."],
+    ["Quem ele substituiu em Berlim?", ["Newton", "Euler", "Gauss", "Pascal"], 1, "Em 1766, quando Euler voltou à Rússia."]],
+  fontes: [MT("Lagrange")]
+},
+{
+  id: "fourier", nome: "Joseph Fourier", chamada: "Desmontou tudo em ondas", quem: "Matemático e físico", povo: "França",
+  nasc: "1768", morte: "1830", local: "Auxerre", hoje: "França", mapa: [47.7982, 3.5673],
+  capa: "fourier1", retrato: "Retrato de Fourier.",
+  resumo: "Filho de alfaiate, órfão aos dez anos, quase padre, quase guilhotinado. Ao estudar o calor, descobriu que quase qualquer forma pode ser feita com ondas simples somadas.",
+  frase: ["Ontem fiz 21 anos. Nessa idade, Newton e Pascal já tinham muitos títulos para a imortalidade.", "Carta de Fourier, 1789"],
+  historia: [
+    ["Padre ou matemático?", "Foi o nono de doze irmãos. Aos 14 anos já tinha estudado os seis volumes de um curso de matemática. Entrou num mosteiro, mas saiu antes dos votos."],
+    ["Revolução e prisão", "Entrou na política por acreditar na igualdade. Foi preso em 1794 e temeu a guilhotina. A queda de Robespierre o salvou."],
+    ["Egito, Grenoble e o calor", "Foi com Napoleão ao Egito e depois governou a região de Grenoble. Drenou pântanos, abriu estrada e, nas horas livres, escreveu sobre o calor. Lagrange e Laplace não se convenceram. O livro saiu em 1822."]
+  ],
+  conceitos: [
+    ["Uma onda quadrada feita de curvas", "Some uma onda, depois outra três vezes mais rápida e menor, depois outra. As curvas vão formando degraus. Aumente a quantidade.", "ondas"],
+    ["A receita de um som", "Um violão e uma flauta tocam a mesma nota, mas a mistura de ondas é diferente. As séries de Fourier dizem quanto há de cada uma. É como descobrir a receita pelo sabor."],
+    ["No seu bolso", "Áudio e fotos comprimidos usam ideias que vêm dele: guardam-se as ondas que importam e descartam-se as que quase não se percebem."]
+  ],
+  fatos: [
+    ["fato", "Foi secretário do Instituto do Cairo, e Napoleão era um dos membros da seção de matemática."],
+    ["fato", "Ganhou o prêmio de 1811, mas os juízes reclamaram da falta de rigor."],
+    ["fato", "Quando Napoleão voltou do exílio e entrou em Grenoble por um portão, Fourier saiu às pressas por outro."],
+    ["tradicao", "Conta-se que ele se enrolava em cobertores mesmo no calor, por achar que o calor curava."]
+  ],
+  filosofia: ["O todo é a soma das partes?", "Um acorde é feito de ondas simples, mas o que emociona é o conjunto. Quando desmontamos algo para entender, o que ganhamos? E o que se perde?"],
+  galeria: ["fourier2", "fourier3"],
+  videos: [["LbCRtUTMhAY", "Breve biografia de Fourier", "Prof. Naasson Alcantara Jr.", "4 min"]],
+  cartoes: [["O que é uma série de Fourier?", "Uma soma de ondas simples que reproduz uma forma mais complicada."], ["Que fenômeno levou Fourier às séries?", "A propagação do calor."], ["Por que flauta e violão soam diferentes na mesma nota?", "Porque misturam as ondas em quantidades diferentes."]],
+  quiz: [["Quanto mais ondas somamos, a figura fica…", ["mais longe da forma", "mais perto da forma", "igual", "vazia"], 1, "Cada onda corrige um pouco."],
+    ["Para que país foi com Napoleão?", ["Rússia", "Egito", "Espanha", "Brasil"], 1, "Em 1798."],
+    ["Qual era a profissão do pai?", ["Médico", "Alfaiate", "Juiz", "Soldado"], 1, "Ele perdeu os pais ainda criança."]],
+  fontes: [MT("Fourier")]
+},
+{
+  id: "cauchy", nome: "Augustin-Louis Cauchy", chamada: "Ensinou o cálculo a não confiar no olho", quem: "Matemático e engenheiro", povo: "França",
+  nasc: "1789", morte: "1857", local: "Paris", hoje: "França", mapa: [48.8566, 2.3522],
+  capa: "cauchy1", retrato: "Litografia do século XIX.",
+  resumo: "Nasceu no ano da Revolução. Deu ao cálculo o que faltava: definições claras e provas. Escreveu 789 trabalhos, e foi tão difícil no convívio quanto brilhante no papel.",
+  historia: [
+    ["Pão contado", "Na infância, a família fugiu do Terror para Arcueil, com pouco pão e bolacha dura. Lagrange, amigo do pai, deu um conselho: primeiro as línguas, depois a matemática."],
+    ["Engenheiro que calculava", "Trabalhou no porto de Cherbourg para a frota de Napoleão. Acordava às quatro da manhã e fazia matemática nas horas vagas. Em 1821, publicou o Curso de Análise, para seus alunos."],
+    ["Fiel e teimoso", "Recusou-se a jurar lealdade ao novo rei, perdeu os cargos e passou oito anos fora da França. Só recuperou a cátedra em 1848."]
+  ],
+  conceitos: [
+    ["Tão perto quanto você quiser", "Você escolhe a margem de erro. Cauchy responde a partir de que passo a sequência nunca mais sai dela. Se há sempre resposta, existe limite. Aperte a margem.", "margem"],
+    ["Somas que chegam e somas que fogem", "1/2 + 1/4 + 1/8 + … chega a 1. Já 1 + 1/2 + 1/3 + 1/4 + … passa de qualquer número. Cauchy estudou com cuidado quando uma soma infinita faz sentido."],
+    ["Ver não basta", "Antes, muita coisa valia porque “se vê” no desenho. Ele passou a exigir definição e prova. Mais tarde, Weierstrass completou o trabalho."]
+  ],
+  fatos: [
+    ["fato", "Numa eleição para o Instituto, não recebeu nenhum dos 53 votos."],
+    ["fato", "Demorou anos com um trabalho de Abel. O parecer saiu quando Abel já tinha morrido, e foi apressado."],
+    ["fato", "Deu aulas ao neto do rei exilado. O príncipe não se interessava, e Cauchy gritava."],
+    ["tradicao", "Que ele perdeu de propósito os manuscritos de Galois. O descuido é conhecido, mas os historiadores hoje contam uma história mais complicada."]
+  ],
+  filosofia: ["Grande obra, pessoa difícil", "Abel escreveu que Cauchy era louco, mas o único que sabia como a matemática devia ser feita. Dá para admirar o trabalho sem aprovar as atitudes?"],
+  galeria: ["cauchy2"],
+  videos: [["NrhemjlPwA4", "Cauchy e o rigor da matemática", "Wendell Cassio Augusto Noce", "8 min"]],
+  cartoes: [["O que quer dizer “o limite é L”?", "Para qualquer margem escolhida, a partir de certo passo todos os termos ficam a menos dessa margem de L."], ["Qual livro de 1821 trouxe rigor ao cálculo?", "O Curso de Análise, de Cauchy."], ["Toda soma de parcelas cada vez menores tem limite?", "Não. 1 + 1/2 + 1/3 + … cresce sem parar."]],
+  quiz: [["1/2 + 1/4 + 1/8 + … se aproxima de…", ["1/2", "1", "2", "infinito"], 1, "Falta sempre metade do que faltava."],
+    ["1 + 1/2 + 1/3 + 1/4 + … se aproxima de…", ["1", "2", "3", "nenhum número"], 3, "Ela passa de qualquer valor, bem devagar."],
+    ["Por que ele perdeu os cargos em 1830?", ["Errou contas", "Não jurou lealdade ao rei", "Adoeceu", "Brigou com Abel"], 1, "Era fiel ao rei deposto."]],
+  fontes: [MT("Cauchy")]
+},
+{
+  id: "boole", nome: "George Boole", chamada: "Fez contas com o pensamento", quem: "Matemático e professor", povo: "Inglaterra",
+  nasc: "1815", morte: "1864", local: "Lincoln", hoje: "Inglaterra", mapa: [53.2307, -0.5406],
+  capa: "boole1", retrato: "Retrato de George Boole.",
+  resumo: "Filho de sapateiro, nunca fez faculdade. Aprendeu línguas e matemática sozinho, abriu uma escola aos 19 anos e transformou a lógica em álgebra. Os computadores funcionam com ela.",
+  historia: [
+    ["O filho do sapateiro", "O pai gostava mais de telescópios do que de sapatos, e o negócio ia mal. Aos 14 anos, George traduziu um poema grego tão bem que um professor duvidou que fosse dele."],
+    ["Arrimo de família", "Aos 16 começou a dar aulas para sustentar os pais e os irmãos. Lia Lagrange e Laplace à noite. Mais tarde lamentou os quase cinco anos que perdeu por estudar sem mestre."],
+    ["Cork", "Em 1849, virou o primeiro professor de matemática da nova universidade de Cork, na Irlanda. Ali se casou com Mary Everest. Em 1854, publicou As Leis do Pensamento."]
+  ],
+  conceitos: [
+    ["Ligado ou desligado", "Só há dois valores: 1 é verdadeiro, 0 é falso. Com E, OU e NÃO montam-se todos os raciocínios. Mexa nas chaves e veja a lâmpada.", "portas"],
+    ["Uma álgebra estranha", "Se x é “coisas brancas”, então x vezes x continua sendo “coisas brancas”: x² = x. Quais números obedecem a isso? Só 0 e 1."],
+    ["Do papel ao chip", "Em 1937, Claude Shannon notou que os circuitos com chaves seguem essa mesma álgebra. Cada busca com “e” e “ou” no seu celular é Boole trabalhando."]
+  ],
+  fatos: [
+    ["fato", "Ganhou a medalha da Royal Society em 1844, sem ter diploma."],
+    ["fato", "O monte Everest tem o nome do tio de sua esposa, George Everest."],
+    ["fato", "Morreu aos 49 anos, depois de andar três quilômetros na chuva e dar aula com a roupa molhada."],
+    ["tradicao", "Conta-se que a esposa, para curá-lo, jogava baldes de água na cama, por crer que o remédio deve se parecer com a causa."]
+  ],
+  filosofia: ["Pensar é calcular?", "Boole chamou seu livro de As Leis do Pensamento. Dúvida, talvez, saudade: tudo cabe em 0 e 1?"],
+  galeria: ["boole2"],
+  videos: [["70oLP7TQ8z8", "O que é a lógica booleana?", "Andre Carciano", "3 min"]],
+  cartoes: [["Quais são os dois valores da álgebra de Boole?", "0 (falso) e 1 (verdadeiro)."], ["Quando “A e B” é verdadeiro?", "Só quando os dois são verdadeiros."], ["Que livro de Boole criou a álgebra da lógica?", "As Leis do Pensamento, de 1854."]],
+  quiz: [["“A ou B” é falso quando…", ["só A é falso", "os dois são falsos", "só B é falso", "nunca"], 1, "Basta um verdadeiro para o OU valer."],
+    ["Quais números comuns obedecem a x² = x?", ["1 e 2", "0 e 1", "Só 1", "Todos"], 1, "x² − x = 0 dá x = 0 ou x = 1."],
+    ["Com que idade Boole abriu sua escola?", ["14", "19", "30", "49"], 1, "Em 1834, em Lincoln."]],
+  fontes: [MT("Boole"), SEP("boole", "George Boole")]
+},
+{
+  id: "nightingale", nome: "Florence Nightingale", chamada: "Salvou vidas com um gráfico", quem: "Enfermeira e estatística", povo: "Inglaterra",
+  nasc: "1820", morte: "1910", local: "Florença", hoje: "Itália", mapa: [43.7696, 11.2558],
+  capa: "nightingale1", retrato: "Fotografia de Henry Hering.",
+  resumo: "Fundadora da enfermagem moderna, ela também amava números. Contou os mortos da guerra, descobriu que a sujeira matava mais que as balas e desenhou um gráfico que ninguém no governo pôde ignorar.",
+  historia: [
+    ["A filha que queria estudar", "Em 1840, implorou aos pais que a deixassem aprender matemática, em vez de bordar e dançar quadrilha. Venceu depois de muita briga."],
+    ["A guerra da Crimeia", "Em novembro de 1854, chegou com 38 enfermeiras ao hospital militar de Scutari, na atual Istambul. Havia feridos no chão, ratos e esgoto. Ela organizou a limpeza, a comida e, sobretudo, os registros."],
+    ["Números contra a teimosia", "De volta a Londres, usou os dados para convencer a rainha e os ministros a reformar os hospitais do exército. Doente por muitos anos, trabalhou da cama e escreveu cerca de 200 livros e relatórios."]
+  ],
+  conceitos: [
+    ["A rosa das mortes", "Cada fatia é um mês. A área mostra quantos morreram: de doença, de ferimentos e de outras causas. Passe os meses e compare.", "rosa"],
+    ["Contar para mudar", "Em janeiro de 1855, morreram 2.761 soldados por doenças contagiosas e 83 por ferimentos. Dito assim, é um número. Desenhado, é um escândalo."],
+    ["Área, e não comprimento", "Se o raio dobrar, a área fica quatro vezes maior. Por isso, no gráfico dela, é a área que vale, e não o raio. Muito gráfico por aí engana justamente nisso."]
+  ],
+  fatos: [
+    ["fato", "Em 1858, foi a primeira mulher eleita para a Sociedade Real de Estatística."],
+    ["fato", "Seu nome é o da cidade onde nasceu. A irmã, nascida em Nápoles, chamava-se Parthenope, o antigo nome grego da cidade."],
+    ["fato", "Em 1907, foi a primeira mulher a receber a Ordem do Mérito britânica."],
+    ["tradicao", "Que ela, sozinha, fez a mortalidade despencar. Seu trabalho foi enorme, mas a queda também se deve à equipe que limpou o esgoto e a água em 1855."]
+  ],
+  filosofia: ["Um número pode comover?", "Atrás de cada fatia do gráfico havia rapazes com nome e família. Como contar pessoas sem esquecer que são pessoas?"],
+  galeria: ["nightingale2", "nightingale3"],
+  videos: [["kJe4FrjshQM", "O gráfico que mudou a história", "Storytelling com Dados", "8 min"]],
+  cartoes: [["O que matava mais na guerra da Crimeia?", "As doenças contagiosas, muito mais que os ferimentos."], ["No gráfico de Nightingale, o que representa a quantidade?", "A área da fatia."], ["Se o raio dobra, o que acontece com a área?", "Fica quatro vezes maior."]],
+  quiz: [["Em janeiro de 1855, a maioria morreu de…", ["ferimentos", "doenças", "fome", "frio"], 1, "Foram 2.761 mortes por doença contra 83 por ferimentos."],
+    ["Se o raio triplica, a área fica…", ["3 vezes maior", "6 vezes maior", "9 vezes maior", "igual"], 2, "3² = 9."],
+    ["Ela foi a primeira mulher na Sociedade Real de…", ["Música", "Estatística", "Química", "Navegação"], 1, "Em 1858."]],
+  fontes: [MT("Nightingale")]
+},
+{
+  id: "poincare", nome: "Henri Poincaré", chamada: "O último que soube um pouco de tudo", quem: "Matemático, físico e filósofo", povo: "França",
+  nasc: "1854", morte: "1912", local: "Nancy", hoje: "França", mapa: [48.6921, 6.1844],
+  capa: "poincare1", retrato: "Fotografia de Poincaré.",
+  resumo: "Mal enxergava o quadro na escola. Mesmo assim, criou uma geometria que se vê com a imaginação, encontrou o caos num erro seu e escreveu sobre como nascem as ideias.",
+  frase: ["É pela lógica que provamos, é pela intuição que descobrimos.", "Poincaré, 1904"],
+  historia: [
+    ["O “monstro da matemática”", "Assim o chamava um professor do colégio. Como quase não via o quadro, aprendeu a imaginar o que ouvia. Formou-se engenheiro de minas antes de ser professor em Paris."],
+    ["Um erro premiado", "O rei da Suécia ofereceu um prêmio sobre o movimento de três astros. Poincaré venceu. Antes de publicar, percebeu um erro. Ao consertá-lo, encontrou movimentos tão complicados que hoje os chamamos de caos."],
+    ["No degrau do ônibus", "Passou dias sem resolver um problema e largou-o. Ao pôr o pé no degrau de um ônibus, a resposta veio inteira. Ele contou isso para mostrar que a mente trabalha até quando descansa."]
+  ],
+  conceitos: [
+    ["O laço que não fecha", "Ponha um elástico numa bola e puxe: ele sempre encolhe até um ponto. Numa rosquinha, pode ficar preso no furo. Escolha e aperte.", "laco"],
+    ["A conjectura", "Em 1904, ele perguntou: num espaço de três dimensões, se todo laço encolhe, esse espaço é uma esfera? A resposta demorou quase cem anos. É sim. Grigori Perelman provou em 2002 e 2003, e recusou um milhão de dólares."],
+    ["Descansar também é estudar", "Trabalhava quatro horas por dia, das 10 ao meio-dia e das 17 às 19. À noite, nada importante, para não perder o sono."]
+  ],
+  fatos: [
+    ["fato", "Desenvolveu, com Lorentz e ao mesmo tempo que Einstein, ideias centrais da relatividade."],
+    ["fato", "Seu primo Raymond foi presidente da França na Primeira Guerra."],
+    ["fato", "Escreveu livros de ciência para o público, lidos até hoje, como A Ciência e a Hipótese."],
+    ["lenda", "Que todo gênio é bom em tudo. Na escola de engenharia, ele era apenas mediano em desenho e em exercícios físicos, e não conseguiu aprender piano."]
+  ],
+  filosofia: ["De onde vêm as ideias?", "Poincaré achava que a inspiração só visita quem trabalhou antes. Você já entendeu algo no banho, na cama ou no ônibus? O que tinha feito antes?"],
+  galeria: ["poincare2"],
+  videos: [["RY4fB99Oiuw", "Conjectura de Poincaré: um problema de 1 milhão de dólares", "Tem Ciência", "11 min"]],
+  cartoes: [["O que estuda a topologia?", "O que não muda quando se estica e entorta sem rasgar nem colar."], ["Quem provou a conjectura de Poincaré?", "Grigori Perelman, em 2002 e 2003."], ["Como se distingue uma bola de uma rosquinha com um laço?", "Na bola, todo laço encolhe até um ponto. Na rosquinha, alguns ficam presos."]],
+  quiz: [["Em qual superfície todo laço encolhe até um ponto?", ["Rosquinha", "Bola", "Anel", "Caneca com asa"], 1, "Na bola não há furo que prenda o laço."],
+    ["O erro no trabalho premiado levou à descoberta…", ["do zero", "do caos", "do π", "da elipse"], 1, "Corrigindo-o, achou movimentos imprevisíveis."],
+    ["Onde lhe veio uma ideia famosa?", ["No banho", "Ao subir num ônibus", "Num sonho", "Sob uma árvore"], 1, "Ele mesmo contou a história."]],
+  fontes: [MT("Poincare"), SEP("poincare", "Henri Poincaré")]
+},
+{
+  id: "mirzakhani", nome: "Maryam Mirzakhani", chamada: "A primeira mulher com a Medalha Fields", quem: "Matemática", povo: "Irã",
+  nasc: "1977", morte: "2017", local: "Teerã", hoje: "Irã", mapa: [35.6892, 51.389],
+  capa: "mirzakhani1", medalha: true, retrato: "Maryam em Seul, em 2014.",
+  resumo: "Queria ser escritora. Uma professora disse que ela não tinha talento para a matemática. Anos depois, tornou-se a primeira mulher a receber a Medalha Fields, por desvendar superfícies que só existem na imaginação.",
+  frase: ["Eu penso devagar, e preciso de muito tempo até conseguir organizar as ideias.", "Maryam Mirzakhani"],
+  historia: [
+    ["Histórias em Teerã", "Cresceu durante a guerra entre Irã e Iraque. Inventava histórias de uma menina que fazia grandes coisas. No primeiro ano do ginásio, foi mal em matemática e desanimou. No ano seguinte, outra professora a encorajou."],
+    ["A primeira da turma", "Nenhuma menina tinha entrado na equipe iraniana da olimpíada. A diretora disse que ela podia ser a primeira. Ganhou ouro em 1994 e em 1995, com nota máxima na segunda."],
+    ["Harvard, Princeton, Stanford", "Em 1998, sobreviveu a um acidente de ônibus que matou sete colegas. Doutorou-se em Harvard em 2004. Já doente, recebeu a Medalha Fields em 2014. Morreu aos 40 anos."]
+  ],
+  conceitos: [
+    ["A bola de bilhar que não para", "Lance uma bola sem atrito: que desenho o caminho faz? Problemas assim se ligam às superfícies que ela estudou. Mude a direção.", "bilhar"],
+    ["Contar caminhos", "Numa superfície curva com furos, quantos laços existem que são os mais curtos possíveis e não se cruzam? Ela descobriu como essa quantidade cresce com o comprimento."],
+    ["Ordem onde se esperava bagunça", "Com Alex Eskin, mostrou que certos caminhos, que pareciam se espalhar sem regra, formam sempre figuras bem-comportadas. O trabalho levou anos."]
+  ],
+  fatos: [
+    ["fato", "Seu orientador contou que ela imaginava um quadro inteiro, descrevia-o e perguntava: “Está certo?”"],
+    ["fato", "Recebeu a medalha no mesmo dia que Artur Avila, em 13 de agosto de 2014."],
+    ["tradicao", "Conta-se que desenhava em folhas enormes no chão, e a filha pequena dizia que a mãe estava pintando."],
+    ["lenda", "Que os grandes matemáticos pensam rápido. Ela mesma dizia que pensava devagar."]
+  ],
+  filosofia: ["Quem decide o seu talento?", "Uma professora disse que não. Outra disse que sim. Quantas Maryams paramos com uma frase? E quantas despertamos?"],
+  galeria: ["mirzakhani2"],
+  videos: [["LxuVSW4VZ78", "Maryam Mirzakhani, Medalha Fields (em inglês)", "Simons Foundation", "3 min"]],
+  cartoes: [["Quem foi a primeira mulher a receber a Medalha Fields?", "Maryam Mirzakhani, em 2014."], ["Que brasileiro recebeu a medalha no mesmo dia?", "Artur Avila."], ["Como a bola de bilhar rebate na borda?", "Sai com o mesmo ângulo com que chegou."]],
+  quiz: [["O que Maryam queria ser quando criança?", ["Médica", "Escritora", "Piloto", "Pintora"], 1, "Ela adorava livros e inventava histórias."],
+    ["Quantos ouros ganhou na olimpíada internacional?", ["Nenhum", "1", "2", "3"], 2, "Em 1994 e em 1995."],
+    ["Ela dizia que pensava…", ["depressa", "devagar", "só à noite", "em voz alta"], 1, "E chegou aonde quase ninguém chegou."]],
+  fontes: [MT("Mirzakhani")]
+},
+{
+  id: "gomide", nome: "Elza Furtado Gomide", chamada: "A sala dela estava sempre aberta", quem: "Matemática e professora", povo: "Brasil",
+  nasc: "1925", morte: "2013", local: "São Paulo", hoje: "São Paulo, Brasil", mapa: [-23.5505, -46.6333],
+  capa: "gomide1", medalha: true, retrato: "Participantes do 1º Colóquio Brasileiro de Matemática. Não encontramos foto de uso livre só dela.",
+  resumo: "Primeira doutora em matemática pela USP e uma das primeiras do Brasil. Mudou a ordem de ensinar cálculo, defendeu a formação de professores e traduziu a História da Matemática de Boyer.",
+  historia: [
+    ["A casa da Rua Augusta", "Estudou em casa até os 11 anos, entre dois pianos e uma grande biblioteca. Dos 5 aos 12, nadava todo dia no rio Pinheiros. O pai, professor de matemática, foi depois seu mestre no ginásio, e mais severo com ela do que com os outros."],
+    ["Da física à matemática", "Entrou na USP para fazer física e descobriu que seu lugar era a matemática. Em 27 de novembro de 1950, defendeu a tese, datilografada, com os símbolos escritos à mão."],
+    ["Chefe em tempos duros", "Dirigiu o departamento a partir de 1968, em plena ditadura. Largou a pesquisa para cuidar do ensino. Lutou contra a licenciatura em ciências que o governo queria impor."]
+  ],
+  conceitos: [
+    ["Primeiro a ideia, depois o rigor", "Qual é a área debaixo de uma curva? Encha de retângulos. Quanto mais finos, menor o erro. A ideia se entende antes da teoria. Aumente a quantidade.", "retangulos"],
+    ["Cálculo antes de análise", "O curso da USP começava pela construção dos números reais. Ela achava a ideia linda, mas “uma tragédia” como primeiro contato. Convenceu o professor Catunda a inverter: primeiro o cálculo, depois a justificativa."],
+    ["A história como ferramenta", "Ver como uma ideia surgiu ajuda a escolher por onde começar a ensiná-la. Foi uma das conclusões dela depois de décadas de aula."]
+  ],
+  fatos: [
+    ["fato", "Traduziu a História da Matemática, de Carl Boyer, publicada no Brasil em 1974."],
+    ["fato", "Foi orientada por Jean Delsarte, do grupo francês Bourbaki, com um tema sugerido por André Weil."],
+    ["fato", "Os colegas entravam em sua sala mesmo quando ela não estava, para pegar um livro ou ler o jornal."],
+    ["tradicao", "Ser chamada de segunda doutora em matemática do Brasil. As fontes divergem, porque há duas teses de cerca de 1949: a de Maria Laura e a de Marília."]
+  ],
+  filosofia: ["Por onde se começa a ensinar?", "Pela definição exata ou por um problema que dá vontade de resolver? A ordem dos livros é a mesma ordem em que as pessoas entendem?"],
+  galeria: [],
+  videos: [["OD93QUct4ss", "Pioneiras da Ciência no Brasil: Elza Furtado Gomide", "CNPq", "2 min"]],
+  cartoes: [["Quem foi a primeira doutora em matemática pela USP?", "Elza Furtado Gomide, em 1950."], ["Como se aproxima a área sob uma curva?", "Somando retângulos cada vez mais finos."], ["Que livro de história ela traduziu?", "História da Matemática, de Carl Boyer."]],
+  quiz: [["Que mudança ela defendeu no curso?", ["Tirar as provas", "Cálculo antes de análise", "Só geometria", "Aulas em francês"], 1, "Primeiro a ideia, depois a justificativa."],
+    ["Com retângulos mais finos, o erro da área…", ["aumenta", "diminui", "não muda", "vira negativo"], 1, "Sobra cada vez menos espaço."],
+    ["Em que rio ela nadava?", ["Tietê", "Pinheiros", "Paraíba", "Amazonas"], 1, "Todos os dias, dos 5 aos 12 anos."]],
+  fontes: [MT("Gomide")]
+},
+{
+  id: "manfredo", nome: "Manfredo do Carmo", chamada: "Ensinou o mundo a medir curvas", quem: "Matemático e autor", povo: "Brasil",
+  nasc: "1928", morte: "2018", local: "Maceió", hoje: "Alagoas, Brasil", mapa: [-9.6498, -35.7089],
+  capa: "manfredo1", retrato: "Manfredo em 1968.",
+  resumo: "Engenheiro que virou geômetra. Formou a escola brasileira de geometria diferencial, no IMPA, e escreveu livros usados em universidades do mundo inteiro.",
+  historia: [
+    ["De Maceió a Recife", "Nasceu em Maceió, terra também de seu amigo Elon Lages Lima. Formou-se engenheiro civil em Recife, em 1951, mas a matemática falou mais alto."],
+    ["Berkeley", "Passou pelo IMPA em 1959 e foi para a Califórnia. Doutorou-se em 1963 com Shiing-Shen Chern, um dos maiores geômetras do século."],
+    ["Uma escola no Brasil", "Ensinou na Universidade de Brasília e saiu por causa da repressão. Em 1966, entrou no IMPA, onde ficou até o fim da vida. Presidiu a Sociedade Brasileira de Matemática de 1971 a 1973."]
+  ],
+  conceitos: [
+    ["A película de sabão", "Entre dois aros, a água com sabão escolhe a forma de menor área. Afaste os aros: a cintura afina, até que a película arrebenta.", "sabao"],
+    ["Quanto uma curva dobra", "A curvatura mede isso em cada ponto. Na reta, é zero. Num círculo pequeno, é grande; num círculo enorme, quase nada. Com ela, estudam-se estradas, lentes e o espaço."],
+    ["Mínima e estável?", "Uma superfície pode equilibrar-se e, com um sopro, desmanchar. Com João Lucas Barbosa, Manfredo achou uma condição que garante a estabilidade das superfícies mínimas."]
+  ],
+  fatos: [
+    ["fato", "Seu livro Geometria Diferencial de Curvas e Superfícies, de 1976, foi traduzido para vários idiomas."],
+    ["fato", "Orientou Celso Costa, que descobriu uma superfície mínima famosa, a superfície de Costa, e Keti Tenenblat."],
+    ["fato", "Com colegas, escreveu também Trigonometria e Números Complexos, para professores do ensino médio."],
+    ["fato", "Recebeu a Ordem Nacional do Mérito Científico em 1995."]
+  ],
+  filosofia: ["A natureza é econômica?", "A bolha de sabão acha a menor área sem saber matemática. Por que a natureza parece escolher o caminho mais simples? Ou somos nós que enxergamos assim?"],
+  galeria: ["manfredo2"],
+  videos: [["lp7wpXJj3hw", "Jornada Manfredo do Carmo", "Instituto de Matemática Pura e Aplicada", "6 min"]],
+  cartoes: [["O que é uma superfície mínima?", "Uma superfície que, com a borda dada, equilibra a área como a película de sabão."], ["Qual é a curvatura de uma reta?", "Zero."], ["Quem orientou Manfredo em Berkeley?", "Shiing-Shen Chern."]],
+  quiz: [["Qual círculo tem maior curvatura?", ["O de raio 10", "O de raio 5", "O de raio 1", "Todos iguais"], 2, "Quanto menor o raio, mais a curva dobra."],
+    ["Se os aros se afastam demais, a película…", ["engrossa", "arrebenta", "endurece", "cresce"], 1, "Deixa de existir a forma que liga os dois."],
+    ["Antes da matemática, ele se formou em…", ["Medicina", "Engenharia civil", "Direito", "Música"], 1, "Em Recife, em 1951."]],
+  fontes: [{ t: "IMPA: obituário de Manfredo do Carmo", u: "https://impa.br/notices/corpo-do-matematico-manfredo-do-carmo-e-enterrado-no-rio/" }, { t: "Departamento de Matemática da UnB: nota sobre Manfredo do Carmo", u: "https://mat.unb.br/index.php/outras-noticias/266-nota-do-mat-unb-falecimento-do-professor-manfredo-perdigao-do-carmo" }]
 }
 ];
 window.EPOCAS = [
@@ -1869,13 +2234,13 @@ window.EPOCAS = [
   { nome: "Alexandria romana", texto: "O céu em círculos, os primeiros símbolos, a última mestra.", ids: ["ptolomeu", "diofanto", "hipatia"] },
   { nome: "China", texto: "Problemas do império e a razão por trás das receitas.", ids: ["liuhui"] },
   { nome: "Índia", texto: "O zero, os negativos, o seno e as somas infinitas.", ids: ["aryabhata", "brahmagupta", "bhaskara", "madhava"] },
-  { nome: "Mundo islâmico", texto: "O encontro da Grécia com a Índia: álgebra, luz e poesia.", ids: ["alkhwarizmi", "alhazen", "khayyam"] },
+  { nome: "Mundo islâmico", texto: "O encontro da Grécia com a Índia: álgebra, luz e poesia.", ids: ["alkhwarizmi", "alhazen", "biruni", "khayyam", "tusi"] },
   { nome: "Renascimento", texto: "Mercadores, duelos e letras no lugar de números.", ids: ["fibonacci", "cardano", "viete", "napier"] },
-  { nome: "Século XVII", texto: "Coordenadas, acaso, movimento: nasce o cálculo.", ids: ["descartes", "fermat", "pascal", "newton", "leibniz"] },
-  { nome: "Século das Luzes", texto: "Escrever tudo com clareza e ensinar a todos.", ids: ["euler", "agnesi"] },
-  { nome: "Século XIX", texto: "Provar o impossível, curvar o espaço, contar o infinito.", ids: ["germain", "gauss", "lobachevsky", "abel", "galois", "lovelace", "riemann", "cantor", "kovalevskaya"] },
-  { nome: "Século XX", texto: "Simetria, limites da razão e a máquina que calcula.", ids: ["hilbert", "noether", "ramanujan", "godel", "turing"] },
-  { nome: "Brasil", texto: "De Souzinha, no tempo do Império, à Medalha Fields.", ids: ["gomesdesouza", "malbatahan", "marialaura", "marilia", "nachbin", "elon", "newtondacosta", "ubiratan", "palis", "avila"] }
+  { nome: "Século XVII", texto: "Coordenadas, acaso, movimento: nasce o cálculo.", ids: ["kepler", "descartes", "fermat", "pascal", "newton", "leibniz"] },
+  { nome: "Século das Luzes", texto: "Escrever tudo com clareza e ensinar a todos.", ids: ["euler", "agnesi", "lagrange"] },
+  { nome: "Século XIX", texto: "Provar o impossível, curvar o espaço, contar o infinito.", ids: ["fourier", "germain", "gauss", "cauchy", "lobachevsky", "abel", "galois", "boole", "lovelace", "nightingale", "riemann", "cantor", "kovalevskaya", "poincare"] },
+  { nome: "Séculos XX e XXI", texto: "Simetria, limites da razão e a máquina que calcula.", ids: ["hilbert", "noether", "ramanujan", "godel", "turing", "mirzakhani"] },
+  { nome: "Brasil", texto: "De Souzinha, no tempo do Império, à Medalha Fields.", ids: ["gomesdesouza", "malbatahan", "marialaura", "marilia", "nachbin", "gomide", "manfredo", "elon", "newtondacosta", "ubiratan", "palis", "avila"] }
 ];
 // a ordem das páginas segue a ordem das épocas
 { const ordem = window.EPOCAS.flatMap(e => e.ids); window.PESSOAS.sort((a, b) => ordem.indexOf(a.id) - ordem.indexOf(b.id)); }
@@ -2011,5 +2376,189 @@ window.LEGENDAS = {
   ubiratan2: "Caricatura de Ubiratan com o tijolo, a rede e outros saberes da etnomatemática.",
   palis1: "Jacob Palis em 1973.",
   palis2: "Jacob Palis em 2006.",
-  avila1: "Artur Avila em Oberwolfach."
+  avila1: "Artur Avila em Oberwolfach.",
+  biruni1: "Escultura de Al-Biruni no jardim da ONU, em Viena.",
+  biruni2: "As fases da Lua, desenhadas num manuscrito de Al-Biruni.",
+  tusi1: "Selo iraniano com um retrato imaginado de Al-Tusi.",
+  tusi2: "Al-Tusi e outros sábios no observatório de Maragha, em pintura antiga.",
+  tusi3: "O par de círculos num manuscrito de Al-Tusi.",
+  kepler1: "Retrato tradicionalmente identificado como Johannes Kepler.",
+  kepler2: "O sonho de 1596: um poliedro dentro do outro, entre as órbitas dos planetas.",
+  kepler3: "Uma página das Tabelas Rudolfinas, de 1627.",
+  kepler4: "Tycho Brahe e Kepler, lado a lado, em Praga.",
+  lagrange1: "Joseph-Louis Lagrange.",
+  lagrange2: "O túmulo de Lagrange, no Panteão de Paris.",
+  fourier1: "Joseph Fourier, em desenho de Boilly.",
+  fourier2: "Fourier com o uniforme de prefeito de Isère.",
+  fourier3: "Caricaturas de Legendre, à esquerda, e de Fourier, de 1820.",
+  cauchy1: "Augustin-Louis Cauchy.",
+  cauchy2: "Cauchy, em retrato pintado por Jean Roller.",
+  boole1: "George Boole.",
+  boole2: "Vitral em homenagem a Boole, na Catedral de Lincoln.",
+  nightingale1: "Florence Nightingale, em fotografia de Henry Hering.",
+  nightingale2: "O gráfico original de Nightingale, com as causas das mortes na guerra.",
+  nightingale3: "Nightingale recebe os feridos em Scutari, em pintura de Jerry Barrett.",
+  poincare1: "Henri Poincaré.",
+  poincare2: "Marie Curie e Poincaré na Conferência de Solvay, em 1911.",
+  mirzakhani1: "Maryam Mirzakhani em Seul, em 2014.",
+  mirzakhani2: "Maryam recebe a Medalha Fields, em 2014.",
+  gomide1: "Participantes do 1º Colóquio Brasileiro de Matemática.",
+  manfredo1: "Manfredo do Carmo em 1968.",
+  manfredo2: "Manfredo do Carmo em 1979.",
+  zero1: "Uma folha do manuscrito de Bakhshali, em casca de bétula. Os pontos marcam o zero.",
+  zero2: "O número 605 na inscrição do Camboja: o ponto do meio é o zero."
 };
+
+// Na sala de aula: [ano sugerido, assunto, atividade, resposta]
+window.SALA = {
+  ahmes: ["6º ano", "Multiplicação", "Faça 13 × 24 só dobrando, como os escribas. Escreva 1, 2, 4 e 8 e, ao lado, os dobros de 24. Depois some as linhas que formam 13.", "24, 48, 96, 192. Como 13 = 8 + 4 + 1, a conta é 192 + 96 + 24 = 312."],
+  baudhayana: ["9º ano", "Teorema de Pitágoras", "Marque um barbante em 12 partes iguais e una as pontas. Três colegas o esticam num triângulo de lados 3, 4 e 5. Confira o canto com um esquadro.", "O canto entre os lados 3 e 4 é reto, porque 3² + 4² = 9 + 16 = 25 = 5²."],
+  tales: ["9º ano", "Semelhança de triângulos", "No pátio, com sol, meça um cabo de vassoura em pé e a sua sombra. Na mesma hora, meça a sombra do mastro. Exemplo: cabo de 1,2 m, sombra de 0,8 m, sombra do mastro de 4 m.", "A razão é a mesma: 1,2 ÷ 0,8 = 1,5. O mastro tem 4 × 1,5 = 6 m."],
+  pitagoras: ["9º ano", "Teorema de Pitágoras", "Recorte em papel quadriculado quadrados de lados 3, 4 e 5. Monte com eles o triângulo. Depois, tente cobrir o maior com os quadradinhos dos outros dois.", "Cobre exatamente: 9 + 16 = 25."],
+  zenao: ["9º ano", "Potências e frações", "Pinte metade de uma folha. Depois, metade do que sobrou. Repita até cinco vezes. Que fração está pintada? A folha ficará toda pintada um dia?", "{31/32}. Sempre sobra um pedacinho, mas ele fica menor que qualquer medida que se escolha."],
+  hipocrates: ["9º ano", "Área do círculo", "Desenhe um triângulo retângulo de catetos 6 e 8 e hipotenusa 10. Calcule os semicírculos sobre os três lados e compare.", "4,5π + 8π = 12,5π, igual ao da hipotenusa. Por isso as duas luas têm juntas a área do triângulo: 24."],
+  platao: ["6º ano", "Poliedros", "Com palitos e balas de goma, monte o tetraedro, o cubo e o octaedro. Conte vértices, arestas e faces de cada um.", "Tetraedro: 4, 6, 4. Cubo: 8, 12, 6. Octaedro: 6, 12, 8. Em todos, V − A + F = 2."],
+  eudoxo: ["9º ano", "Volume do cone", "Faça de cartolina um cone e um cilindro com a mesma base e a mesma altura. Quantos cones de arroz enchem o cilindro?", "Três. O cone tem um terço do volume do cilindro."],
+  aristoteles: ["8º ano", "Argumentação", "Conclua, se for possível. A) Todo quadrado é retângulo; todo retângulo é paralelogramo. B) Todo gato tem quatro patas; Rex tem quatro patas.", "A) Todo quadrado é paralelogramo. B) Nada se conclui: Rex pode ser um cachorro."],
+  euclides: ["8º ano", "Construções geométricas", "Trace um segmento de 6 cm. Com a abertura do compasso igual a ele, faça um arco em cada ponta. Ligue o cruzamento às pontas. Que triângulo é esse, e por quê?", "Equilátero: os três lados são raios de círculos iguais."],
+  arquimedes: ["7º ano", "O número π", "Com barbante, meça o contorno e o diâmetro de cinco objetos redondos. Divida um pelo outro e faça a média da turma.", "Todos dão perto de 3,14. As diferenças vêm da medida, e não do objeto."],
+  eratostenes: ["6º ano", "Números primos", "Num quadro de 1 a 100, risque o 1, os múltiplos de 2, de 3, de 5 e de 7, menos os próprios. O que sobra? Por que não é preciso ir além do 7?", "Sobram 25 primos. O próximo seria 11, e 11 × 11 = 121 já passa de 100."],
+  apolonio: ["1º ano do médio", "Cônicas e parábola", "Num lugar escuro, aponte uma lanterna para a parede. Incline-a devagar e desenhe as manchas de luz. Que curvas aparecem?", "De frente, círculo. Inclinada, elipse. Mais inclinada, parábola. Paralela à parede, um ramo de hipérbole."],
+  hiparco: ["9º ano", "Arcos e ângulos", "Num círculo de raio 5 cm, marque ângulos centrais de 60°, 90°, 120° e 180°. Meça cada corda. A corda dobra quando o ângulo dobra?", "Cerca de 5; 7,1; 8,7 e 10 cm. Não dobra: de 60° para 120° passa de 5 para 8,7."],
+  ptolomeu: ["9º ano", "Quadriláteros inscritos", "Desenhe num círculo de raio 5 cm um retângulo de 6 por 8. Teste a regra: produto das diagonais igual à soma dos produtos dos lados opostos.", "10 × 10 = 100 e 6 × 6 + 8 × 8 = 100. No retângulo, a regra vira o teorema de Pitágoras."],
+  diofanto: ["7º ano", "Equações do 1º grau", "Uma avó passou {1/3} da vida estudando, {1/2} trabalhando e 12 anos aposentada. Que idade ela tem?", "{1/3} e {1/2} somam {5/6}. O {1/6} que falta vale 12. Ela tem 72 anos."],
+  hipatia: ["8º ano", "Equações com duas incógnitas", "Canetas custam 3 reais e cadernos, 5. Gastei 44 reais e levei dos dois. Quais são todas as compras possíveis?", "13 canetas e 1 caderno, 8 e 4, ou 3 e 7."],
+  liuhui: ["9º ano", "Semelhança de triângulos", "Duas estacas de 5 m, afastadas 100 m, alinhadas com um morro. O recuo para ver o topo é de 12 m na primeira e 14 m na segunda. Qual é a altura do morro?", "A diferença dos recuos é 2. Altura = 5 × 100 ÷ 2 + 5 = 255 m."],
+  aryabhata: ["8º ano", "Sequências", "Recorte duas escadas iguais, com degraus de 1 a 5 quadradinhos. Encaixe e forme um retângulo. Use a ideia para somar de 1 a 20.", "Duas escadas de 5 formam 5 × 6 = 30, e uma vale 15. De 1 a 20: 20 × 21 ÷ 2 = 210."],
+  brahmagupta: ["7º ano", "Números negativos", "Continue o padrão e descubra a regra: 3 × (−4) = −12; 2 × (−4) = −8; 1 × (−4) = −4; 0 × (−4) = 0; (−1) × (−4) = ?; (−2) × (−4) = ?", "Cada linha aumenta 4. Logo, 4 e 8: negativo vezes negativo é positivo."],
+  bhaskara: ["9º ano", "Teorema de Pitágoras", "Recorte quatro triângulos retângulos de lados 3, 4 e 5 e um quadradinho de lado 1. Monte com eles um quadrado de lado 5.", "Cada triângulo tem área 6. Então 4 × 6 + 1 = 25 = 5²."],
+  madhava: ["1º ano do médio", "Sequências", "Com a calculadora, faça 4 − {4/3} + {4/5} − {4/7} + {4/9} − {4/11} e anote o resultado a cada passo. O que acontece?", "4; 2,667; 3,467; 2,895; 3,340; 2,976. Passa de um lado e do outro do π, cada vez mais perto."],
+  alkhwarizmi: ["9º ano", "Equação do 2º grau", "Recorte um quadrado de lado x e dois retângulos de 3 por x. Junte-os em L para x² + 6x = 40. Que pedaço falta para virar um quadrado?", "Falta um quadrado de 3 por 3. Então (x + 3)² = 49 e x = 4. A outra raiz, −10, ele não aceitava."],
+  alhazen: ["9º ano", "Semelhança", "Faça um furo de alfinete numa caixa de sapato e feche o lado oposto com papel vegetal. Se a caixa tem 20 cm, que tamanho terá a imagem de uma pessoa de 2 m a 4 m do furo?", "4 m é 20 vezes 20 cm. A imagem tem 2 m ÷ 20 = 10 cm, de cabeça para baixo."],
+  khayyam: ["7º ano", "Frações e decimais", "Um calendário com 8 anos bissextos a cada 33 anos tem, em média, quantos dias por ano? Compare com o nosso, de 97 a cada 400.", "365 + {8/33} ≈ 365,2424. O nosso: 365 + {97/400} = 365,2425."],
+  fibonacci: ["8º ano", "Sequências", "De quantos modos se sobe uma escada de 5 degraus, pisando de 1 em 1 ou de 2 em 2? Comece com 1, 2, 3 e 4 degraus.", "1, 2, 3, 5 e 8 modos. É a sequência de Fibonacci."],
+  cardano: ["8º ano", "Probabilidade", "Lance dois dados 36 vezes e anote as somas. Que soma sai mais? Faça a tabela de possibilidades e explique.", "A soma 7, com 6 casos em 36, ou {1/6}. A soma 12 tem só 1 caso em 36."],
+  viete: ["6º ano", "Códigos e padrões", "Descubra a palavra: PDWHPDWLFD. Cada letra foi trocada pela que está três lugares adiante no alfabeto. Depois, escreva um bilhete secreto.", "MATEMATICA."],
+  napier: ["9º ano", "Potências", "Faça a tabela das potências de 2, de 2¹ a 2¹⁰. Use-a para achar 8 × 32 e 512 ÷ 16 sem multiplicar nem dividir.", "2³ × 2⁵ = 2⁸ = 256. 2⁹ ÷ 2⁴ = 2⁵ = 32. Somam-se e subtraem-se os expoentes."],
+  descartes: ["6º ano", "Plano cartesiano", "Ligue os pontos (1, 1), (5, 1), (5, 4), (3, 6), (1, 4) e volte ao começo. Que desenho apareceu? Qual é a sua área?", "Uma casinha. Parede 4 × 3 = 12, telhado 4 × 2 ÷ 2 = 4. Total: 16."],
+  fermat: ["6º ano", "Primos e quadrados", "Quais primos até 30 são soma de dois quadrados? Teste um por um.", "2 = 1 + 1, 5 = 1 + 4, 13 = 4 + 9, 17 = 1 + 16 e 29 = 4 + 25."],
+  pascal: ["8º ano", "Contagem", "De 5 colegas, quantas duplas podem ser formadas? Liste todas e procure o número na linha 1, 5, 10, 10, 5, 1 do triângulo.", "10 duplas."],
+  newton: ["1º ano do médio", "Função e velocidade", "Uma pedra cai 5t² metros em t segundos. Ache a velocidade média entre 1 e 2 s, entre 1 e 1,1 s e entre 1 e 1,01 s. Qual é a velocidade no instante 1?", "15; 10,5 e 10,05 m/s. Aproxima-se de 10 m/s."],
+  leibniz: ["6º ano", "Sistemas de numeração", "Faça cinco cartões com 16, 8, 4, 2 e 1. Virando ou mostrando cartões, forme o 19. Qual é o maior número possível?", "16 + 2 + 1 = 19, em binário 10011. O maior é 31."],
+  euler: ["6º ano", "Grafos e desafios", "Desenhe uma casinha com um X dentro e telhado, sem tirar o lápis do papel nem repetir linha. Por onde é preciso começar?", "Por um dos cantos de baixo, onde chegam três linhas. Os outros pontos têm número par de linhas."],
+  agnesi: ["9º ano", "Funções", "Calcule y = 8 ÷ (x² + 4) para x = −4, −2, 0, 2 e 4. Marque os pontos e ligue-os com uma curva suave.", "0,4; 1; 2; 1; 0,4. Aparece um morrinho simétrico."],
+  germain: ["6º ano", "Números primos", "Um primo é “de Germain” quando o dobro dele mais 1 também é primo. Ache todos até 30.", "2, 3, 5, 11, 23 e 29. Eles levam a 5, 7, 11, 23, 47 e 59."],
+  gauss: ["6º ano", "Divisão com resto", "Se hoje é segunda-feira, que dia da semana será daqui a 100 dias? E daqui a 365?", "100 = 14 × 7 + 2: quarta-feira. 365 = 52 × 7 + 1: terça-feira."],
+  lobachevsky: ["7º ano", "Ângulos do triângulo", "Recorte um triângulo de papel, rasgue os três cantos e junte-os. Depois, faça um triângulo grande com fita numa bola. A soma é a mesma?", "No papel, 180°. Na bola, passa de 180°. Na geometria de Lobachevsky, dá menos."],
+  abel: ["6º ano", "Propriedades das operações", "Em quais a ordem não importa: soma, subtração, multiplicação, divisão, média de dois números? Dê um exemplo para cada.", "Soma, multiplicação e média. 5 − 3 não é 3 − 5, e 6 ÷ 2 não é 2 ÷ 6."],
+  galois: ["8º ano", "Simetrias", "Recorte um quadrado e marque os cantos com A, B, C e D, na frente e no verso. De quantos modos ele pode voltar ao mesmo lugar?", "8: quatro giros e quatro viradas."],
+  lovelace: ["6º ano", "Algoritmos", "Escreva ordens para um colega-robô somar os números pares de 2 a 10. Ele só pode guardar dois números e repetir passos.", "Guarde 2 e total 0. Some o número ao total, aumente-o em 2, repita até passar de 10. Resultado: 30."],
+  riemann: ["6º ano", "Primos e gráficos", "Conte quantos primos há até 10, 20, 30, e assim até 100. Faça o gráfico. Ele sobe sempre no mesmo ritmo?", "4, 8, 10, 12, 15, 17, 19, 22, 24, 25. Sobe cada vez mais devagar, aos trancos."],
+  cantor: ["8º ano", "Conjuntos infinitos", "Há mais números naturais ou mais múltiplos de 3? Tente formar pares, sem deixar ninguém sozinho.", "A mesma quantidade: 1 com 3, 2 com 6, 3 com 9… cada n com 3n."],
+  kovalevskaya: ["7º ano", "Medidas e média", "Faça um pião com um disco de papelão e um palito. Gire cinco vezes, marque o tempo e calcule a média. Repita com o palito fora do centro.", "Os tempos dependem do pião. No centro, ele costuma girar bem mais, porque o peso fica equilibrado."],
+  hilbert: ["8º ano", "Expressões algébricas", "No hotel infinito e lotado, chegam 3 hóspedes. Escreva a regra da mudança. E se chegar um ônibus infinito?", "De n para n + 3. Para o ônibus: de n para 2n, e os novos ficam com os ímpares."],
+  noether: ["7º ano", "Simetria", "Quais letras maiúsculas ficam iguais no espelho, com eixo vertical? E quais ficam iguais ao girar meia volta?", "Espelho: A, H, I, M, O, T, U, V, W, X, Y. Meia volta: H, I, N, O, S, X, Z."],
+  ramanujan: ["6º ano", "Contagem organizada", "De quantos modos se escreve 5 como soma de inteiros positivos, sem ligar para a ordem?", "7: 5; 4+1; 3+2; 3+1+1; 2+2+1; 2+1+1+1; 1+1+1+1+1."],
+  godel: ["8º ano", "Lógica", "Num cartão, escreva na frente: “A frase do verso é verdadeira”. No verso: “A frase da frente é falsa”. As frases são verdadeiras ou falsas?", "Não há resposta sem contradição. É um paradoxo: as frases falam uma da outra."],
+  turing: ["6º ano", "Números binários", "Some 1 a 1011, em binário, com a regra da máquina: da direita para a esquerda, troque 1 por 0 até achar um 0, e troque esse 0 por 1.", "1100. Conferindo: 11 + 1 = 12."],
+  gomesdesouza: ["7º ano", "Tabelas e gráficos", "Posição prevista de um planeta em cinco dias: 10, 20, 30, 40, 50. Observada: 10, 21, 33, 42, 50. Faça o gráfico do desvio. Quando o puxão foi maior?", "Desvios 0, 1, 3, 2, 0. O maior foi no terceiro dia."],
+  malbatahan: ["7º ano", "Frações", "Encenem a história dos 35 camelos. Depois, somem {1/2} + {1/3} + {1/9} e expliquem de onde veio o camelo que sobrou.", "Dá {17/18}. As partes não completam o todo: falta {1/18} de 36, que são 2 camelos."],
+  marialaura: ["7º ano", "Área do triângulo", "Em papel quadriculado, desenhe três triângulos bem diferentes, todos com base 4 e altura 3. Calcule as áreas e recorte para comparar.", "Todos têm 4 × 3 ÷ 2 = 6 quadradinhos."],
+  marilia: ["8º ano", "Porcentagem e sequências", "Comece com 100. Multiplique dez vezes por 0,9. Depois, por 1. Depois, por 1,1. Compare os finais.", "Cerca de 34,9; 100 e 259,4. Uma mudança pequena na regra muda o destino."],
+  nachbin: ["9º ano", "Números irracionais", "Sem usar a tecla de raiz, ache √2 com três casas, testando quadrados na calculadora.", "1,4² = 1,96; 1,41² = 1,9881; 1,414² = 1,999396. Então √2 ≈ 1,414."],
+  elon: ["6º ano", "Geometria e investigação", "Faça uma faixa de Möbius com papel e cola. Antes de cortar pelo meio, ao longo da faixa, escreva seu palpite. O que acontece?", "Não separa: vira uma faixa só, mais comprida e mais torcida."],
+  newtondacosta: ["8º ano", "Argumentação", "Uma ficha diz que Ana está no 6º ano, mora em Campos e nasceu em 2015. Outra, que nasceu em 2005. O que ainda se pode afirmar? O que é preciso verificar?", "A série e a cidade continuam valendo. Só o ano de nascimento está em conflito."],
+  ubiratan: ["6º ano", "Medidas", "Entreviste alguém da família: como mede sem régua ou trena, no trabalho ou em casa? Traga a medida (palmo, passo, punhado) e converta para centímetros ou gramas.", "As respostas variam. Discuta por que os palmos são diferentes e por que se criou o metro."],
+  palis: ["9º ano", "Calculadora e caos", "Comece com 0,3 e aplique seis vezes: 4 × x × (1 − x). Repita com 0,31. Compare os finais.", "Cerca de 0,321 e 0,009. A diferença inicial de 0,01 virou um resultado completamente diferente."],
+  avila: ["9º ano", "Calculadora e padrões", "Comece com x = 0,2 e repita r × x × (1 − x). Teste r = 2 e, depois, r = 3,2. O que cada um faz?", "Com 2, para em 0,5. Com 3,2, fica alternando entre 0,513 e 0,799."],
+  biruni: ["9º ano", "Teorema de Pitágoras", "De um prédio de 45 m à beira-mar, a que distância está o horizonte? Use o raio da Terra de 6.400 km e d² ≈ 2 × R × h.", "2 × 6.400 × 0,045 = 576, e √576 = 24. São 24 km."],
+  tusi: ["1º ano do médio", "Lei dos senos", "Num triângulo, o ângulo A mede 30° e o lado oposto, 10 cm. O ângulo B mede 45°. Qual é o lado oposto a B? Desenhe e confira com a régua.", "b = 10 × sen 45° ÷ sen 30° ≈ 14,1 cm."],
+  kepler: ["9º ano", "Elipse", "Prenda dois alfinetes num papelão, passe um laço de barbante folgado e desenhe com o lápis esticando-o. Aproxime os alfinetes e repita. O que muda?", "Aparece uma elipse. Quanto mais próximos os alfinetes, mais parecida com um círculo. O Sol ficaria num deles."],
+  lagrange: ["6º ano", "Quadrados perfeitos", "Escreva cada número de 1 a 20 como soma do menor número possível de quadrados. Quais precisam de quatro?", "Só o 7 (4+1+1+1) e o 15 (9+4+1+1)."],
+  fourier: ["7º ano", "Soma de inteiros e gráficos", "Some ponto a ponto a onda A (0, 2, 3, 2, 0, −2, −3, −2) com a onda B (0, 1, 0, −1, 0, 1, 0, −1) e desenhe as três.", "0, 3, 3, 1, 0, −1, −3, −3. A nova onda já não é tão lisa."],
+  cauchy: ["9º ano", "Potências e aproximação", "Some {1/2} + {1/4} + {1/8} + … Depois de quantas parcelas falta menos de 0,01 para chegar a 1?", "Sete. Depois de 7 parcelas falta {1/128}, cerca de 0,008."],
+  boole: ["6º ano", "Lógica e múltiplos", "De 1 a 20, quais números são pares E múltiplos de 3? Quantos são pares OU múltiplos de 3?", "6, 12 e 18. São 13: 10 pares mais 6 múltiplos de 3, menos os 3 repetidos."],
+  nightingale: ["8º ano", "Gráficos e porcentagem", "Janeiro de 1855: 2.761 mortes por doença, 83 por ferimentos, 324 por outras causas. Calcule as porcentagens e escolha o melhor gráfico para convencer um ministro.", "Cerca de 87,2%, 2,6% e 10,2%. Barras ou setores funcionam. O que importa é justificar a escolha."],
+  poincare: ["6º ano", "Formas e investigação", "Separe objetos pelo número de furos que os atravessam: bola, prato, caneca, anel, tesoura, copo. Quais seriam “iguais” se fossem de massinha?", "Nenhum furo: bola, prato, copo. Um: caneca e anel. Dois: tesoura."],
+  mirzakhani: ["7º ano", "Ângulos e múltiplos", "Em papel quadriculado, faça uma mesa de 2 por 3. A bola sai de um canto a 45°. Quantas vezes bate nas bordas antes de cair num canto? Teste 3 por 5.", "3 e 6 batidas. Sem divisor comum entre os lados, é a soma deles menos 2."],
+  gomide: ["9º ano", "Área e aproximação", "Desenhe y = x² de 0 a 3 em papel quadriculado. Com retângulos de largura 1, calcule uma área menor e outra maior que a da curva.", "Menor: 0 + 1 + 4 = 5. Maior: 1 + 4 + 9 = 14. A área exata é 9."],
+  manfredo: ["8º ano", "Perímetro e área", "Com um barbante de 24 cm, faça vários retângulos e calcule as áreas. Qual é o maior? E se for um círculo?", "O quadrado de lado 6, com 36 cm². O círculo ganha: cerca de 45,8 cm²."]
+};
+
+// Histórias de ideias: linha = [quando, texto, pessoa (opcional)]; fig = pessoa de quem se usa a figura
+window.IDEIAS = [
+{
+  id: "zero", sinal: "0", nome: "O zero", chamada: "O nada que virou número",
+  resumo: "Escrever que não há nada parece fácil. Levou milhares de anos. Primeiro, o zero foi um lugar vazio. Depois, um sinal. Só no fim virou um número, com o qual se pode fazer conta.",
+  linha: [
+    ["Babilônia, antes de Cristo", "Os escribas usavam a base 60 e deixavam um espaço quando faltava uma casa. Mais tarde, puseram ali dois risquinhos. Era uma marca de lugar vazio, e não um número."],
+    ["Grécia, por volta de 150", "Ptolomeu usou um pequeno círculo nas tabelas de astronomia, para indicar que não havia nada naquela casa.", "ptolomeu"],
+    ["América Central", "Os maias, por conta própria, criaram uma concha para o zero.", "ubiratan"],
+    ["Índia, 628", "Brahmagupta trata o zero como número: é o resultado de tirar um número dele mesmo. E diz como somar e multiplicar com ele.", "brahmagupta"],
+    ["Camboja, 683", "Uma inscrição em pedra traz a data 605 da era Shaka, com um ponto no lugar do zero. É um dos zeros mais antigos com data certa."],
+    ["Bagdá, século IX", "Al-Khwarizmi explica os números indianos. Em árabe, zero é sifr, “vazio”. Daí vêm as palavras “cifra” e “zero”.", "alkhwarizmi"],
+    ["Itália, 1202", "Fibonacci ensina aos comerciantes os nove algarismos e o sinal 0. Muitos ainda desconfiaram por bastante tempo.", "fibonacci"]
+  ],
+  imagens: ["zero1", "zero2"], figs: ["ubiratan"],
+  pensar: [["O nada existe?", "Aristóteles achava que o vazio não podia existir. Se escrevo 0, estou falando de alguma coisa ou de coisa nenhuma?"], ["Zero maçãs é igual a zero problemas?", "Quando tiramos tudo, o que fica igual e o que fica diferente? O zero depende daquilo que falta?"], ["Por que não se divide por zero?", "Se 6 ÷ 0 fosse um número, multiplicado por 0 ele teria de dar 6. Mas tudo vezes 0 é 0. A regra não é proibição: é falta de resposta."]],
+  sala: ["6º ano", "Sistema de numeração", "Escreva 35, 305 e 3.050 em algarismos romanos e nos nossos. Em qual sistema é mais fácil confundir se esquecermos o zero?", "XXXV, CCCV e MMML. No romano não existe zero, porque a posição não muda o valor. No nosso, sem o zero, os três virariam 35."],
+  nota: "O manuscrito de Bakhshali também tem pontos para o zero. Um exame de 2017 sugeriu que parte dele é do século III ou IV, mas vários historiadores contestam e o consideram bem mais novo.",
+  fontes: [{ t: "MacTutor: uma história do zero (em inglês)", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/" }, { t: "Universidade de Oxford: o manuscrito de Bakhshali (em inglês)", u: "https://www.glam.ox.ac.uk/node/218481" }]
+},
+{
+  id: "pi", sinal: "π", nome: "O π", chamada: "O número que mora em todo círculo",
+  resumo: "Meça a volta de qualquer círculo e divida pelo diâmetro. Dá sempre o mesmo número. Há quase quatro mil anos tentamos escrevê-lo por inteiro, e hoje sabemos que é impossível.",
+  linha: [
+    ["Egito, por volta de 1650 a.C.", "O papiro de Ahmes usa uma regra que equivale a π ≈ 3,16.", "ahmes"],
+    ["Siracusa, século III a.C.", "Arquimedes não chuta: prova que o π está entre 3 + {10/71} e 3 + {1/7}.", "arquimedes"],
+    ["China, 263", "Liu Hui corta o círculo em polígonos cada vez mais finos e chega a 3,14.", "liuhui"],
+    ["Índia, 499", "Aryabhata dá 3,1416 e avisa que é “aproximadamente”.", "aryabhata"],
+    ["Índia, por volta de 1400", "Madhava descobre uma soma infinita para o π. Não é mais preciso desenhar.", "madhava"],
+    ["Londres, 1706", "O galês William Jones usa a letra grega π, inicial de “periferia”. Euler adota o sinal, e ele se espalha.", "euler"],
+    ["Berlim, 1761", "Johann Lambert prova que o π não é fração: suas casas não acabam nem se repetem."],
+    ["Alemanha, 1882", "Ferdinand von Lindemann prova que ele não é raiz de nenhuma equação com coeficientes inteiros. Resultado: é impossível quadrar o círculo com régua e compasso.", "hipocrates"],
+    ["De 1914 até hoje", "As fórmulas de Ramanujan inspiram programas que calculam trilhões de casas.", "ramanujan"]
+  ],
+  imagens: [], figs: ["arquimedes", "madhava"],
+  pensar: [["O π foi inventado ou descoberto?", "O sinal foi inventado. E o número? Se não houvesse ninguém no Universo, a volta de um círculo ainda seria um pouco mais de três diâmetros?"], ["Conhecemos um número que não acaba?", "Sabemos calcular qualquer casa do π, mas nunca veremos todas. Isso é conhecer ou não?"], ["Para que tantas casas?", "Com umas quarenta casas, já se calcula a volta do Universo visível com erro menor que um átomo. Por que continuar?"]],
+  sala: ["7º ano", "Aproximações do π", "Transforme em decimais: {25/8}, {22/7} e {355/113}. Compare com 3,14159265. Qual povo chegou mais perto?", "3,125 (Babilônia); 3,142857… (o limite de cima de Arquimedes); 3,14159292… (Zu Chongzhi, na China, século V). O chinês acerta seis casas."],
+  fontes: [{ t: "MacTutor: o π através dos tempos (em inglês)", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Pi_through_the_ages/" }]
+},
+{
+  id: "negativos", sinal: "−", nome: "Os números negativos", chamada: "Os números que ninguém queria aceitar",
+  resumo: "Hoje aparecem no termômetro, no elevador e no saldo do banco. Mas grandes matemáticos os chamaram de absurdos, falsos e fictícios. Se seu aluno estranha, está em boa companhia.",
+  linha: [
+    ["China, há cerca de 2.000 anos", "Nos Nove Capítulos, varetas de uma cor são ganhos e de outra são perdas. Liu Hui explica: vermelhas para positivos, pretas para negativos.", "liuhui"],
+    ["Alexandria, século III", "Diofanto topa com uma equação de solução negativa e a chama de absurda.", "diofanto"],
+    ["Índia, 628", "Brahmagupta dá as regras: fortuna e dívida. O produto de duas dívidas é uma fortuna.", "brahmagupta"],
+    ["Bagdá, século IX", "Al-Khwarizmi separa as equações em seis tipos só para não precisar de negativos.", "alkhwarizmi"],
+    ["Itália, 1545", "Cardano aceita as soluções negativas, mas as chama de fictícias.", "cardano"],
+    ["França, 1637", "Descartes chama as raízes negativas de falsas.", "descartes"],
+    ["Inglaterra, 1758", "Francis Maseres ainda escreve um livro contra eles."],
+    ["Século XIX", "A matemática deixa de perguntar “o que é” um negativo e passa a perguntar “que regras ele obedece”. A desconfiança acaba."]
+  ],
+  imagens: [], figs: ["brahmagupta"],
+  pensar: [["Pode haver menos que nada?", "Ninguém vê −3 maçãs. Mas uma dívida de 3 reais é bem real. Um número precisa ser visto para existir?"], ["Por que menos vezes menos dá mais?", "Tirar uma dívida é o mesmo que ganhar. Mas a razão mais funda é outra: qualquer escolha diferente quebraria as regras que já valiam. Regras são descobertas ou escolhidas?"], ["O erro dos grandes consola?", "Se gênios levaram séculos para aceitar uma ideia, por que esperamos que um aluno a aceite numa aula?"]],
+  sala: ["7º ano", "Soma de inteiros", "Jogo em dupla: um dado e uma reta de −10 a 10, os dois no zero. Resultado par anda para a direita; ímpar, para a esquerda. Escreva cada jogada como soma. Ganha quem chegar primeiro a uma das pontas.", "Exemplo: saíram 4, 3 e 5. 0 + 4 = 4; 4 + (−3) = 1; 1 + (−5) = −4."],
+  fontes: [{ t: "NRICH, Universidade de Cambridge: a história dos números negativos (em inglês)", u: "https://nrich.maths.org/5961" }]
+},
+{
+  id: "infinito", sinal: "∞", nome: "O infinito", chamada: "A pergunta que não acaba",
+  resumo: "Os gregos tinham medo dele. Galileu desistiu. Cantor entrou e descobriu que há infinitos de tamanhos diferentes. Nenhuma outra ideia aproxima tanto a matemática da filosofia.",
+  linha: [
+    ["Eleia, século V a.C.", "Zenão mostra que dividir sem fim leva a paradoxos: Aquiles não alcançaria a tartaruga.", "zenao"],
+    ["Atenas, século IV a.C.", "Aristóteles separa dois infinitos. O potencial, que sempre pode continuar, ele aceita. O pronto e acabado, não.", "aristoteles"],
+    ["Alexandria, cerca de 300 a.C.", "Euclides prova que os primos não acabam, com cuidado: há sempre mais do que qualquer quantidade dada.", "euclides"],
+    ["Índia, por volta de 1400", "Madhava soma infinitas parcelas e chega a um número finito.", "madhava"],
+    ["Itália, 1638", "Galileu nota que há tantos quadrados perfeitos quanto números, embora pareçam menos. Conclui que “maior” e “menor” não servem para o infinito."],
+    ["Paris, 1821", "Cauchy doma as somas infinitas com a ideia de margem de erro.", "cauchy"],
+    ["Halle, 1874", "Cantor prova que os números reais são mais numerosos que os naturais. Há mais de um infinito.", "cantor"],
+    ["Alemanha, 1925", "Hilbert declara: “Ninguém nos expulsará do paraíso que Cantor criou”.", "hilbert"],
+    ["Século XX", "Gödel e Paul Cohen mostram que uma pergunta de Cantor sobre os tamanhos do infinito não pode ser decidida com as regras usuais.", "godel"]
+  ],
+  imagens: [], figs: ["hilbert", "cantor"],
+  pensar: [["O infinito existe ou só pensamos nele?", "O Universo pode ser finito. O tempo pode ter começo. Mas os números não têm fim. Onde mora, então, o infinito?"], ["A parte pode ser igual ao todo?", "Os pares são só uma parte dos naturais. E, no entanto, há um par para cada natural. O que muda no nosso bom senso quando a coleção não acaba?"], ["Um ser finito entende o infinito?", "Nossa vida e nossa memória têm limite. Mesmo assim, provamos coisas sobre o que não tem. O que isso diz sobre nós?"]],
+  sala: ["8º ano", "Dízimas periódicas", "Quanto vale 0,999…? Parta de {1/3} = 0,333… e multiplique por 3. Depois, debata com a turma: é quase 1 ou é 1?", "3 × {1/3} = 1 e 3 × 0,333… = 0,999… São dois nomes para o mesmo número: é exatamente 1."],
+  fontes: [{ t: "MacTutor: o infinito (em inglês)", u: "https://mathshistory.st-andrews.ac.uk/HistTopics/Infinity/" }, SEP("infinity", "Infinity")]
+}
+];

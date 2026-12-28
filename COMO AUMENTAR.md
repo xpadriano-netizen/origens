@@ -8,8 +8,8 @@
 5. Rodar `node montar.js` (atualiza créditos e o uso sem internet). `node montar.js --icones` refaz o ícone.
 6. Testar no tamanho do celular antes de publicar.
 
-Já feitos: 60, de Ahmes a Turing, mais dez brasileiros (época “Brasil”). Sugestões para uma próxima leva: Al-Kindi, Al-Biruni, Al-Tusi, Al-Kashi, Lagrange, Laplace, Fourier, Cauchy, Boole, Poincaré, Mary Somerville, Mandelbrot, Maryam Mirzakhani e mais brasileiros (Amoroso Costa, Teodoro Ramos, Maurício Peixoto, Elza Gomide, Manfredo do Carmo, Welington de Melo, Carolina Araujo).
-A frase da tela inicial que diz “Sessenta vidas... ao Brasil de hoje” (no `index.html`) precisa mudar junto.
+Já feitos: 72. Meta: 100. Próxima leva (até 86): Herão, Papo, Zu Chongzhi, Qin Jiushao, Seki, Thabit ibn Qurra, Al-Kashi, Pacioli, Tartaglia, Pedro Nunes, Galileu, Huygens, Jacob Bernoulli, Émilie du Châtelet. Última leva (até 100): Laplace, Hamilton, Weierstrass, Dedekind, Russell, Von Neumann, Kolmogorov, Erdős, Shannon, Katherine Johnson, Mandelbrot, Grothendieck, Julia Robinson, Andrew Wiles.
+A frase da tela inicial que diz “Setenta e duas vidas...” (no `index.html`) precisa mudar junto.
 A ordem das páginas segue sozinha a ordem dos `ids` em `EPOCAS`.
 Rever de tempos em tempos a página de Riemann: em novembro de 2026 foi anunciada uma prova da hipótese, ainda em exame.
 
@@ -19,3 +19,6 @@ Wikimedia Commons: baixar devagar e só miniaturas de 500 ou 960 px; os originai
 O progresso fica em `origens-v1` no aparelho. O endereço é dividido com os outros apps: nunca apagar caches que não comecem com `origens-`.
 
 Retrato pequeno (menos de 300 px): pôr `medalha: true` na pessoa, para ele aparecer em moldura. Pessoa viva: `morte: ""`.
+
+Sala de aula: cada pessoa tem uma linha em `SALA` (ano, assunto, atividade, resposta), no fim do `dados.js`.
+Histórias de ideias: ficam em `IDEIAS`, no fim do `dados.js`. Cada uma reaproveita as figuras das pessoas citadas em `figs`.
