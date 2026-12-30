@@ -10,7 +10,7 @@ if(process.argv.includes("--icones")){
 }
 const ic=(n,p)=>({src:`icones/icone-${n}.png`,sizes:`${n}x${n}`,type:"image/png",purpose:p});
 fs.writeFileSync("manifest.webmanifest",JSON.stringify({name:"Origens: História e Filosofia da Matemática",short_name:"Origens",id:"./",start_url:"./",scope:"./",display:"standalone",lang:"pt-BR",background_color:"#1b1210",theme_color:"#1b1210",icons:[ic(192,"any"),ic(512,"any"),ic(192,"maskable"),ic(512,"maskable")]},null,2));
-const arq=["index.html","dados.js","creditos.js","manifest.webmanifest","icones/icone-32.png","icones/icone-192.png","icones/icone-512.png",...fs.readdirSync("fontes").map(f=>"fontes/"+f),...fs.readdirSync("img").map(f=>"img/"+f)];
+const arq=["index.html","dados.js","creditos.js","sinc.js","pesquisa.js","manifest.webmanifest","icones/icone-32.png","icones/icone-192.png","icones/icone-512.png",...fs.readdirSync("fontes").map(f=>"fontes/"+f),...fs.readdirSync("img").map(f=>"img/"+f)];
 const cod=f=>crypto.createHash("sha256").update(fs.readFileSync(f)).digest("hex").slice(0,10),mapa=Object.fromEntries(arq.map(f=>[f,cod(f)]));mapa[""]=mapa["index.html"];
 const v=crypto.createHash("sha256").update(JSON.stringify(mapa)).digest("hex").slice(0,10);
 fs.writeFileSync("sw.js",`// Gerado pelo montar.js, versão ${v}. Só baixa de novo o que mudou. Só apaga os caches deste app (os outros apps moram no mesmo endereço).

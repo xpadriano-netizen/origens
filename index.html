@@ -123,6 +123,10 @@ ul.fontes{padding-left:1.1em;margin:0}
 footer{padding:26px 0 calc(40px + env(safe-area-inset-bottom));font-size:.92rem;color:var(--suave)}
 @media (min-width:760px){.rosto{height:460px}.rosto>img,.rosto .des{position:absolute;top:0;right:max(18px,calc(50% - 332px));width:380px;height:460px;padding:0;opacity:1}.rosto .t{inset:0;padding:0;display:flex;align-items:flex-end;background:none}.rosto .t .c{width:100%;padding-bottom:36px}.rosto .t h1,.rosto .t p{max-width:270px}.rosto h1{font-size:2.7rem}}
 @media (min-width:640px){body{font-size:1.14rem}.capa .t{padding-bottom:30px}}
+.psq-b{position:fixed;z-index:20;inset:auto 0 0;display:flex;justify-content:center;gap:4px;padding:8px 8px calc(8px + env(safe-area-inset-bottom));background:var(--verniz);border-top:3px solid #d3713f}.psq-b[hidden]{display:none}.psq-b button{flex:1;max-width:170px;min-height:48px;padding:4px;border:0;border-radius:6px;background:#3a2219;color:#f6ebe3;font-size:.95rem}
+.psq{position:fixed;inset:auto 0 0;width:100%;max-width:700px;max-height:82dvh;margin:0 auto;padding:18px max(18px,env(safe-area-inset-left)) calc(24px + env(safe-area-inset-bottom));overflow:auto;overscroll-behavior:contain;border:0;border-radius:14px 14px 0 0;background:var(--bg);color:var(--tinta);box-shadow:0 -8px 40px #0006}.psq::backdrop{background:#0008}
+.psq h2{font-size:1.4rem;margin-right:48px;overflow-wrap:anywhere}.psq h3{font-size:1.2rem;margin:14px 0 4px}.psq p{margin:0 0 10px;overflow-wrap:anywhere}.psq-x{position:absolute;right:10px;top:8px;width:46px;height:46px;border:0;background:none;font-size:1.8rem;line-height:1}.psq .atalhos{margin:10px 0 12px;display:grid;grid-template-columns:repeat(4,auto);gap:6px}.psq .atalhos button{padding:6px 4px;font-size:.9rem}.atalhos [aria-pressed=true]{background:var(--barro);border-color:var(--barro);color:var(--sup)}.psq .bot{margin-bottom:6px}.psq-q{font-weight:700;border-top:1px solid var(--linha);padding-top:12px}.psq-f{margin-top:12px;border-top:1px solid var(--linha)}.psq-f label{display:flex;align-items:center;gap:8px;min-height:44px}.psq-f input[type=checkbox]{width:20px;height:20px;accent-color:var(--barro)}
+.campo-s{display:block;margin:12px 0}.campo-s .busca{margin:4px 0 0}
 </style>
 </head>
 <body>
@@ -130,6 +134,8 @@ footer{padding:26px 0 calc(40px + env(safe-area-inset-bottom));font-size:.92rem;
 <main id="app"></main>
 <script src="dados.js"></script>
 <script src="creditos.js"></script>
+<script src="sinc.js"></script>
+<script src="pesquisa.js"></script>
 <script>
 (function(){
 "use strict";
@@ -137,16 +143,27 @@ const P = window.PESSOAS, LEG = window.LEGENDAS, CR = window.CREDITOS, app = doc
 const CH = "origens-v1"; let est = {}; try{ est = JSON.parse(localStorage.getItem(CH)) || {}; }catch(e){}
 est.lidos = est.lidos || {}; est.cx = est.cx || {};
 const CN = "origens-notas-v1"; const lerNotas = () => { try{ return JSON.parse(localStorage.getItem(CN)) || {}; }catch(e){ return {}; } };
-const gravaNota = (id, t) => { try{ const n = lerNotas(); if(t.trim()) n[id] = {t, d:Date.now()}; else delete n[id]; localStorage.setItem(CN, JSON.stringify(n)); return true; }catch(e){ return false; } };
+const gravaNota = (id, t) => { try{ const n = lerNotas(); if(t.trim()) n[id] = {t, d:Date.now()}; else delete n[id]; localStorage.setItem(CN, JSON.stringify(n)); sinc.mudou(); return true; }catch(e){ return false; } };
+// cada página visitada, cartão e anotação é um item da sincronização; tema e filtros ficam em cada aparelho
+const sinc = window.SINC({
+  ler(){ const o = {}, n = lerNotas(); for(const k in est.lidos) o["l:"+k] = +est.lidos[k] || 1; for(const k in est.cx) o["c:"+k] = est.cx[k]; if(est.melhor) o.melhor = est.melhor; for(const k in n) o["n:"+k] = n[k]; return o; },
+  aplicar(t){ const n = lerNotas(); let mn = false, me = false;
+    for(const k in t){ const v = t[k], i = k.slice(2); if(k === "melhor"){ est.melhor = v || 0; me = true; continue; } const o = k[0] === "n" ? n : k[0] === "l" ? est.lidos : est.cx; if(v === null) delete o[i]; else o[i] = v; if(k[0] === "n") mn = true; else me = true; }
+    if(mn) localStorage.setItem(CN, JSON.stringify(n)); if(me) localStorage.setItem(CH, JSON.stringify(est)); if(reler) reler();
+    const h = location.hash.slice(1); if((h === "" && !document.querySelector(".busca").value && scrollY < 200) || h === "notas") rota(); },
+  descarregar(){ if(fecha) fecha(); },
+  aviso(e){ const x = document.getElementById("sinc-e"); if(x) x.textContent = e.txt; }
+});
 const dia = d => new Date(d).toLocaleDateString("pt-BR");
-let fecha = null; addEventListener("pagehide", () => fecha && fecha()); document.addEventListener("visibilitychange", () => { if(document.hidden && fecha) fecha(); });
+let fecha = null, reler = null; addEventListener("pagehide", () => fecha && fecha()); document.addEventListener("visibilitychange", () => { if(document.hidden && fecha) fecha(); });
 function campo(id, nome){
-  const n = lerNotas()[id], s = el("section",{},'<h2>Minhas anotações</h2><p>O que chamou sua atenção? Uma dúvida, uma ideia para a aula, sua resposta à pergunta de filosofia.</p>'), a = el("textarea",{class:"nota-t",rows:4,placeholder:"Escreva aqui","aria-label":"Minhas anotações sobre "+nome}), e = el("p",{class:"nota",role:"status"}); a.value = n ? n.t : ""; e.textContent = n ? "Guardada em "+dia(n.d)+"." : "Fica guardada só neste aparelho.";
+  const n = lerNotas()[id], s = el("section",{},'<h2>Minhas anotações</h2><p>O que chamou sua atenção? Uma dúvida, uma ideia para a aula, sua resposta à pergunta de filosofia.</p>'), a = el("textarea",{class:"nota-t",rows:4,placeholder:"Escreva aqui","aria-label":"Minhas anotações sobre "+nome}), e = el("p",{class:"nota",role:"status"}); a.value = n ? n.t : ""; e.textContent = n ? "Guardada em "+dia(n.d)+"." : sinc.ligado() ? "Fica guardada aqui e no seu servidor." : "Fica guardada só neste aparelho.";
   let ult = a.value, tm; const alt = () => { a.style.height = "auto"; a.style.height = Math.max(120, a.scrollHeight+4)+"px"; }, g = () => { clearTimeout(tm); if(a.value === ult) return; if(gravaNota(id, a.value)){ ult = a.value; e.textContent = a.value.trim() ? "Guardada." : "Anotação apagada."; } else e.textContent = "Não foi possível guardar neste aparelho. Copie o texto antes de sair."; };
   a.oninput = () => { alt(); e.textContent = "Guardando…"; clearTimeout(tm); tm = setTimeout(g, 500); }; a.onblur = g; fecha = g; requestAnimationFrame(alt);
+  reler = () => { const t = (lerNotas()[id] || {t:""}).t; if(t === ult || a.value !== ult) return; ult = a.value = t; alt(); e.textContent = "Anotação atualizada."; }; // chegou texto novo da sincronização ou da pesquisa
   s.append(a, e, el("p",{class:"nota"},'<a href="#notas">Ver todas as minhas anotações</a>')); return s;
 }
-const salvar = () => { try{ localStorage.setItem(CH, JSON.stringify(est)); }catch(e){} };
+const salvar = () => { try{ localStorage.setItem(CH, JSON.stringify(est)); sinc.mudou(); }catch(e){} };
 const pintaTema = () => { raiz.dataset.tema = est.tema || (matchMedia("(prefers-color-scheme: dark)").matches ? "escuro" : "claro"); }; pintaTema();
 document.getElementById("tema").onclick = () => { est.tema = raiz.dataset.tema === "escuro" ? "claro" : "escuro"; salvar(); pintaTema(); };
 const volta = document.getElementById("volta"); volta.onclick = () => { location.hash = ""; };
@@ -484,7 +501,7 @@ function inicio(){
   c.innerHTML = `<p style="margin:22px 0 0" role="status"></p><div class="prog"><i></i></div>`;
   const l = el("div",{class:"linha"}), seg = el("a",{class:"bot p"}); l.appendChild(seg);
   const conta = () => { const n = nLidos(), pr = P.find(p => !est.lidos[p.id]); c.firstChild.textContent = n === P.length ? "Você já visitou todas as páginas. Que tal testar a memória?" : n ? `Você já visitou ${n} de ${P.length} páginas.` : "Cem vidas, do Egito dos escribas aos dias de hoje. Leia sem pressa, uma por vez."; c.querySelector(".prog i").style.width = n/P.length*100+"%"; seg.hidden = !pr; if(pr){ seg.href = "#"+pr.id; seg.textContent = (n ? "Continuar: " : "Começar: ") + pr.nome.split(" de ")[0]; } }; conta();
-  l.appendChild(el("a",{class:"bot",href:"#cartoes"},"Cartões de memória")); l.appendChild(el("a",{class:"bot",href:"#quiz"},"Teste")); l.appendChild(el("a",{class:"bot",href:"#aula"},"Para a sala de aula")); const nn = Object.keys(lerNotas()).length; l.appendChild(el("a",{class:"bot",href:"#notas"},"Minhas anotações"+(nn ? ` (${nn})` : ""))); c.appendChild(l);
+  l.appendChild(el("a",{class:"bot",href:"#cartoes"},"Cartões de memória")); l.appendChild(el("a",{class:"bot",href:"#quiz"},"Teste")); l.appendChild(el("a",{class:"bot",href:"#aula"},"Para a sala de aula")); const nn = Object.keys(lerNotas()).length; l.appendChild(el("a",{class:"bot",href:"#notas"},"Minhas anotações"+(nn ? ` (${nn})` : ""))); l.appendChild(el("a",{class:"bot",href:"#sinc"},"Sincronização")); c.appendChild(l);
   const b = el("input",{class:"busca",type:"search",placeholder:"Buscar pessoa, lugar ou ideia","aria-label":"Buscar pessoa, lugar ou ideia",autocomplete:"off"}), at = el("nav",{class:"atalhos","aria-label":"Épocas"}), z = el("div"); c.append(b, at, z);
   z.addEventListener("click", e => { const v = e.target.closest(".visto"); if(!v) return; const on = marca(v.dataset.id, !est.lidos[v.dataset.id]); v.parentElement.classList.toggle("lido", on); v.setAttribute("aria-pressed", on); conta(); });
   const lista = () => { const q = limpo(b.value).split(" ").filter(Boolean); z.textContent = ""; at.hidden = q.length > 0; let k = 0; const hi = ID.filter(x => { const s = limpo([x.nome,x.chamada,x.resumo].concat(x.linha.map(y => y[0]+" "+y[1]),x.pensar.map(y => y.join(" "))).join(" ")); return q.every(w => s.includes(w)); }); if(hi.length){ k += hi.length; z.appendChild(el("section",{class:"epoca",id:"ep-ideias"},`<h2>Histórias de ideias</h2>${q.length ? "" : "<p>Quatro ideias que atravessam os séculos.</p>"}${tijolos(hi)}`)); }
@@ -561,16 +578,28 @@ function teste(){
   f();
 }
 function notas(){
-  const N = lerNotas(), T = ID.map(x => ["ideia-"+x.id,x.nome]).concat(P.map(p => [p.id,p.nome])).filter(([k]) => N[k]), c = el("div",{class:"c"},`<section><h2>Minhas anotações</h2><p>${T.length ? "Elas ficam só neste aparelho. Se você apagar os dados do navegador, elas somem. De vez em quando, copie e guarde em outro lugar." : "Você ainda não escreveu nada. Em cada página há um espaço para anotar, logo depois da pergunta de filosofia."}</p></section>`); app.textContent = ""; app.appendChild(c);
+  const N = lerNotas(), T = ID.map(x => ["ideia-"+x.id,x.nome]).concat(P.map(p => [p.id,p.nome])).filter(([k]) => N[k]), c = el("div",{class:"c"},`<section><h2>Minhas anotações</h2><p>${T.length && sinc.ligado() ? "Elas ficam neste aparelho e no seu servidor." : T.length ? "Elas ficam só neste aparelho. Se você apagar os dados do navegador, elas somem. De vez em quando, copie e guarde em outro lugar." : "Você ainda não escreveu nada. Em cada página há um espaço para anotar, logo depois da pergunta de filosofia."}</p></section>`); app.textContent = ""; app.appendChild(c);
   if(!T.length){ c.appendChild(el("p",{},'<a class="bot p" href="#">Escolher uma página</a>')); return; }
   const tudo = "Minhas anotações do Origens, " + dia(Date.now()) + "\n\n" + T.map(([k,n]) => n + " (" + dia(N[k].d) + ")\n" + N[k].t.trim()).join("\n\n"), l = el("div",{class:"linha"}), e = el("p",{class:"nota",role:"status"}), cx = el("textarea",{class:"nota-t",readonly:"",rows:8,"aria-label":"Texto de todas as anotações"}); cx.hidden = true; cx.value = tudo;
   l.appendChild(el("button",{class:"bot p",type:"button",onclick:async()=>{ try{ await navigator.clipboard.writeText(tudo); e.textContent = "Copiado. Agora cole onde quiser guardar."; }catch(x){ cx.hidden = false; cx.focus(); cx.select(); e.textContent = "O aparelho não deixou copiar sozinho. Selecione o texto da caixa e copie."; } }},"Copiar tudo"));
   if(navigator.share) l.appendChild(el("button",{class:"bot",type:"button",onclick:()=>navigator.share({title:"Minhas anotações do Origens",text:tudo}).catch(()=>{})},"Enviar"));
   c.append(l, e, cx); T.forEach(([k,n]) => { const d = el("article",{class:"nt"},`<h3><a href="#${k}">${n}</a></h3>`), q = el("p"); q.textContent = N[k].t.trim(); d.append(q, el("p",{class:"nota"},"Guardada em "+dia(N[k].d))); c.appendChild(d); });
 }
+function sincronizacao(){
+  const c = el("div",{class:"c"}), s = el("section",{},"<h2>Sincronização</h2>"), e = el("p",{class:"nota",role:"status",id:"sinc-e"}); app.textContent = ""; app.appendChild(c); c.appendChild(s); e.textContent = sinc.estado.txt;
+  if(sinc.ligado()){ const p = el("p"), l = el("div",{class:"linha"}); p.textContent = "Ligado a " + sinc.endereco() + ". Páginas visitadas, cartões e anotações vão sozinhos para o servidor quando você usa o app com o Tailscale ligado."; let certeza = false;
+    const d = el("button",{class:"bot",type:"button"},"Desligar este aparelho"); d.onclick = () => { if(!certeza){ certeza = true; d.textContent = "Toque de novo para desligar"; return; } sinc.desligar(); rota(); };
+    l.append(el("button",{class:"bot p",type:"button",onclick:() => sinc.agora()},"Sincronizar agora"), d); s.append(p, l, e, el("p",{class:"nota"},"Desligar não apaga nada, nem aqui nem no servidor.")); return; }
+  s.append(el("p",{},"Ligue este aparelho ao seu servidor para ter as mesmas anotações, páginas visitadas e cartões no celular e no computador, e para perguntar ao Claude sobre um trecho selecionado. O Tailscale precisa estar ligado."));
+  const f = el("form"), cp = (t, a) => { const lb = el("label",{class:"campo-s"},t), i = el("input",Object.assign({class:"busca",required:"",autocomplete:"off",autocapitalize:"off",spellcheck:"false"},a)); lb.appendChild(i); f.appendChild(lb); return i; };
+  const u = cp("Endereço do servidor",{placeholder:"computador.nome-da-rede.ts.net",inputmode:"url"}), k = cp("Chave do Origens",{placeholder:"XXXX-XXXX-XXXX-XXXX"}), b = el("button",{class:"bot p",type:"submit"},"Ligar"); f.appendChild(b);
+  f.onsubmit = async x => { x.preventDefault(); b.disabled = true; e.textContent = "Ligando…"; try{ await sinc.ligar(u.value, k.value); if(location.hash === "#sinc") rota(); }catch(y){ e.textContent = y.message; b.disabled = false; } }; s.append(f, e, el("p",{class:"nota"},"Se o navegador perguntar se o app pode acessar a rede local, permita: é assim que ele chega ao seu computador."));
+}
 function creditos(){ app.innerHTML = `<div class="c"><section><h2>Créditos das imagens</h2><p>Todas são de domínio público ou de licença livre, no Wikimedia Commons. Foram apenas reduzidas de tamanho.</p><ul class="fontes">${Object.keys(LEG).filter(k=>CR[k]).map(k => `<li>${LEG[k]} ${cred(k)}</li>`).join("")}</ul></section><section><h2>Letras</h2><p>Marcellus e Literata, com licença SIL Open Font.</p></section></div>`; }
-function rota(){ if(fecha){ fecha(); fecha = null; } if(parar){ parar(); parar = null; } const h = location.hash.slice(1); if(est.rever && est.rever !== h){ delete est.rever; salvar(); } const p = P.find(x => x.id === h), x = ID.find(x => "ideia-"+x.id === h); volta.hidden = !h; p ? pessoa(p) : x ? ideia(x) : h === "notas" ? notas() : h === "aula" ? aulas() : h === "cartoes" ? cartoes() : h === "quiz" ? teste() : h === "creditos" ? creditos() : inicio(); document.title = (p || x ? (p || x).nome + " · " : "") + "Origens"; scrollTo(0,0); }
-addEventListener("hashchange", rota); rota();
+function rota(){ reler = null; if(fecha){ fecha(); fecha = null; } if(parar){ parar(); parar = null; } const h = location.hash.slice(1); if(est.rever && est.rever !== h){ delete est.rever; salvar(); } const p = P.find(x => x.id === h), x = ID.find(x => "ideia-"+x.id === h); volta.hidden = !h; p ? pessoa(p) : x ? ideia(x) : h === "notas" ? notas() : h === "aula" ? aulas() : h === "cartoes" ? cartoes() : h === "quiz" ? teste() : h === "sinc" ? sincronizacao() : h === "creditos" ? creditos() : inicio(); document.title = (p || x ? (p || x).nome + " · " : "") + "Origens"; scrollTo(0,0); }
+addEventListener("hashchange", rota); rota(); sinc.agora();
+window.PESQUISA({app, el, sinc, pagina(){ const h = location.hash.slice(1), x = P.find(p => p.id === h) || ID.find(i => "ideia-"+i.id === h); return x ? {id:h, nome:x.nome} : {id:"", nome:""}; },
+  anotar(id, t){ if(fecha) fecha(); const n = lerNotas()[id], ok = gravaNota(id, (n ? n.t.trimEnd() + "\n\n" : "") + t); if(ok && reler) reler(); return ok; }});
 if("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
 })();
 </script>

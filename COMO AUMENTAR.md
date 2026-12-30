@@ -22,3 +22,8 @@ Retrato pequeno (menos de 300 px): pôr `medalha: true` na pessoa, para ele apar
 
 Sala de aula: cada pessoa tem uma linha em `SALA` (ano, assunto, atividade, resposta), no fim do `dados.js`.
 Histórias de ideias: ficam em `IDEIAS`, no fim do `dados.js`. Cada uma reaproveita as figuras das pessoas citadas em `figs`.
+
+Pesquisa: selecionar uma palavra ou frase abre a barra Dicionário, Wikipédia, Internet e Claude (`pesquisa.js`). O achado pode ir para a anotação da página.
+Sincronização: `sinc.js` no app e `servidor/servidor.mjs` no computador (Node, porta 8028, só pela rede privada do Tailscale, no caminho `/origens`). É separado do servidor da escola. Vão páginas visitadas, cartões, melhor resultado e anotações; tema e filtros ficam em cada aparelho.
+Chave: `node servidor.mjs parear`. Nunca colocar a chave nem o endereço do computador neste repositório, que é público.
+Testes do servidor: `node --test servidor/servidor.test.mjs`.
